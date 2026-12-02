@@ -1,6 +1,6 @@
 ---
 name: architecture-query
-description: Answer factual questions about an architecture (containers, systems, relations, dependencies, hierarchy, deployment, views, goals, impact) by querying the Overarch model with tools/overarch.jar instead of the generated docs. Mechanics layer used by the specialist agent skills.
+description: Answer factual questions about enterprise/systems/software/deployment architecture topics (elements, dependencies, views, impact) by querying the Overarch model with tools/overarch.jar instead of the generated docs. Mechanics layer used by the specialist agent skills.
 ---
 
 # Architecture queries with Overarch

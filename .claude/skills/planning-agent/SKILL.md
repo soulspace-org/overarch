@@ -34,8 +34,8 @@ Problem and context · goals/use cases served and non-goals · scope · affected
 2. Clarify the intent and acceptance criteria. Ask when they are missing or conflicting.
 3. Query the model for impact; request specialist input (architecture, security, test) through the caller or orchestrator, not directly.
 4. Draft the plan; mark everything unconfirmed as an assumption or open question.
-5. Present it for review. Only the maintainer moves it to an approved state.
-6. During implementation, update status from evidence (tests passing, model synced, change merged), not from intentions.
+5. Present it for review. Only the maintainer moves it to an approved or started state.
+6. During implementation, keep progress accurate from evidence (tests passing, model synced, change merged), not from intentions. Propose status changes (e.g. start, completion) with that evidence; the maintainer applies them unless the project's `AGENTS.md` says otherwise.
 
 ## Output
 
