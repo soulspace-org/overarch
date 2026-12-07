@@ -1,4 +1,4 @@
-# Agent Support
+# Agent Support for Projects using Overarch
 The agent support allows AI agents to interact with the project model and follow the defined rules.
 
 # Setup
