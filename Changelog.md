@@ -5,6 +5,7 @@
 * fixed parent-check used in :parent? (and deprecated children?) criteria
 * fixed element inclusion rules for some views
 * added agent skills for model based development
+* added stakeholder table to arc42 templates
 
 ## Version 0.44.0
 * fixed subclasses and superclasses in model API

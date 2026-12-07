@@ -10,6 +10,7 @@
       implemented-by (m/referring-nodes model e {:el :implements})
       goals (m/select-model-elements model {:el :goal})
       non-goals (m/select-model-elements model {:el :non-goal})
+      stakeholders (m/select-model-elements model {:el :stakeholder})
       architecture-constraints (m/select-model-elements model {:el :constraint})
       quality-requirements (m/select-model-elements model {:el :requirement :tags #{"quality"}})
       strategy-decisions (m/select-model-elements model {:el :decision :tags #{"solution strategy"}})
@@ -35,6 +36,13 @@
 1. [Risk and Technical Dept](#risk-and-technical-dept)
 
 ## Introduction and Goals
+<!--
+Describes the relevant requirements and the driving forces that software architects and development team must consider.
+These include
+* underlying business goals, essential features and functional requirements for the system,
+* quality goals for the architecture,
+* relevant stakeholders and their expectations
+-->
 <!-- PA-BEGIN(Introduction1) -->
 <%= (get protected-areas "Introduction1" "")
 %><!-- PA-END(Introduction1) -->
@@ -53,6 +61,14 @@
 ### Non Goals
 <%=
     (md/node-description-table e :non-goal (sort-by :name non-goals)))
+%>
+
+<%
+  (when (seq stakeholders)
+%>
+### Stakeholders
+<%=
+    (md/node-description-table e :stakeholder (sort-by :name stakeholders)))
 %>
 
 <!-- PA-BEGIN(Introduction2) -->

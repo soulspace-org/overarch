@@ -7,7 +7,8 @@
 (require '[lib.markdown :as md])
 
 (let [goals (m/select-model-elements model {:el :goal})
-      non-goals (m/select-model-elements model {:el :non-goal})]
+      non-goals (m/select-model-elements model {:el :non-goal})
+      stakeholders (m/select-model-elements model {:el :stakeholder})]
 
 %># Introduction and Goals
 <!-- PA-BEGIN(Introduction1) -->
@@ -28,6 +29,14 @@
 ### Non Goals
 <%=
     (md/node-description-table e :non-goal (sort-by :name non-goals)))
+%>
+
+<%
+  (when (seq stakeholders)
+%>
+### Stakeholders
+<%=
+    (md/node-description-table e :stakeholder (sort-by :name stakeholders)))
 %>
 
 <!-- PA-BEGIN(Introduction2) -->
