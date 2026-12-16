@@ -11,18 +11,6 @@
 (require '[lib.markdown :as md])
 
 ;;;
-;;; definitions
-;;;
-
-(def type->name
-  "Maps an element type to a display name."
-  {:person   "Person/Role"
-   :use-case "Use Case"
-   :context-boundary "Subdomain/Bounded Context"
-   :subject "Subject"
-   :type "Type"})
-
-;;;
 ;;; generic node markdown documentation
 ;;;
 
@@ -50,24 +38,36 @@
 ## Description
 <%= (:desc e) %>
 
+## Properties
+| Property  | Value |
+|-----------|-------|
 <%
-  (when parent
-%>## Parent
-<%= (md/relative-element-link e parent) %>
-<%
-  )
-
-  (when (:tech e)
-%>
-## Technology
-<%= (str/join ", " (:tech e)) %>
+  (when-let [subtype (:subtype e)]
+%>| Subtype   | <%= (name subtype) %>|
 <%
   )
-
-  (when (seq (:tags e))
-%>
-## Tags
-<%= (str/join ", " (:tags e)) %>
+  (when-let [id (:id e)]
+%>| ID   | <%= id %>|
+<%
+  )
+  (when-let [parent (first (m/referred-nodes model e {:el :contained-in}))]
+%>| Parent    | <%= (md/relative-element-link e parent) %>|
+<%
+  )
+  (when-let [external (:external e)]
+%>| External  | <%= (:external e) %> |
+<%
+  )
+  (when-let [lifecycle-state (:maturity e)]
+%>| Lifecycle | <%= (:maturity e) %> |
+<%
+  )
+  (when-let [tech (:tech e)]
+%>| Technology      | <%= (str/join ", " tech) %> |
+<%
+  )
+  (when-let [tags (:tags e)]
+%>| Tags      | <%= (str/join ", " tags) %> |
 <%
   )
 
@@ -247,6 +247,22 @@
 <%
   )
 
+;;
+;; permissions
+;;
+  (when-let [permissions-of (seq (m/referred-nodes model e {:el :permission-of}))]
+%>
+## Permission of
+<%= (md/node-description-table e :element permissions-of) %>
+<%  
+  )
+
+  (when-let [permissions (seq (m/referring-nodes model e {:el :permission-of}))]
+%>
+## Permissions
+<%= (md/node-description-table e :permission permissions) %>
+<%  
+  )
 
 ;;
 ;; requirements
@@ -288,6 +304,13 @@
 %>
 ## Sub Units
 <%= (md/node-description-table e :org-unit org-units) %>
+<%
+  )
+
+  (when-let [collaborations (seq (m/referred-relations model e {:el :collaborates-with}))]
+%>
+## Collaborations
+<%= (md/relation-description-table model e collaborations) %>
 <%
   )
 
@@ -405,14 +428,23 @@
   )
 
   (when-let [states (seq (filter #(= :fork (:el %)) children))]
-%>## Forks
+%>
+## Forks
 <%= (md/node-description-table e :fork states) %>
 <%
   )
 
   (when-let [states (seq (filter #(= :join (:el %)) children))]
-%>## Joins
+%>
+## Joins
 <%= (md/node-description-table e :join states) %>
+<%
+  )
+
+  (when-let [transitions (seq (filter #(= :transition (:el %)) children))]
+%>
+## Transitions
+<%= (md/relation-description-table model e transitions) %>
 <%
   )
 
@@ -455,10 +487,16 @@
 <%
   )
 
-
 ;;
 ;; use cases
 ;;
+
+  (when-let [level (:level e)]
+%>
+## Level
+<%= (name level) %>
+<%
+  )
 
   (when-let [actors (seq (m/referring-nodes model e {:el :uses}))]
 %>## Actors
@@ -495,7 +533,6 @@
 <%= (md/node-description-table e :use-case use-cases) %>
 <%
   )
-
 
 ;;
 ;; processes
@@ -666,10 +703,17 @@
 ;; code (TODO add functions, enums, ...)
 ;;
 
-  (when-let [interfaces (seq (m/referring-nodes model e {:el :implementation}))]
+  (when-let [interfaces (seq (m/referred-nodes model e {:el :implementation}))]
 %>
 ## Implements
 <%= (str/join ", " (map #(md/relative-element-link e %) interfaces)) %>
+<%
+  )
+
+  (when-let [implemented-by (seq (m/referring-nodes model e {:el :implementation}))]
+%>
+## Implemented By
+<%= (str/join ", " (map #(md/relative-element-link e %) implemented-by)) %>
 <%
   )
 
@@ -704,7 +748,7 @@
 ## Methods
 <%
     (doseq [method (sort-by :name methods)]
-      (let [parameters (m/children model e)]
+      (let [parameters (m/children model method)]
 %>###  <%= (:name method) %>
 <%= (:type method) %> <%= (:name method) %>(<%= (str/join ", " (map :name parameters)) %>)
 
@@ -737,7 +781,7 @@
   (when 
     (and (contains? #{:process} (:el e)) (m/resolve-view model e "process-view"))
 %>
-## Use Case View
+## Process View
 <%= (md/relative-diagram-link e (m/resolve-view model e "process-view")) %>
 
 <%= (md/relative-view-link e (m/resolve-view model e "process-view")) %>

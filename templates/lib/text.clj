@@ -11,7 +11,8 @@
    :use-case "Use Case"
    :context-boundary "Subdomain/Bounded Context"
    :subject "Subject"
-   :type "Type"})
+   :type "Type"
+   :element "Element"})
 
 ;;;
 ;;; General Render functions

@@ -205,6 +205,20 @@
     :base-name "traceablility-report"
     :extension "md"}
 
+  {:selection {:maturity :proposed}
+    :template "reports/element-report.md.cmb"
+    :title "Proposed Elements Report"
+    :base-namespace "reports"
+    :base-name "proposed-elements-report"
+    :extension "md"}
+
+  {:selection {:maturity :deprecated}
+   :template "reports/element-report.md.cmb"
+   :title "Deprecated Elements Report"
+   :base-namespace "reports"
+   :base-name "deprecated-elements-report"
+   :extension "md"}
+
  ;;;
  ;;; Exports
  ;;;
