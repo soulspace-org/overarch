@@ -3,9 +3,11 @@
 ## Description
 An element of the role model.
 
-
-## Tags
-role-model
+## Properties
+| Property  | Value |
+|-----------|-------|
+| ID   | :overarch.data-model/role-model-element|
+| Tags      | role-model |
 
 ## Inherits From
 [model-element](../../overarch/data-model/model-element.md)

@@ -5,9 +5,11 @@ A container is a part of a system and describes a deployed process in the archit
           A container is a compound element which contains the components of the implementation.
           A container can be used in the architecture model, the deployment model and the use case model.
 
-
-## Tags
-architecture-model, use-case-model, deployment-model
+## Properties
+| Property  | Value |
+|-----------|-------|
+| ID   | :overarch.data-model/container|
+| Tags      | architecture-model, use-case-model, deployment-model |
 
 ## Inherits From
 [concept-model-node](../../overarch/data-model/concept-model-node.md), [technical-architecture-model-node](../../overarch/data-model/technical-architecture-model-node.md), [use-case-model-node](../../overarch/data-model/use-case-model-node.md)

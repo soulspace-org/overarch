@@ -3,9 +3,11 @@
 ## Description
 A state with a deep history.
 
-
-## Tags
-state-machine-model
+## Properties
+| Property  | Value |
+|-----------|-------|
+| ID   | :overarch.data-model/deep-history-state|
+| Tags      | state-machine-model |
 
 ## Inherits From
 [state-machine-model-node](../../overarch/data-model/state-machine-model-node.md)

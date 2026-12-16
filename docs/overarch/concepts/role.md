@@ -3,6 +3,10 @@
 ## Description
 A role in the model, e.g. a person or a system.
 
+## Properties
+| Property  | Value |
+|-----------|-------|
+| ID   | :overarch.concepts/role|
 
 ## Concept Map
 ![Concept Map of Overarch](../../overarch/concepts/concept-view.png)

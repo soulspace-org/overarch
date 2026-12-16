@@ -3,8 +3,11 @@
 ## Description
 Contains common functions.
 
-## Parent
-[Overarch CLI](../../overarch/architecture/overarch-cli.md)
+## Properties
+| Property  | Value |
+|-----------|-------|
+| ID   | :overarch.util/functions|
+| Parent    | [Overarch CLI](../../overarch/architecture/overarch-cli.md)|
 
 
 ## Navigation

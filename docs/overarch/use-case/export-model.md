@@ -3,6 +3,13 @@
 ## Description
 Export the model in different formats.
 
+## Properties
+| Property  | Value |
+|-----------|-------|
+| ID   | :overarch.use-case/export-model|
+
+## Level
+user-goal
 ## Actors
 | Actor | Description |
 |---|---|

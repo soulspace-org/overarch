@@ -3,6 +3,10 @@
 ## Description
 The Overarch system shall be platform independent.
 
+## Properties
+| Property  | Value |
+|-----------|-------|
+| ID   | :overarch.architecture.constraint/platform-independent|
 
 ## Documentation
 The Overarch system shall be platform independent and run on different

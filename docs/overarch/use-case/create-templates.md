@@ -3,6 +3,13 @@
 ## Description
 Create templates to generate artifacts from model selections.
 
+## Properties
+| Property  | Value |
+|-----------|-------|
+| ID   | :overarch.use-case/create-templates|
+
+## Level
+user-goal
 ## Actors
 | Actor | Description |
 |---|---|

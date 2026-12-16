@@ -3,9 +3,11 @@
 ## Description
 A relation between artifacts, information or knowledge and processes.
 
-
-## Tags
-process-model
+## Properties
+| Property  | Value |
+|-----------|-------|
+| ID   | :overarch.data-model/input-of|
+| Tags      | process-model |
 
 ## Inherits From
 [process-model-relation](../../overarch/data-model/process-model-relation.md)

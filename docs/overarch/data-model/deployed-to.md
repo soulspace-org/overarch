@@ -3,9 +3,11 @@
 ## Description
 A deployment relation between a container or an artifact and a node in the deployment model. The container or artifact is deployed to the node.
 
-
-## Tags
-deployment-model
+## Properties
+| Property  | Value |
+|-----------|-------|
+| ID   | :overarch.data-model/deployed-to|
+| Tags      | deployment-model |
 
 ## Inherits From
 [deployment-model-relation](../../overarch/data-model/deployment-model-relation.md)

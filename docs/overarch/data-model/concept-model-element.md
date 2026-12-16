@@ -3,9 +3,11 @@
 ## Description
 An element in the concept model.
 
-
-## Tags
-concept-model
+## Properties
+| Property  | Value |
+|-----------|-------|
+| ID   | :overarch.data-model/concept-model-element|
+| Tags      | concept-model |
 
 ## Inherits From
 [model-element](../../overarch/data-model/model-element.md)

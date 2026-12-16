@@ -3,6 +3,10 @@
 ## Description
 Joins multiple concurrent flows into one flow
 
+## Properties
+| Property  | Value |
+|-----------|-------|
+| ID   | :overarch.concepts/join|
 ## Superordinates
 | Concept | Description |
 |---|---|

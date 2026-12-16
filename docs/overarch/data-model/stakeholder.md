@@ -3,9 +3,11 @@
 ## Description
 A stakeholder in the process model, representing an individual or group with an interest or concern.
 
-
-## Tags
-process-model
+## Properties
+| Property  | Value |
+|-----------|-------|
+| ID   | :overarch.data-model/stakeholder|
+| Tags      | process-model |
 
 ## Inherits From
 [process-model-node](../../overarch/data-model/process-model-node.md)

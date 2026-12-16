@@ -5,9 +5,11 @@ A state machine as root element of the state machine model.
           A state machine encapsulates a set of states of a system and
           the transitions between these states.
 
-
-## Tags
-state-machine-model
+## Properties
+| Property  | Value |
+|-----------|-------|
+| ID   | :overarch.data-model/state-machine|
+| Tags      | state-machine-model |
 
 ## Inherits From
 [state-machine-model-element](../../overarch/data-model/state-machine-model-element.md)

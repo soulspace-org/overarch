@@ -3,6 +3,10 @@
 ## Description
 A human actor or role (deprecated, use role).
 
+## Properties
+| Property  | Value |
+|-----------|-------|
+| ID   | :overarch.concepts/person|
 ## Superordinates
 | Concept | Description |
 |---|---|

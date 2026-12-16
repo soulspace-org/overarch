@@ -6,9 +6,11 @@ The deployment view is a static architectural view.
           as nodes and the container instances and artifacts of the system
           deployed in these nodes.
 
-
-## Tags
-view-model
+## Properties
+| Property  | Value |
+|-----------|-------|
+| ID   | :overarch.data-model/deployment-view|
+| Tags      | view-model |
 
 ## Inherits From
 [view](../../overarch/data-model/view.md)

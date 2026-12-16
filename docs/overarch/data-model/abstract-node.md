@@ -3,9 +3,11 @@
 ## Description
 A node which may have an abstract field.
 
-
-## Tags
-code-model
+## Properties
+| Property  | Value |
+|-----------|-------|
+| ID   | :overarch.data-model/abstract-node|
+| Tags      | code-model |
 
 ## Inherited by
 [method](../../overarch/data-model/method.md)

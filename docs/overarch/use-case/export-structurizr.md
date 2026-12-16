@@ -3,6 +3,13 @@
 ## Description
 Export the architecture model and views as a Structurizr workspace.
 
+## Properties
+| Property  | Value |
+|-----------|-------|
+| ID   | :overarch.use-case/export-structurizr|
+
+## Level
+subfunction
 ## Extended Use Cases
 | Use Case | Description |
 |---|---|

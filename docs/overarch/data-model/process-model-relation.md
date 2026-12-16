@@ -3,9 +3,11 @@
 ## Description
 A relation in the process model
 
-
-## Tags
-process-model
+## Properties
+| Property  | Value |
+|-----------|-------|
+| ID   | :overarch.data-model/process-model-relation|
+| Tags      | process-model |
 
 ## Inherits From
 [process-model-element](../../overarch/data-model/process-model-element.md), [model-relation](../../overarch/data-model/model-relation.md)

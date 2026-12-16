@@ -3,9 +3,11 @@
 ## Description
 A specialization relationship between the concepts.
 
-
-## Tags
-concept-model
+## Properties
+| Property  | Value |
+|-----------|-------|
+| ID   | :overarch.data-model/is-a|
+| Tags      | concept-model |
 
 ## Inherits From
 [concept-model-relation](../../overarch/data-model/concept-model-relation.md)

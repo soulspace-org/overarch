@@ -3,9 +3,11 @@
 ## Description
 Clean Architecture is used to structure the implementation
 
-
-## Tags
-solution strategy
+## Properties
+| Property  | Value |
+|-----------|-------|
+| ID   | :overarch.architecture.decision/implementation-architecture|
+| Tags      | solution strategy |
 
 ## Documentation
 ## Problem

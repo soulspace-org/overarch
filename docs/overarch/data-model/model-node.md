@@ -3,9 +3,11 @@
 ## Description
 An element which is a node in the Overarch data model.
 
-
-## Tags
-model-model
+## Properties
+| Property  | Value |
+|-----------|-------|
+| ID   | :overarch.data-model/model-node|
+| Tags      | model-model |
 
 ## Inherits From
 [model-element](../../overarch/data-model/model-element.md)

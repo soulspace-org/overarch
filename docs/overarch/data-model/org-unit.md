@@ -3,9 +3,11 @@
 ## Description
 An organizational unit (e.g. a department) in the organization model.
 
-
-## Tags
-organization-model
+## Properties
+| Property  | Value |
+|-----------|-------|
+| ID   | :overarch.data-model/org-unit|
+| Tags      | organization-model |
 
 ## Inherits From
 [organization-model-node](../../overarch/data-model/organization-model-node.md)

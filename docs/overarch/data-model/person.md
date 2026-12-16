@@ -3,9 +3,11 @@
 ## Description
 A human actor or role working with the system under description. A person can be used in the architecture model and the use case model.
 
-
-## Tags
-role-model architecture-model, use-case-model
+## Properties
+| Property  | Value |
+|-----------|-------|
+| ID   | :overarch.data-model/person|
+| Tags      | role-model architecture-model, use-case-model |
 
 ## Inherits From
 [concept-model-node](../../overarch/data-model/concept-model-node.md), [use-case-model-node](../../overarch/data-model/use-case-model-node.md), [architecture-model-node](../../overarch/data-model/architecture-model-node.md)

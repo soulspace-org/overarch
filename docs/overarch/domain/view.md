@@ -3,8 +3,11 @@
 ## Description
 Contains the view specification and functions.
 
-## Parent
-[Overarch CLI](../../overarch/architecture/overarch-cli.md)
+## Properties
+| Property  | Value |
+|-----------|-------|
+| ID   | :overarch.domain/view|
+| Parent    | [Overarch CLI](../../overarch/architecture/overarch-cli.md)|
 ## Incoming Synchronous Requests 
 | From | Name | To | Technology | Description |
 |---|---|---|---|---|

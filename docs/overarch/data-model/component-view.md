@@ -6,9 +6,11 @@ The component view is a static architectural view.
           interactions between these components and with it's environment
           consisting of users and external systems.
 
-
-## Tags
-view-model
+## Properties
+| Property  | Value |
+|-----------|-------|
+| ID   | :overarch.data-model/component-view|
+| Tags      | view-model |
 
 ## Inherits From
 [architecture-view](../../overarch/data-model/architecture-view.md)

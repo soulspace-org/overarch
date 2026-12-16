@@ -3,6 +3,10 @@
 ## Description
 A Requirement in the process model, e.g. a functional or non-functional requirement
 
+## Properties
+| Property  | Value |
+|-----------|-------|
+| ID   | :overarch.concepts/requirement|
 ## Other Relations
 | From | Name | To | Description |
 |---|---|---|---|

@@ -3,9 +3,11 @@
 ## Description
 An inheritance relationship between two classes in the code model.
 
-
-## Tags
-code-model
+## Properties
+| Property  | Value |
+|-----------|-------|
+| ID   | :overarch.data-model/inheritance|
+| Tags      | code-model |
 
 ## Inherits From
 [type-hierarchy-relation](../../overarch/data-model/type-hierarchy-relation.md)

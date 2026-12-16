@@ -3,9 +3,11 @@
 ## Description
 An element is an instance of another element.
 
-
-## Tags
-trace-model
+## Properties
+| Property  | Value |
+|-----------|-------|
+| ID   | :overarch.data-model/instance-of|
+| Tags      | trace-model |
 
 ## Inherits From
 [model-relation](../../overarch/data-model/model-relation.md)

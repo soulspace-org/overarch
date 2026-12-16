@@ -3,9 +3,11 @@
 ## Description
 A risk in the process model, representing potential events that could negatively impact the achievement of objectives.
 
-
-## Tags
-process-model
+## Properties
+| Property  | Value |
+|-----------|-------|
+| ID   | :overarch.data-model/risk|
+| Tags      | process-model |
 
 ## Inherits From
 [process-model-node](../../overarch/data-model/process-model-node.md)

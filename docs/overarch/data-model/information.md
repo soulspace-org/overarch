@@ -3,9 +3,11 @@
 ## Description
 An information element in the process model, representing meaningful data.
 
-
-## Tags
-process-model
+## Properties
+| Property  | Value |
+|-----------|-------|
+| ID   | :overarch.data-model/information|
+| Tags      | process-model |
 
 ## Inherits From
 [process-model-node](../../overarch/data-model/process-model-node.md)

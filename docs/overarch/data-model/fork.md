@@ -5,9 +5,11 @@ A fork of transitions in a state machine.
           A fork has a single incoming transition and multiple outgoing
           transitions.
 
-
-## Tags
-state-machine-model
+## Properties
+| Property  | Value |
+|-----------|-------|
+| ID   | :overarch.data-model/fork|
+| Tags      | state-machine-model |
 
 ## Inherits From
 [state-machine-model-node](../../overarch/data-model/state-machine-model-node.md)

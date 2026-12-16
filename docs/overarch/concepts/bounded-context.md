@@ -3,6 +3,10 @@
 ## Description
 A boundary within which a particular domain model is valid and consistent. Part of the solution space.
 
+## Properties
+| Property  | Value |
+|-----------|-------|
+| ID   | :overarch.concepts/bounded-context|
 ## Other Relations
 | From | Name | To | Description |
 |---|---|---|---|

@@ -3,9 +3,11 @@
 ## Description
 A constraint in the process model, representing limitations or restrictions that must be adhered to.
 
-
-## Tags
-process-model
+## Properties
+| Property  | Value |
+|-----------|-------|
+| ID   | :overarch.data-model/constraint|
+| Tags      | process-model |
 
 ## Inherits From
 [process-model-node](../../overarch/data-model/process-model-node.md)

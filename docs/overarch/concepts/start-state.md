@@ -3,6 +3,10 @@
 ## Description
 The initial state of a state machine
 
+## Properties
+| Property  | Value |
+|-----------|-------|
+| ID   | :overarch.concepts/start-state|
 ## Superordinates
 | Concept | Description |
 |---|---|

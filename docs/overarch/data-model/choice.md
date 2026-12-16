@@ -5,9 +5,11 @@ A choice of transitions in a state machine.
           A choice has a single incoming transition and multiple outgoing
           transitions with the result of the condition of the choice.
 
-
-## Tags
-state-machine-model
+## Properties
+| Property  | Value |
+|-----------|-------|
+| ID   | :overarch.data-model/choice|
+| Tags      | state-machine-model |
 
 ## Inherits From
 [state-machine-model-node](../../overarch/data-model/state-machine-model-node.md)

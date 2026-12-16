@@ -3,6 +3,10 @@
 ## Description
 Describes the structure of data, e.g. a database schema or a JSON schema.
 
+## Properties
+| Property  | Value |
+|-----------|-------|
+| ID   | :overarch.concepts/schema|
 ## Features
 | Concept | Description |
 |---|---|

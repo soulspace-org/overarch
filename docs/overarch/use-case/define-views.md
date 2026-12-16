@@ -3,6 +3,13 @@
 ## Description
 Textually define views of the system in the Overarch view model.
 
+## Properties
+| Property  | Value |
+|-----------|-------|
+| ID   | :overarch.use-case/define-views|
+
+## Level
+user-goal
 ## Actors
 | Actor | Description |
 |---|---|

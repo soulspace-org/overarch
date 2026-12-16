@@ -3,8 +3,11 @@
 ## Description
 Parses the command line options and dispatches functions on them.
 
-## Parent
-[Overarch CLI](../../../overarch/architecture/overarch-cli.md)
+## Properties
+| Property  | Value |
+|-----------|-------|
+| ID   | :overarch.adapter.ui/cli|
+| Parent    | [Overarch CLI](../../../overarch/architecture/overarch-cli.md)|
 ## Other Relations
 | From | Name | To | Description |
 |---|---|---|---|

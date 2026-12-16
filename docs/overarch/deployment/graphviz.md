@@ -3,8 +3,11 @@
 ## Description
 generates diagrams for text based graph descriptions.
 
-## Parent
-[Operating System](../../overarch/deployment/os.md)
+## Properties
+| Property  | Value |
+|-----------|-------|
+| ID   | :overarch.deployment/graphviz|
+| Parent    | [Operating System](../../overarch/deployment/os.md)|
 
 
 ## Navigation

@@ -3,6 +3,10 @@
 ## Description
 A collection of related classes or modules.
 
+## Properties
+| Property  | Value |
+|-----------|-------|
+| ID   | :overarch.concepts/package|
 ## Features
 | Concept | Description |
 |---|---|

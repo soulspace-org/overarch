@@ -3,9 +3,11 @@
 ## Description
 A node which may have a visibility field.
 
-
-## Tags
-code-model
+## Properties
+| Property  | Value |
+|-----------|-------|
+| ID   | :overarch.data-model/visibility-node|
+| Tags      | code-model |
 
 ## Inherited by
 [function](../../overarch/data-model/function.md), [method](../../overarch/data-model/method.md), [field](../../overarch/data-model/field.md)

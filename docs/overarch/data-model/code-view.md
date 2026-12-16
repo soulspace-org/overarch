@@ -4,9 +4,11 @@
 The code view is a static design view.
           It shows the code structure of some components of the system.
 
-
-## Tags
-view-model
+## Properties
+| Property  | Value |
+|-----------|-------|
+| ID   | :overarch.data-model/code-view|
+| Tags      | view-model |
 
 ## Inherits From
 [view](../../overarch/data-model/view.md)

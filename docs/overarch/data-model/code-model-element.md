@@ -3,9 +3,11 @@
 ## Description
 An element in a code model.
 
-
-## Tags
-code-model
+## Properties
+| Property  | Value |
+|-----------|-------|
+| ID   | :overarch.data-model/code-model-element|
+| Tags      | code-model |
 
 ## Inherits From
 [model-element](../../overarch/data-model/model-element.md), [technical-element](../../overarch/data-model/technical-element.md)

@@ -3,6 +3,10 @@
 ## Description
 a deployed process in the architecture (e.g. a service or an application)
 
+## Properties
+| Property  | Value |
+|-----------|-------|
+| ID   | :overarch.concepts/container|
 ## Superordinates
 | Concept | Description |
 |---|---|

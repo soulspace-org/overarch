@@ -3,9 +3,11 @@
 ## Description
 An implementation relationship between a code and an interface/protocol in the class model.
 
-
-## Tags
-code-model
+## Properties
+| Property  | Value |
+|-----------|-------|
+| ID   | :overarch.data-model/implementation|
+| Tags      | code-model |
 
 ## Inherits From
 [type-hierarchy-relation](../../overarch/data-model/type-hierarchy-relation.md)

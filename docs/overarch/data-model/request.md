@@ -3,9 +3,11 @@
 ## Description
 A synchronous request between two elements of the architecture.
 
-
-## Tags
-architecture-model
+## Properties
+| Property  | Value |
+|-----------|-------|
+| ID   | :overarch.data-model/request|
+| Tags      | architecture-model |
 
 ## Inherits From
 [technical-architecture-model-relation](../../overarch/data-model/technical-architecture-model-relation.md)

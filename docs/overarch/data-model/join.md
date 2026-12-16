@@ -5,9 +5,11 @@ A join of transitions in a state machine.
           A join has multiple incoming transitions and a single outgoing
           transition.
 
-
-## Tags
-state-machine-model
+## Properties
+| Property  | Value |
+|-----------|-------|
+| ID   | :overarch.data-model/join|
+| Tags      | state-machine-model |
 
 ## Inherits From
 [state-machine-model-node](../../overarch/data-model/state-machine-model-node.md)

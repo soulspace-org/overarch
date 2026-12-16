@@ -3,6 +3,10 @@
 ## Description
 A final state of a state machine
 
+## Properties
+| Property  | Value |
+|-----------|-------|
+| ID   | :overarch.concepts/end-state|
 ## Superordinates
 | Concept | Description |
 |---|---|

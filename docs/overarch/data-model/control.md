@@ -3,9 +3,11 @@
 ## Description
 A control in the process model, representing checks to ensure the desired outcomes.
 
-
-## Tags
-process-model
+## Properties
+| Property  | Value |
+|-----------|-------|
+| ID   | :overarch.data-model/control|
+| Tags      | process-model |
 
 ## Inherits From
 [process-model-node](../../overarch/data-model/process-model-node.md)

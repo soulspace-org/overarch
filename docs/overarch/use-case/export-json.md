@@ -3,6 +3,13 @@
 ## Description
 Export the model and views to JSON.
 
+## Properties
+| Property  | Value |
+|-----------|-------|
+| ID   | :overarch.use-case/export-json|
+
+## Level
+subfunction
 ## Extended Use Cases
 | Use Case | Description |
 |---|---|

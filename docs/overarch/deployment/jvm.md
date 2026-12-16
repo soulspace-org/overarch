@@ -3,8 +3,11 @@
 ## Description
 Java Virtual Machine
 
-## Parent
-[Operating System](../../overarch/deployment/os.md)
+## Properties
+| Property  | Value |
+|-----------|-------|
+| ID   | :overarch.deployment/jvm|
+| Parent    | [Operating System](../../overarch/deployment/os.md)|
 
 
 ## Navigation

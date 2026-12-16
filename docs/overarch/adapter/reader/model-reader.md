@@ -3,8 +3,11 @@
 ## Description
 Contains the functions for reading and building models and setting the repository state. The multimethods should be implemented by specific readers.
 
-## Parent
-[Overarch CLI](../../../overarch/architecture/overarch-cli.md)
+## Properties
+| Property  | Value |
+|-----------|-------|
+| ID   | :overarch.adapter.reader/model-reader|
+| Parent    | [Overarch CLI](../../../overarch/architecture/overarch-cli.md)|
 
 
 ## Navigation

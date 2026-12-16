@@ -3,6 +3,10 @@
 ## Description
 A contract that defines a set of operations that a type must implement.
 
+## Properties
+| Property  | Value |
+|-----------|-------|
+| ID   | :overarch.concepts/protocol|
 ## Features
 | Concept | Description |
 |---|---|

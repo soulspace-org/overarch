@@ -3,9 +3,11 @@
 ## Description
 Clojure is used as sole implementation language
 
-
-## Tags
-solution strategy
+## Properties
+| Property  | Value |
+|-----------|-------|
+| ID   | :overarch.architecture.decision/implementation-language|
+| Tags      | solution strategy |
 
 ## Documentation
 ## Problem

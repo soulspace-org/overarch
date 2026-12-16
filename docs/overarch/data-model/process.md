@@ -3,9 +3,11 @@
 ## Description
 A process in the process model, representing a sequence of activities aimed at achieving specific outcomes.
 
-
-## Tags
-process-model
+## Properties
+| Property  | Value |
+|-----------|-------|
+| ID   | :overarch.data-model/process|
+| Tags      | process-model |
 
 ## Inherits From
 [process-model-node](../../overarch/data-model/process-model-node.md)

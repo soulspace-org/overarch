@@ -3,9 +3,11 @@
 ## Description
 An element which is a relation in the Overarch data model and describes the relationship of two model nodes.
 
-
-## Tags
-model-model
+## Properties
+| Property  | Value |
+|-----------|-------|
+| ID   | :overarch.data-model/model-relation|
+| Tags      | model-model |
 
 ## Inherits From
 [model-element](../../overarch/data-model/model-element.md)

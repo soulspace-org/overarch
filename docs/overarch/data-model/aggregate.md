@@ -3,9 +3,11 @@
 ## Description
 A cluster of domain objects that can be treated as a single unit for consistency and invariants. Part of the solution space.
 
-
-## Tags
-domain-model
+## Properties
+| Property  | Value |
+|-----------|-------|
+| ID   | :overarch.data-model/aggregate|
+| Tags      | domain-model |
 
 ## Inherits From
 [domain-model-node](../../overarch/data-model/domain-model-node.md)

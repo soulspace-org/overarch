@@ -3,6 +3,10 @@
 ## Description
 A process in the process model, e.g. a business process or a software development process.
 
+## Properties
+| Property  | Value |
+|-----------|-------|
+| ID   | :overarch.concepts/process|
 ## Other Relations
 | From | Name | To | Description |
 |---|---|---|---|

@@ -16,6 +16,13 @@ An Open Architecture Knowledge Platform
 1. [Risk and Technical Dept](#risk-and-technical-dept)
 
 ## Introduction and Goals
+<!--
+Describes the relevant requirements and the driving forces that software architects and development team must consider.
+These include
+* underlying business goals, essential features and functional requirements for the system,
+* quality goals for the architecture,
+* relevant stakeholders and their expectations
+-->
 <!-- PA-BEGIN(Introduction1) -->
 Overarch is an open architecture knowledge platform.
 It captures (architecture) knowledge in a graph based knowledge model.
@@ -41,6 +48,8 @@ This knowledge model can be queried to answer architectural questions.
 |---|---|
 | [Domain Specific Language](../../overarch/architecture/goal/domain-specific-language.md) | Overarch shall not a implement a domain specific language for architecture modeling. |
 | [Fancy UI](../../overarch/architecture/goal/fancy-ui.md) | Overarch shall not provide a fancy UI. |
+
+
 
 <!-- PA-BEGIN(Introduction2) -->
 <!-- PA-END(Introduction2) -->

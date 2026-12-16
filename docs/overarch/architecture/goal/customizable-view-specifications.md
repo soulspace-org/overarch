@@ -3,6 +3,10 @@
 ## Description
 The viewpoints on the model are fully customizable.
 
+## Properties
+| Property  | Value |
+|-----------|-------|
+| ID   | :overarch.architecture.goal/customizable-view-specifications|
 
 ## Documentation
 The view specifications define which selection of elements are part of

@@ -3,9 +3,11 @@
 ## Description
 An asynchronous message or command between two elements of the architecture (point-to-point).
 
-
-## Tags
-architecture-model
+## Properties
+| Property  | Value |
+|-----------|-------|
+| ID   | :overarch.data-model/send|
+| Tags      | architecture-model |
 
 ## Inherits From
 [technical-architecture-model-relation](../../overarch/data-model/technical-architecture-model-relation.md)

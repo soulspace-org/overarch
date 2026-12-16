@@ -3,15 +3,17 @@
 ## Description
 A node in the code model.
 
-
-## Tags
-code-model
+## Properties
+| Property  | Value |
+|-----------|-------|
+| ID   | :overarch.data-model/code-model-node|
+| Tags      | code-model |
 
 ## Inherits From
 [model-node](../../overarch/data-model/model-node.md), [code-model-element](../../overarch/data-model/code-model-element.md)
 
 ## Inherited by
-[enum-value](../../overarch/data-model/enum-value.md), [class](../../overarch/data-model/class.md), [enum](../../overarch/data-model/enum.md), [function](../../overarch/data-model/function.md), [protocol](../../overarch/data-model/protocol.md), [parameter](../../overarch/data-model/parameter.md), [method](../../overarch/data-model/method.md), [schema](../../overarch/data-model/schema.md), [package](../../overarch/data-model/package.md), [namespace](../../overarch/data-model/namespace.md), [interface](../../overarch/data-model/interface.md), [field](../../overarch/data-model/field.md)
+[enum-value](../../overarch/data-model/enum-value.md), [class](../../overarch/data-model/class.md), [enum](../../overarch/data-model/enum.md), [function](../../overarch/data-model/function.md), [parameter](../../overarch/data-model/parameter.md), [interface](../../overarch/data-model/interface.md), [package](../../overarch/data-model/package.md), [protocol](../../overarch/data-model/protocol.md), [method](../../overarch/data-model/method.md), [namespace](../../overarch/data-model/namespace.md), [schema](../../overarch/data-model/schema.md), [field](../../overarch/data-model/field.md)
 
 
 ## Navigation

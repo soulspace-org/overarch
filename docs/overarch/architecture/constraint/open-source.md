@@ -3,6 +3,10 @@
 ## Description
 The Overarch system shall be open source.
 
+## Properties
+| Property  | Value |
+|-----------|-------|
+| ID   | :overarch.architecture.constraint/open-source|
 
 ## Documentation
 The Overarch system shall be open source with a permissive license (no strong copy-left)

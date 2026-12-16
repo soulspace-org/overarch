@@ -3,6 +3,10 @@
 ## Description
 A system relevant in the architecture
 
+## Properties
+| Property  | Value |
+|-----------|-------|
+| ID   | :overarch.concepts/system|
 ## Superordinates
 | Concept | Description |
 |---|---|

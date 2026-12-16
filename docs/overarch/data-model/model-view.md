@@ -4,9 +4,11 @@
 The model view is a graphical view.
           It shows all selected elements as a graph.
 
-
-## Tags
-view-model
+## Properties
+| Property  | Value |
+|-----------|-------|
+| ID   | :overarch.data-model/model-view|
+| Tags      | view-model |
 
 ## Inherits From
 [view](../../overarch/data-model/view.md)

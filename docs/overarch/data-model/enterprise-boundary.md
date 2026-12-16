@@ -3,9 +3,11 @@
 ## Description
 A boundary of an enterprise or a company.
 
-
-## Tags
-architecture-model, concept-model
+## Properties
+| Property  | Value |
+|-----------|-------|
+| ID   | :overarch.data-model/enterprise-boundary|
+| Tags      | architecture-model, concept-model |
 
 ## Inherits From
 [concept-model-node](../../overarch/data-model/concept-model-node.md), [architecture-model-node](../../overarch/data-model/architecture-model-node.md), [boundary-node](../../overarch/data-model/boundary-node.md)

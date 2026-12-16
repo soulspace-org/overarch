@@ -3,6 +3,10 @@
 ## Description
 e.g. Linux, MacOS, Windows
 
+## Properties
+| Property  | Value |
+|-----------|-------|
+| ID   | :overarch.deployment/os|
 ## Nodes
 | Node | Description |
 |---|---|

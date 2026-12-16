@@ -3,6 +3,10 @@
 ## Description
 Describes a thing or an idea.
 
+## Properties
+| Property  | Value |
+|-----------|-------|
+| ID   | :overarch.concepts/concept|
 
 ## Concept Map
 ![Concept Map of Overarch](../../overarch/concepts/concept-view.png)

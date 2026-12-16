@@ -5,9 +5,11 @@ The glossary view is a textual view.
           It shows the main elements and concepts of the system under description
           alphabetically sorted.
 
-
-## Tags
-view-model
+## Properties
+| Property  | Value |
+|-----------|-------|
+| ID   | :overarch.data-model/glossary-view|
+| Tags      | view-model |
 
 ## Inherits From
 [view](../../overarch/data-model/view.md)

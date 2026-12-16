@@ -3,6 +3,10 @@
 ## Description
 Creates templates for artifact generation.
 
+## Properties
+| Property  | Value |
+|-----------|-------|
+| ID   | :overarch.roles/template-programmer|
 ## Actor in Use Cases
 | Use Case | Description |
 |---|---|

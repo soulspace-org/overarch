@@ -3,9 +3,11 @@
 ## Description
 An extends relationship between two use cases.
 
-
-## Tags
-use-case-model
+## Properties
+| Property  | Value |
+|-----------|-------|
+| ID   | :overarch.data-model/extends|
+| Tags      | use-case-model |
 
 ## Inherits From
 [use-case-model-relation](../../overarch/data-model/use-case-model-relation.md)

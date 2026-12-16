@@ -3,9 +3,11 @@
 ## Description
 A aggregation relationship between two classes in the code model.
 
-
-## Tags
-code-model
+## Properties
+| Property  | Value |
+|-----------|-------|
+| ID   | :overarch.data-model/aggregation|
+| Tags      | code-model |
 
 ## Inherits From
 [associative-relation](../../overarch/data-model/associative-relation.md)

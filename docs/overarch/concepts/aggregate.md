@@ -3,6 +3,10 @@
 ## Description
 A cluster of domain objects that can be treated as a single unit for consistency and invariants. Part of the solution space.
 
+## Properties
+| Property  | Value |
+|-----------|-------|
+| ID   | :overarch.concepts/aggregate|
 ## Other Relations
 | From | Name | To | Description |
 |---|---|---|---|

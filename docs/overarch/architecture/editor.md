@@ -3,6 +3,11 @@
 ## Description
 Tool for describing the architecture model and the views.
 
+## Properties
+| Property  | Value |
+|-----------|-------|
+| ID   | :overarch.architecture/editor|
+| External  | true |
 ## Actors
 | Actor | Description |
 |---|---|

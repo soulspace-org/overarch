@@ -3,6 +3,10 @@
 ## Description
 A collection of states and transitions
 
+## Properties
+| Property  | Value |
+|-----------|-------|
+| ID   | :overarch.concepts/state-machine|
 ## Features
 | Concept | Description |
 |---|---|

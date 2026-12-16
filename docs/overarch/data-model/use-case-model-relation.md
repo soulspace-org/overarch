@@ -3,9 +3,11 @@
 ## Description
 A relation in the use case model of overarch.
 
-
-## Tags
-use-case-model
+## Properties
+| Property  | Value |
+|-----------|-------|
+| ID   | :overarch.data-model/use-case-model-relation|
+| Tags      | use-case-model |
 
 ## Inherits From
 [use-case-model-element](../../overarch/data-model/use-case-model-element.md), [model-relation](../../overarch/data-model/model-relation.md)

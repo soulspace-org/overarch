@@ -3,9 +3,11 @@
 ## Description
 A technical relation in the architecture model.
 
-
-## Tags
-architecture-model
+## Properties
+| Property  | Value |
+|-----------|-------|
+| ID   | :overarch.data-model/technical-architecture-model-relation|
+| Tags      | architecture-model |
 
 ## Inherits From
 [architecture-model-relation](../../overarch/data-model/architecture-model-relation.md), [technical-element](../../overarch/data-model/technical-element.md)

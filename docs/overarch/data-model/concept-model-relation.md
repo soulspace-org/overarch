@@ -3,9 +3,11 @@
 ## Description
 A relation in the concept model.
 
-
-## Tags
-concept-model
+## Properties
+| Property  | Value |
+|-----------|-------|
+| ID   | :overarch.data-model/concept-model-relation|
+| Tags      | concept-model |
 
 ## Inherits From
 [concept-model-element](../../overarch/data-model/concept-model-element.md), [model-relation](../../overarch/data-model/model-relation.md)

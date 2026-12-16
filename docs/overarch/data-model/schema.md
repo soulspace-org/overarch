@@ -4,9 +4,11 @@
 A schema in the code model.
           A schema defines the shape of data.
 
-
-## Tags
-code-model
+## Properties
+| Property  | Value |
+|-----------|-------|
+| ID   | :overarch.data-model/schema|
+| Tags      | code-model |
 
 ## Inherits From
 [code-model-node](../../overarch/data-model/code-model-node.md)

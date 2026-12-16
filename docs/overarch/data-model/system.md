@@ -6,9 +6,11 @@ A system relevant in the architecture.
           or an internal system, a system under description, which is modelled as a compound element with all the containers of the system.
           A system can be used in the architecture model, the deployment model (external systems) and the use case model (external systems).
 
-
-## Tags
-architecture-model, use-case-model
+## Properties
+| Property  | Value |
+|-----------|-------|
+| ID   | :overarch.data-model/system|
+| Tags      | architecture-model, use-case-model |
 
 ## Inherits From
 [concept-model-node](../../overarch/data-model/concept-model-node.md), [technical-architecture-model-node](../../overarch/data-model/technical-architecture-model-node.md), [use-case-model-node](../../overarch/data-model/use-case-model-node.md)

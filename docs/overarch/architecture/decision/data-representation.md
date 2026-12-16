@@ -3,9 +3,11 @@
 ## Description
 Model elements are stored in a graph of nodes and relations
 
-
-## Tags
-architecture
+## Properties
+| Property  | Value |
+|-----------|-------|
+| ID   | :overarch.architecture.decision/data-representation|
+| Tags      | architecture |
 
 ## Documentation
 ## Problem

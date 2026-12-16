@@ -3,6 +3,10 @@
 ## Description
 An annotation in the code model.
 
+## Properties
+| Property  | Value |
+|-----------|-------|
+| ID   | :overarch.concepts/annotation|
 ## Feature of
 | Concept | Description |
 |---|---|

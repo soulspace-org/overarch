@@ -3,9 +3,12 @@
 ## Description
 generates diagrams from text (e.g. Graphviz, PlantUML, Mermaid)
 
-
-## Tags
-generic
+## Properties
+| Property  | Value |
+|-----------|-------|
+| ID   | :overarch.architecture/diagram-generator|
+| External  | true |
+| Tags      | generic |
 ## Incoming Synchronous Requests 
 | From | Name | To | Technology | Description |
 |---|---|---|---|---|

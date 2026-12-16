@@ -3,6 +3,10 @@
 ## Description
 A permission, e.g. an access right.
 
+## Properties
+| Property  | Value |
+|-----------|-------|
+| ID   | :overarch.concepts/permission|
 
 ## Concept Map
 ![Concept Map of Overarch](../../overarch/concepts/concept-view.png)

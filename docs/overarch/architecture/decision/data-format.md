@@ -4,9 +4,11 @@
 Extensible Data Notation (EDN) is used as the data format for models and other
 customization/configuration data
 
-
-## Tags
-architecture
+## Properties
+| Property  | Value |
+|-----------|-------|
+| ID   | :overarch.architecture.decision/data-format|
+| Tags      | architecture |
 
 ## Documentation
 ## Problem

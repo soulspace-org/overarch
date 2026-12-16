@@ -3,6 +3,11 @@
 ## Description
 Generates and publishes artifacts (e.g. build script/pipeline)
 
+## Properties
+| Property  | Value |
+|-----------|-------|
+| ID   | :overarch.architecture/build-pipeline|
+| External  | true |
 ## Outgoing Synchronous Requests 
 | From | Name | To | Technology | Description |
 |---|---|---|---|---|

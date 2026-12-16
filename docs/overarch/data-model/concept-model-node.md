@@ -3,15 +3,17 @@
 ## Description
 A node in the concept model.
 
-
-## Tags
-concept-model
+## Properties
+| Property  | Value |
+|-----------|-------|
+| ID   | :overarch.data-model/concept-model-node|
+| Tags      | concept-model |
 
 ## Inherits From
 [concept-model-element](../../overarch/data-model/concept-model-element.md), [model-node](../../overarch/data-model/model-node.md)
 
 ## Inherited by
-[enterprise-boundary](../../overarch/data-model/enterprise-boundary.md), [context-boundary](../../overarch/data-model/context-boundary.md), [concept](../../overarch/data-model/concept.md), [person](../../overarch/data-model/person.md), [system](../../overarch/data-model/system.md), [container](../../overarch/data-model/container.md)
+[enterprise-boundary](../../overarch/data-model/enterprise-boundary.md), [container](../../overarch/data-model/container.md), [context-boundary](../../overarch/data-model/context-boundary.md), [concept](../../overarch/data-model/concept.md), [person](../../overarch/data-model/person.md), [system](../../overarch/data-model/system.md)
 
 
 ## Navigation

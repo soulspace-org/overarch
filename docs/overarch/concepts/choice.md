@@ -3,6 +3,10 @@
 ## Description
 Selects one of several alternative paths
 
+## Properties
+| Property  | Value |
+|-----------|-------|
+| ID   | :overarch.concepts/choice|
 ## Superordinates
 | Concept | Description |
 |---|---|

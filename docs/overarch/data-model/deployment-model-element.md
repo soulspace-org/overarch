@@ -3,9 +3,11 @@
 ## Description
 An element in the deployment model.
 
-
-## Tags
-deployment-model
+## Properties
+| Property  | Value |
+|-----------|-------|
+| ID   | :overarch.data-model/deployment-model-element|
+| Tags      | deployment-model |
 
 ## Inherits From
 [model-element](../../overarch/data-model/model-element.md), [technical-element](../../overarch/data-model/technical-element.md)

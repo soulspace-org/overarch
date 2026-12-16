@@ -3,6 +3,10 @@
 ## Description
 A method of a class or interface in the code model.
 
+## Properties
+| Property  | Value |
+|-----------|-------|
+| ID   | :overarch.concepts/method|
 ## Features
 | Concept | Description |
 |---|---|

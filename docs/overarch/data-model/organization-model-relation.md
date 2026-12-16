@@ -3,9 +3,11 @@
 ## Description
 A relation in the organization model
 
-
-## Tags
-organization-model
+## Properties
+| Property  | Value |
+|-----------|-------|
+| ID   | :overarch.data-model/organization-model-relation|
+| Tags      | organization-model |
 
 ## Inherits From
 [organization-model-element](../../overarch/data-model/organization-model-element.md), [model-relation](../../overarch/data-model/model-relation.md)

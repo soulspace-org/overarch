@@ -3,9 +3,11 @@
 ## Description
 A permission, entitlement or access right for some action e.g. in a system.
 
-
-## Tags
-role-model
+## Properties
+| Property  | Value |
+|-----------|-------|
+| ID   | :overarch.data-model/permission|
+| Tags      | role-model |
 
 ## Inherits From
 [role-model-node](../../overarch/data-model/role-model-node.md)

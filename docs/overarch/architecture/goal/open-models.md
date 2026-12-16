@@ -3,6 +3,10 @@
 ## Description
 The knowledge captured in the models shall be open and accessible for other tools
 
+## Properties
+| Property  | Value |
+|-----------|-------|
+| ID   | :overarch.architecture.goal/open-models|
 
 ## Documentation
 Capturing knowledge in a model is a big effort which is often lost

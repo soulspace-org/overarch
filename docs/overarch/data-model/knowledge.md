@@ -3,9 +3,11 @@
 ## Description
 A knowledge element in the process model, representing understanding and expertise.
 
-
-## Tags
-process-model
+## Properties
+| Property  | Value |
+|-----------|-------|
+| ID   | :overarch.data-model/knowledge|
+| Tags      | process-model |
 
 ## Inherits From
 [process-model-node](../../overarch/data-model/process-model-node.md)

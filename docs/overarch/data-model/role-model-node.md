@@ -3,9 +3,11 @@
 ## Description
 A node in the role model.
 
-
-## Tags
-role-model
+## Properties
+| Property  | Value |
+|-----------|-------|
+| ID   | :overarch.data-model/role-model-node|
+| Tags      | role-model |
 
 ## Inherits From
 [role-model-element](../../overarch/data-model/role-model-element.md), [model-node](../../overarch/data-model/model-node.md)

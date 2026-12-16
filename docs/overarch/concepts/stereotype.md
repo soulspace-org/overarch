@@ -3,6 +3,10 @@
 ## Description
 A stereotype in the code model.
 
+## Properties
+| Property  | Value |
+|-----------|-------|
+| ID   | :overarch.concepts/stereotype|
 
 ## Concept Map
 ![Concept Map of Overarch](../../overarch/concepts/concept-view.png)

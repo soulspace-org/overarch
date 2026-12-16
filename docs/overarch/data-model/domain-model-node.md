@@ -3,9 +3,11 @@
 ## Description
 A node in the domain model.
 
-
-## Tags
-domain-model
+## Properties
+| Property  | Value |
+|-----------|-------|
+| ID   | :overarch.data-model/domain-model-node|
+| Tags      | domain-model |
 
 ## Inherits From
 [model-node](../../overarch/data-model/model-node.md), [domain-model-element](../../overarch/data-model/domain-model-element.md)

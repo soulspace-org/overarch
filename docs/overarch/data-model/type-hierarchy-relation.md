@@ -3,9 +3,11 @@
 ## Description
 A relation that establishes a type hierarchy.
 
-
-## Tags
-code-model
+## Properties
+| Property  | Value |
+|-----------|-------|
+| ID   | :overarch.data-model/type-hierarchy-relation|
+| Tags      | code-model |
 
 ## Inherits From
 [code-model-relation](../../overarch/data-model/code-model-relation.md)

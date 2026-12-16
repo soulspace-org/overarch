@@ -3,9 +3,11 @@
 ## Description
 The model path should be watched for changes and the model should be reloaded when changes are detected.
 
-
-## Tags
-functional
+## Properties
+| Property  | Value |
+|-----------|-------|
+| ID   | :overarch.architecture.requirement/watch-model-path|
+| Tags      | functional |
 
 ## Documentation
 

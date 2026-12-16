@@ -3,15 +3,17 @@
 ## Description
 An element for describing a view.
 
-
-## Tags
-view-model
+## Properties
+| Property  | Value |
+|-----------|-------|
+| ID   | :overarch.data-model/view|
+| Tags      | view-model |
 
 ## Inherits From
 [element](../../overarch/data-model/element.md)
 
 ## Inherited by
-[organization-structure-view](../../overarch/data-model/organization-structure-view.md), [state-machine-view](../../overarch/data-model/state-machine-view.md), [architecture-view](../../overarch/data-model/architecture-view.md), [deployment-view](../../overarch/data-model/deployment-view.md), [use-case-view](../../overarch/data-model/use-case-view.md), [deployment-structure-view](../../overarch/data-model/deployment-structure-view.md), [glossary-view](../../overarch/data-model/glossary-view.md), [code-view](../../overarch/data-model/code-view.md), [concept-view](../../overarch/data-model/concept-view.md), [model-view](../../overarch/data-model/model-view.md), [system-structure-view](../../overarch/data-model/system-structure-view.md)
+[system-structure-view](../../overarch/data-model/system-structure-view.md), [concept-view](../../overarch/data-model/concept-view.md), [architecture-view](../../overarch/data-model/architecture-view.md), [code-view](../../overarch/data-model/code-view.md), [state-machine-view](../../overarch/data-model/state-machine-view.md), [model-view](../../overarch/data-model/model-view.md), [glossary-view](../../overarch/data-model/glossary-view.md), [deployment-structure-view](../../overarch/data-model/deployment-structure-view.md), [deployment-view](../../overarch/data-model/deployment-view.md), [organization-structure-view](../../overarch/data-model/organization-structure-view.md), [use-case-view](../../overarch/data-model/use-case-view.md)
 
 ## Fields
 ### include

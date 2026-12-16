@@ -4,9 +4,11 @@
 A package in the code model.
           Packages provide a hierarchical structure for the organisation of the elements of the class model.
 
-
-## Tags
-code-model
+## Properties
+| Property  | Value |
+|-----------|-------|
+| ID   | :overarch.data-model/package|
+| Tags      | code-model |
 
 ## Inherits From
 [code-model-node](../../overarch/data-model/code-model-node.md)

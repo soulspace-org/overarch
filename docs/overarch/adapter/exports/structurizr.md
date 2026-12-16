@@ -3,8 +3,11 @@
 ## Description
 Contains the implementation of the Structurizr export.
 
-## Parent
-[Overarch CLI](../../../overarch/architecture/overarch-cli.md)
+## Properties
+| Property  | Value |
+|-----------|-------|
+| ID   | :overarch.adapter.exports/structurizr|
+| Parent    | [Overarch CLI](../../../overarch/architecture/overarch-cli.md)|
 ## Outgoing Synchronous Requests 
 | From | Name | To | Technology | Description |
 |---|---|---|---|---|

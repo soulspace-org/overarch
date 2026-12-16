@@ -3,9 +3,11 @@
 ## Description
 A node which may have an optional field.
 
-
-## Tags
-code-model
+## Properties
+| Property  | Value |
+|-----------|-------|
+| ID   | :overarch.data-model/optional-node|
+| Tags      | code-model |
 
 ## Inherited by
 [function](../../overarch/data-model/function.md), [parameter](../../overarch/data-model/parameter.md), [method](../../overarch/data-model/method.md), [field](../../overarch/data-model/field.md)

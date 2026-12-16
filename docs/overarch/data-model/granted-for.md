@@ -3,9 +3,11 @@
 ## Description
 A relationship between a permission and a role.
 
-
-## Tags
-role-model
+## Properties
+| Property  | Value |
+|-----------|-------|
+| ID   | :overarch.data-model/granted-for|
+| Tags      | role-model |
 
 ## Inherits From
 [role-model-relation](../../overarch/data-model/role-model-relation.md)

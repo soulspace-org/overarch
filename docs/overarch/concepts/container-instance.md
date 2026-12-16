@@ -3,6 +3,10 @@
 ## Description
 Deployed instance of a container in the deployment model
 
+## Properties
+| Property  | Value |
+|-----------|-------|
+| ID   | :overarch.concepts/container-instance|
 
 ## Concept Map
 ![Concept Map of Overarch](../../overarch/concepts/concept-view.png)

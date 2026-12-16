@@ -3,6 +3,10 @@
 ## Description
 Model can be queried to answer specific questions or to select a specific subset of the model.
 
+## Properties
+| Property  | Value |
+|-----------|-------|
+| ID   | :overarch.architecture.goal/queryably-models|
 
 ## Documentation
 

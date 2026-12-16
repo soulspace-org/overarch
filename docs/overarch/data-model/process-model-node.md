@@ -3,9 +3,11 @@
 ## Description
 A node in the process model
 
-
-## Tags
-process-model
+## Properties
+| Property  | Value |
+|-----------|-------|
+| ID   | :overarch.data-model/process-model-node|
+| Tags      | process-model |
 
 ## Inherits From
 [model-node](../../overarch/data-model/model-node.md), [process-model-element](../../overarch/data-model/process-model-element.md)

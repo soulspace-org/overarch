@@ -6,9 +6,11 @@ An actor (role) in a use case model.
           If the architecture model contains persons or systems acting with
           the use cases, you can replace the actors with these elements.
 
-
-## Tags
-use-case-model
+## Properties
+| Property  | Value |
+|-----------|-------|
+| ID   | :overarch.data-model/actor|
+| Tags      | use-case-model |
 
 ## Inherits From
 [use-case-model-node](../../overarch/data-model/use-case-model-node.md)

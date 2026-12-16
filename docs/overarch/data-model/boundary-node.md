@@ -3,9 +3,11 @@
 ## Description
 A grouping of elements belonging together in a context.
 
-
-## Tags
-architecture-model, concept-model
+## Properties
+| Property  | Value |
+|-----------|-------|
+| ID   | :overarch.data-model/boundary-node|
+| Tags      | architecture-model, concept-model |
 
 ## Inherited by
 [enterprise-boundary](../../overarch/data-model/enterprise-boundary.md), [context-boundary](../../overarch/data-model/context-boundary.md)

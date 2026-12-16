@@ -4,9 +4,11 @@
 The deployment structure view is a graphical view.
           It shows the hierarchy of the infrastructure and deployments as an organigram.
 
-
-## Tags
-view-model
+## Properties
+| Property  | Value |
+|-----------|-------|
+| ID   | :overarch.data-model/deployment-structure-view|
+| Tags      | view-model |
 
 ## Inherits From
 [view](../../overarch/data-model/view.md)

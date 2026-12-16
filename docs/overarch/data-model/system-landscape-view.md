@@ -8,9 +8,11 @@ The system landscape view is a static architectural view.
           which play a role in the broader context of the system under
           description.
 
-
-## Tags
-view-model
+## Properties
+| Property  | Value |
+|-----------|-------|
+| ID   | :overarch.data-model/system-landscape-view|
+| Tags      | view-model |
 
 ## Inherits From
 [architecture-view](../../overarch/data-model/architecture-view.md)

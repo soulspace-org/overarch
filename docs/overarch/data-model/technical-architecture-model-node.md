@@ -3,15 +3,17 @@
 ## Description
 A technical node in the architecture model.
 
-
-## Tags
-architecture-model
+## Properties
+| Property  | Value |
+|-----------|-------|
+| ID   | :overarch.data-model/technical-architecture-model-node|
+| Tags      | architecture-model |
 
 ## Inherits From
 [architecture-model-node](../../overarch/data-model/architecture-model-node.md), [technical-element](../../overarch/data-model/technical-element.md)
 
 ## Inherited by
-[component](../../overarch/data-model/component.md), [system](../../overarch/data-model/system.md), [container](../../overarch/data-model/container.md)
+[container](../../overarch/data-model/container.md), [component](../../overarch/data-model/component.md), [system](../../overarch/data-model/system.md)
 
 ## Fields
 ### subtype

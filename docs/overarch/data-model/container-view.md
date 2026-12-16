@@ -6,9 +6,11 @@ The container view is a static architectural view.
           the interactions between these containers and with it's environment
           consisting of users and external systems.
 
-
-## Tags
-view-model
+## Properties
+| Property  | Value |
+|-----------|-------|
+| ID   | :overarch.data-model/container-view|
+| Tags      | view-model |
 
 ## Inherits From
 [architecture-view](../../overarch/data-model/architecture-view.md)

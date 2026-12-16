@@ -5,9 +5,11 @@ The (system) context view is a static architectural view.
           It shows the system under description and the interactions with it's
           environment consisting of users and external systems.
 
-
-## Tags
-view-model
+## Properties
+| Property  | Value |
+|-----------|-------|
+| ID   | :overarch.data-model/context-view|
+| Tags      | view-model |
 
 ## Inherits From
 [architecture-view](../../overarch/data-model/architecture-view.md)

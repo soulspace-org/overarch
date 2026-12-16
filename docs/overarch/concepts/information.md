@@ -3,6 +3,10 @@
 ## Description
 Information in the process model.
 
+## Properties
+| Property  | Value |
+|-----------|-------|
+| ID   | :overarch.concepts/information|
 ## Other Relations
 | From | Name | To | Description |
 |---|---|---|---|

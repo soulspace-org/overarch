@@ -3,6 +3,10 @@
 ## Description
 A specific area of knowledge, activity or subject matter. Part of the problem space.
 
+## Properties
+| Property  | Value |
+|-----------|-------|
+| ID   | :overarch.concepts/domain|
 
 ## Concept Map
 ![Concept Map of Overarch](../../overarch/concepts/concept-view.png)

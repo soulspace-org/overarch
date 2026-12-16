@@ -3,9 +3,11 @@
 ## Description
 For models to be composeable, the IDs for elements of Overarch models must be namespaced to avoid clashes across different models.
 
-
-## Tags
-functional
+## Properties
+| Property  | Value |
+|-----------|-------|
+| ID   | :overarch.architecture.requirement/namespaced-ids|
+| Tags      | functional |
 
 ## Documentation
 

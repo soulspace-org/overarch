@@ -3,6 +3,10 @@
 ## Description
 A namespace in the code model.
 
+## Properties
+| Property  | Value |
+|-----------|-------|
+| ID   | :overarch.concepts/namespace|
 ## Features
 | Concept | Description |
 |---|---|

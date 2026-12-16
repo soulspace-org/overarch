@@ -3,6 +3,10 @@
 ## Description
 An Overarch model shall capture architectural knowledge on different levels (e.g. enterprise, business, system, code, deployment).
 
+## Properties
+| Property  | Value |
+|-----------|-------|
+| ID   | :overarch.architecture.goal/knowledge-models|
 
 ## Documentation
 The central goal for Overarch is to provide a facility to capturing

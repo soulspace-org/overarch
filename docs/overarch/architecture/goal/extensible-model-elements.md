@@ -3,6 +3,10 @@
 ## Description
 Model elements are open and can be extended with additional information.
 
+## Properties
+| Property  | Value |
+|-----------|-------|
+| ID   | :overarch.architecture.goal/extensible-model-elements|
 
 ## Documentation
 

@@ -5,9 +5,11 @@ The use case view is a behavioural view of the (functional) requirements.
           It shows the actors of the system and the use cases to provide
           an overview of the functionality of the system under description.
 
-
-## Tags
-view-model
+## Properties
+| Property  | Value |
+|-----------|-------|
+| ID   | :overarch.data-model/use-case-view|
+| Tags      | view-model |
 
 ## Inherits From
 [view](../../overarch/data-model/view.md)

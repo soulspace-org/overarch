@@ -3,6 +3,10 @@
 ## Description
 Models from different sources can be composed to form a larger model.
 
+## Properties
+| Property  | Value |
+|-----------|-------|
+| ID   | :overarch.architecture.goal/composeable-models|
 
 ## Documentation
 

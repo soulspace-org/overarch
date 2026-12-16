@@ -3,8 +3,11 @@
 ## Description
 Contains a stateful representation of the model and accessor functions to the model state.
 
-## Parent
-[Overarch CLI](../../overarch/architecture/overarch-cli.md)
+## Properties
+| Property  | Value |
+|-----------|-------|
+| ID   | :overarch.application/model-repository|
+| Parent    | [Overarch CLI](../../overarch/architecture/overarch-cli.md)|
 ## Incoming Synchronous Requests 
 | From | Name | To | Technology | Description |
 |---|---|---|---|---|

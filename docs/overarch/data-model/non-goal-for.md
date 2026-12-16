@@ -3,9 +3,11 @@
 ## Description
 A relation between a non-goal and other elements.
 
-
-## Tags
-process-model
+## Properties
+| Property  | Value |
+|-----------|-------|
+| ID   | :overarch.data-model/non-goal-for|
+| Tags      | process-model |
 
 ## Inherits From
 [process-model-relation](../../overarch/data-model/process-model-relation.md)

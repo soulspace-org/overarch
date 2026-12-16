@@ -3,6 +3,10 @@
 ## Description
 A capability in the process model, e.g. a business capability or a technical capability.
 
+## Properties
+| Property  | Value |
+|-----------|-------|
+| ID   | :overarch.concepts/capability|
 ## Other Relations
 | From | Name | To | Description |
 |---|---|---|---|

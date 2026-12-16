@@ -3,9 +3,11 @@
 ## Description
 A relation in the architecture model.
 
-
-## Tags
-architecture-model
+## Properties
+| Property  | Value |
+|-----------|-------|
+| ID   | :overarch.data-model/architecture-model-relation|
+| Tags      | architecture-model |
 
 ## Inherits From
 [architecture-model-element](../../overarch/data-model/architecture-model-element.md), [model-relation](../../overarch/data-model/model-relation.md)

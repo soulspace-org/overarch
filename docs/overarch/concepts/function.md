@@ -3,6 +3,10 @@
 ## Description
 A function in the code model.
 
+## Properties
+| Property  | Value |
+|-----------|-------|
+| ID   | :overarch.concepts/function|
 ## Features
 | Concept | Description |
 |---|---|

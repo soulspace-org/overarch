@@ -3,6 +3,10 @@
 ## Description
 A parameter of a method or function in the code model.
 
+## Properties
+| Property  | Value |
+|-----------|-------|
+| ID   | :overarch.concepts/parameter|
 ## Feature of
 | Concept | Description |
 |---|---|

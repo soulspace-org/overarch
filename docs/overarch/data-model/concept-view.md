@@ -4,9 +4,11 @@
 The concept view is a graphical view.
           It shows the concepts as a concept map with the relations between the concepts.
 
-
-## Tags
-view-model
+## Properties
+| Property  | Value |
+|-----------|-------|
+| ID   | :overarch.data-model/concept-view|
+| Tags      | view-model |
 
 ## Inherits From
 [view](../../overarch/data-model/view.md)

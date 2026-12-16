@@ -3,6 +3,10 @@
 ## Description
 An instruction to perform a specific action or operation within the domain. Part of the solution space.
 
+## Properties
+| Property  | Value |
+|-----------|-------|
+| ID   | :overarch.concepts/command|
 ## Other Relations
 | From | Name | To | Description |
 |---|---|---|---|

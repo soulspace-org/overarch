@@ -5,9 +5,11 @@ The dynamic view is an architectural and behavioural view.
           It shows the order of some interactions between elements of the
           architecture.
 
-
-## Tags
-view-model
+## Properties
+| Property  | Value |
+|-----------|-------|
+| ID   | :overarch.data-model/dynamic-view|
+| Tags      | view-model |
 
 ## Inherits From
 [architecture-view](../../overarch/data-model/architecture-view.md)

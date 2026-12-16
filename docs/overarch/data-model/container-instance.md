@@ -6,9 +6,11 @@ An element of the deployment model of the system under description.
           of the architecture model, deployed on a node, e.g. the instance
           of a service container in a test or production environment.
 
-
-## Tags
-deployment-model
+## Properties
+| Property  | Value |
+|-----------|-------|
+| ID   | :overarch.data-model/container-instance|
+| Tags      | deployment-model |
 
 ## Inherits From
 [deployment-model-node](../../overarch/data-model/deployment-model-node.md)

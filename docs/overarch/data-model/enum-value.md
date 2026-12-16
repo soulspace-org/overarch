@@ -3,9 +3,11 @@
 ## Description
 A value of an enumeration in the code model.
 
-
-## Tags
-code-model
+## Properties
+| Property  | Value |
+|-----------|-------|
+| ID   | :overarch.data-model/enum-value|
+| Tags      | code-model |
 
 ## Inherits From
 [code-model-node](../../overarch/data-model/code-model-node.md)

@@ -3,6 +3,10 @@
 ## Description
 A field of a class, namespace or schema in the code model.
 
+## Properties
+| Property  | Value |
+|-----------|-------|
+| ID   | :overarch.concepts/field|
 ## Feature of
 | Concept | Description |
 |---|---|

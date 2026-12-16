@@ -3,6 +3,10 @@
 ## Description
 A use case in the use case model.
 
+## Properties
+| Property  | Value |
+|-----------|-------|
+| ID   | :overarch.concepts/use-case|
 ## Other Relations
 | From | Name | To | Description |
 |---|---|---|---|

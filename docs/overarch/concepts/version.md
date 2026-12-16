@@ -3,6 +3,10 @@
 ## Description
 A version of an artifact in the process model
 
+## Properties
+| Property  | Value |
+|-----------|-------|
+| ID   | :overarch.concepts/version|
 ## Other Relations
 | From | Name | To | Description |
 |---|---|---|---|

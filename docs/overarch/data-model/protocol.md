@@ -4,9 +4,11 @@
 A protocol in the code model.
           A protocol defines related functions.
 
-
-## Tags
-code-model
+## Properties
+| Property  | Value |
+|-----------|-------|
+| ID   | :overarch.data-model/protocol|
+| Tags      | code-model |
 
 ## Inherits From
 [code-model-node](../../overarch/data-model/code-model-node.md)

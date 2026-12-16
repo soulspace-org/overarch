@@ -3,11 +3,12 @@
 ## Description
 CLI tool for the generation of value from the knowledge.
 
-## Parent
-[Overarch](../../overarch/architecture/overarch.md)
-
-## Technology
-Clojure
+## Properties
+| Property  | Value |
+|-----------|-------|
+| ID   | :overarch.architecture/overarch-cli|
+| Parent    | [Overarch](../../overarch/architecture/overarch.md)|
+| Technology      | Clojure |
 ## Components
 | Component | Description |
 |---|---|

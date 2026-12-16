@@ -3,8 +3,11 @@
 ## Description
 Contains the implementation of a template engine for Comb templates.
 
-## Parent
-[Overarch CLI](../../../overarch/architecture/overarch-cli.md)
+## Properties
+| Property  | Value |
+|-----------|-------|
+| ID   | :overarch.adapter.template/comb|
+| Parent    | [Overarch CLI](../../../overarch/architecture/overarch-cli.md)|
 
 
 ## Navigation

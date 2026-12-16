@@ -3,9 +3,11 @@
 ## Description
 A concept in the (ubiquous) language of the system.
 
-
-## Tags
-concept-model
+## Properties
+| Property  | Value |
+|-----------|-------|
+| ID   | :overarch.data-model/concept|
+| Tags      | concept-model |
 
 ## Inherits From
 [concept-model-node](../../overarch/data-model/concept-model-node.md)

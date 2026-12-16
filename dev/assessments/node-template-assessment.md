@@ -1,60 +1,106 @@
 # Assessment: `node.md.cmb`
 
-**Date:** October 29, 2026  
-**Subject:** `templates/docs/node.md.cmb`
+**Date:** December 16, 2026 (second pass, after the template changes of the same day)  
+**Subject:** [templates/docs/node.md.cmb](../../templates/docs/node.md.cmb)  
+**Supersedes:** the earlier assessments of October 29 and December 16, 2026
 
 ## Verdict
 
-The template is **not complete with respect to the current model elements**, and it is **inconsistent with the data model in several executable queries**. It works as a selective node summary, rendering common descriptive metadata and a useful subset of containment, relation, and view information. It should not be treated as a complete representation of a model node or all relations attached to it.
+The template is **still selective, not complete**. This pass fixed three of the earlier defects (the `:implementation` direction, the method parameters and the process-view heading). It also added several sections (`:permission-of`, `:collaborates-with`, transitions, `:level`, ID). Two of the new sections are broken: **Transitions** and **Collaborations** both pass the wrong kind of data to the table helpers. Roughly half of the relation types and most node families still have no output.
 
-The generation config applies it to each `:model-node?` except `:field` and `:method`; those two are instead emitted inside their parent node's documentation. See [the node documentation generation entry](templates/gencfg.edn#L53-L56). The runtime model inventory is defined by [the node and relation type sets](src/org/soulspace/overarch/domain/element.clj#L176-L201), not just by the groups currently listed in the template.
+The generation config applies the template to every `:model-node?` except `:field`, `:method` and `:function` (see [gencfg.edn](../../templates/gencfg.edn)). Fields and methods are emitted inside the page of their parent. The node and relation inventory is defined in [element.clj](../../src/org/soulspace/overarch/domain/element.clj).
 
-## Coverage
+This assessment is a static review. The template was not rendered.
 
-### Node data and element families
+## Changes since the previous pass
 
-The common header renders the node name, element type, and description, with conditional sections for technology, tags, documentation, and `:doc/links` ([template metadata sections](templates/docs/node.md.cmb#L50-L84)). These are useful but not all declared model-element attributes: the model-element spec also permits `:subtype`, `:maturity`, `:external`, and `:collapsed` ([model-element spec](src/org/soulspace/overarch/domain/spec.clj#L51-L59)), none of which is rendered generally.
+| Change | Assessment |
+|---|---|
+| `:implementation` now uses `referred-nodes` for "Implements" | Correct for a class (it lists its interfaces). The reverse direction is now missing, see below. |
+| Method parameters use `(m/children model method)` | Fixed. |
+| Process view is headed "Process View" | Fixed. |
+| Properties table gained an **ID** row | Done. |
+| `:level` is rendered under a "Level" heading | Done, but outside the Properties table. |
+| "Permission of" and "Permissions" sections for `:permission-of` | Correct directions. `:element` was added to `type->name` in [text.clj](../../templates/lib/text.clj), so the heading reads "Element". |
+| Leading blank lines for Forks and Joins | Done. |
+| Local `type->name` removed from the template | Fine. It was unused. |
+| Two element reports added to [gencfg.edn](../../templates/gencfg.edn) | Unrelated to this template. |
 
-Containment documentation covers some families, including concepts, organizations, architecture nodes, deployment nodes, and state-machine states ([containment sections](templates/docs/node.md.cmb#L270-L415)). There is no equivalent general coverage for many valid node types, including permissions, container instances, process/domain elements such as constraints and regulations, and code elements such as enums, functions, namespaces, protocols, schemas, and parameters. Fields and methods receive special handling, but the code section itself still marks functions and enums as future work ([code section](templates/docs/node.md.cmb#L670-L719)). Some omitted types can appear in selected relation sections, but that is not a complete fallback for all node types or their attributes.
+## Defects
 
-### Relations
-
-The template handles selected relation types explicitly: for example `:is-a`, `:has`, `:uses`, `:extends`, deployment relations, and several technical architecture relations. Its “Other Relations” section only collects `:rel` relations ([relation sections](templates/docs/node.md.cmb#L428-L454)); the initially computed general referring/referred relation collections are not used as a catch-all ([template bindings](templates/docs/node.md.cmb#L29-L46)). As a result, relation families in the model such as `:response`, `:step`, `:generalizes`, `:part-of`, `:triggers`, `:collaborates-with`, `:transition`, and most code-model relations have no general rendering path. The current model inventories these across the architecture, code, concept, domain, state-machine, organization, use-case, and process models ([relation type definitions](src/org/soulspace/overarch/domain/element.clj#L28-L46), [additional relation type definitions](src/org/soulspace/overarch/domain/element.clj#L55-L84), [use-case and organization relations](src/org/soulspace/overarch/domain/element.clj#L110-L131), [process relations](src/org/soulspace/overarch/domain/element.clj#L148-L158)).
-
-## Data-Model Inconsistencies
-
-These are not merely absent headings: the following filters use element keywords that do not match the runtime model types, so valid model data will not satisfy them:
-
-| Template query | Runtime model type | Effect |
+| # | Defect | Effect |
 |---|---|---|
-| `:systems` ([two locations](templates/docs/node.md.cmb#L215-L218), [containment location](templates/docs/node.md.cmb#L316-L319)) | `:system` ([architecture node types](src/org/soulspace/overarch/domain/element.clj#L35-L46)) | Responsibility and child-system lists remain empty for valid `:system` nodes. |
-| `:includes` ([use-case sections](templates/docs/node.md.cmb#L475-L501)) | `:include` ([use-case relation types](src/org/soulspace/overarch/domain/element.clj#L110-L120)) | Include-related use cases are not found. |
-| `:input-for`, `:output-for` ([process sections](templates/docs/node.md.cmb#L510-L530)) | `:input-of`, `:output-of` ([process relation types](src/org/soulspace/overarch/domain/element.clj#L154-L158)) | Input/output artifact and process sections are not found. |
+| 1 | **Transitions** (line 444) filters `children` for `:join` nodes, a copy-paste error. It then passes those nodes to `md/relation-description-table`, which expects relations. | Wrong data. With joins it renders rows built from nodes with no `:from`/`:to`. With no joins it renders nothing. State transitions are never shown. |
+| 2 | **Collaborations** (line 310) passes `referred-relations` to `md/node-description-table`, which expects nodes. | Rows link to relations instead of organization units. Relations usually have no `:name`, so the links are empty. Only the outgoing direction is covered, and the partner may be an organization, not only an org-unit. |
+| 3 | The instance sections still pass `:version` and `:type`, and the artifact section passes `:subject` (lines 578, 670, 676). The helper uses the argument only as the column heading. | The headings read "Version" and "Type". "Instances" should list container instances. |
+| 4 | There is no "Implemented by" section for `:implementation`. | An interface page no longer lists its implementers. Before the fix it listed them under the wrong heading. |
+| 5 | Minor: `properties-table` was removed, but the bindings `instance-of`, `instances`, `version-of`, `versions`, `requires` and `parent` are still unused. Several `##` headings still lack a leading blank line (Concepts, Systems, Containers, Packages and others). The Properties table cells lack a space before `\|` for some rows. | Dead code and cosmetic problems. |
 
-For example, the model uses singular `:include`, while the template queries plural `:includes`:
+## Missing properties
 
-```clojure
-;; Template
-(m/referred-nodes model e {:el :includes})
+| Property | Status |
+|---|---|
+| `:collapsed` | Not rendered. It is view-related, so low priority. |
+| Use case `:ext-points` | Documented in [modelling.md](../../doc/topics/modelling.md). Not rendered. (`:level` is now rendered.) |
+| Code attributes `:type`, `:scope`, `:visibility`, `:abstract`, `:optional`, `:value`, `:stereotype` | Used by the PlantUML code renderer ([uml.clj](../../templates/lib/plantuml/uml.clj)). Fields and methods show only `:type` and `:desc`. Other code nodes show none. |
+| Relation attributes | The relation tables show from, name, to, `:tech` (technical tables only) and `:desc`. The relation type, `:maturity`, `:tags`, `:doc` and `:index` are missing. |
+| `:doc/links` | Rendered, but it appears in neither the spec nor the documentation. |
 
-;; Runtime model relation type
-:include
-```
+## Missing relations
 
-There is also a direction mismatch for responsibility. The template binds `responsible-for` from `m/referred-nodes` and uses it for “Responsibility for …” sections ([binding and sections](templates/docs/node.md.cmb#L37-L38), [responsibility output](templates/docs/node.md.cmb#L208-L246)). The model API defines `responsible-for` as `m/referring-nodes` and `responsibility-of` as `m/referred-nodes` ([responsibility navigation API](src/org/soulspace/overarch/adapter/template/model_api.clj#L558-L565)). Consequently, those “for” sections inspect the opposite endpoint from the API's meaning.
+There is no generic fallback. The bindings `referring-nodes`, `referred-nodes`, `referring-relations` and `referred-relations` at the top of the template are never rendered. "Other Relations" covers `:rel` only.
 
-Two further output defects are visible in the template:
+### Not rendered at all
 
-- The “Including Use Cases” section is emitted twice with the same query ([first occurrence](templates/docs/node.md.cmb#L475-L477), [duplicate occurrence](templates/docs/node.md.cmb#L487-L489)). Both currently use the invalid `:includes` keyword.
-- The instance sections pass `:version` and `:type` as the table type for instance nodes ([instance sections](templates/docs/node.md.cmb#L637-L645)). The table helper uses that argument as the displayed type heading rather than deriving each row's actual element type ([table helper](templates/lib/markdown.clj#L176-L183)); this can mislabel instances.
+| Relation | Typical referring → referred |
+|---|---|
+| `:response` | callee → caller (system, container, component, person) |
+| `:step` | step between architecture nodes in a dynamic view |
+| `:generalizes` | actor → actor, use case → use case |
+| `:part-of` | concept → concept |
+| `:triggers` | domain event or policy → command or event |
+| `:transition` | state ↔ state (including start, end, fork, join, choice and history states). The new section is broken (defect 1). |
+| `:granted-for` | permission → role |
+| `:aggregation`, `:association`, `:composition`, `:dependency` | class, interface, enum or schema → class, interface, enum or schema |
+| `:constraint-for`, `:control-for`, `:decision-for` | constraint, control or decision → target node |
+| `:goal-for`, `:non-goal-for` | goal or non-goal → target node |
+| `:regulation-for`, `:risk-for`, `:test-for` | regulation, risk or test → target node |
+| `:stakeholder-of` | stakeholder → target node |
 
-## Conclusion and Recommendations
+### Partially rendered
 
-The template is not complete, and it has data-model inconsistencies that cause valid data to disappear or be shown under an incorrect direction/type. The most important fixes are:
+| Relation | Rendered | Missing |
+|---|---|---|
+| `:collaborates-with` | Outgoing relations only, rendered incorrectly (defect 2) | Correct rendering, plus the incoming direction (organization or org-unit ↔ organization or org-unit) |
+| `:implements` | Process, use case, requirement, decision and state machine, in both directions | All other node types (for example a component or class implementing a capability) |
+| `:role-in` | Targets process, organization and org-unit. Roles are shown as persons only. | Other targets, such as systems |
+| `:responsible-for` | Targets context-boundary, system, container and capability. Responsible parties organization and org-unit. | Targets: component, process, regulation, person. Responsible parties: person and other source types. |
+| `:required-for` | Capability targets only | What is required for this node (`requires` is bound but not rendered) |
+| `:contained-in` | Children of selected types, plus the first parent | Children of the types listed below, and parents beyond the first |
+| `:deployed-to` | Containers deployed to nodes | `:container-instance` and `:artifact` as sources |
+| `:implementation` | Interfaces implemented by a class | Implementers of an interface (defect 4) |
+| `:inheritance` | Both directions, as plain link lists | Descriptions |
 
-1. Align every queried `:el` keyword with the runtime type sets and verify relation endpoint direction against `model_api.clj`.
-2. Add a generic relation fallback for all referring and referred relations not already rendered by specialized sections; retain the technical relation tables where their extra technology column is useful.
-3. Decide and document the intended scope for omitted node families and optional attributes. If completeness is intended, render those families and fields; otherwise describe this as selective documentation.
-4. Add focused template-render tests for the mismatched keywords, responsibility direction, duplicate section, and instance type labels.
+### Node types without a containment section
 
-**Overall:** useful but selective; **not complete** and **not fully consistent with the data model**.
+- **Roles and permissions:** person, permission
+- **Deployment:** container-instance, artifact
+- **Use cases and states:** use-case, actor, state-machine
+- **Code:** annotation, enum, enum-value, function, namespace, parameter, protocol, schema, stereotype
+- **Process:** capability, process, regulation, constraint, control, decision, goal, information, knowledge, non-goal, requirement, risk, stakeholder, test, version
+- **Domain:** domain, bounded-context, aggregate, entity, value, domain-event, policy, command
+
+The code section still carries the TODO for functions and enums. Resolved views exist only for concept, process, use-case, system, container, component, code (package, class, interface), deployment-node and organization elements. State machines and domain elements have none.
+
+## Recommendations
+
+1. Fix defects 1–4:
+   - Transitions: use `referring-relations` and `referred-relations` with `:el :transition`, passed to `md/relation-description-table`.
+   - Collaborations: use `referring-nodes` and `referred-nodes` with `:el :collaborates-with`.
+   - Instance headings: pass `:container-instance` (or add a name for it in `type->name`).
+   - Implementers: add an "Implemented by" section from `referring-nodes` with `:el :implementation`.
+2. Add a generic relation fallback built from the unused `referring/referred-relations` bindings. It should exclude the types already covered and include a relation-type column.
+3. Add a generic children table for the node types without a section.
+4. Add the missing properties: `:ext-points` and the code attributes.
+5. Add focused render tests for transitions, collaborations, the instance headings and both `:implementation` directions.
+6. Decide whether the template is meant to be complete. If not, describe it as selective documentation.

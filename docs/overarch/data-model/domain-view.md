@@ -3,9 +3,11 @@
 ## Description
 The domain view is a graphical view.
 
-
-## Tags
-view-model
+## Properties
+| Property  | Value |
+|-----------|-------|
+| ID   | :overarch.data-model/domain-view|
+| Tags      | view-model |
 
 
 ## Navigation

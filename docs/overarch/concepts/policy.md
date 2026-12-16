@@ -3,6 +3,10 @@
 ## Description
 A rule or guideline that governs the behavior or actions within the domain. Part of the solution space.
 
+## Properties
+| Property  | Value |
+|-----------|-------|
+| ID   | :overarch.concepts/policy|
 ## Other Relations
 | From | Name | To | Description |
 |---|---|---|---|

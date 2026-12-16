@@ -3,6 +3,10 @@
 ## Description
 A class in the code model.
 
+## Properties
+| Property  | Value |
+|-----------|-------|
+| ID   | :overarch.concepts/class|
 ## Features
 | Concept | Description |
 |---|---|

@@ -3,6 +3,10 @@
 ## Description
 An organization (e.g. a company) in the organization model.
 
+## Properties
+| Property  | Value |
+|-----------|-------|
+| ID   | :overarch.concepts/organization|
 ## Features
 | Concept | Description |
 |---|---|

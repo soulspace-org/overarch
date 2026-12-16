@@ -3,6 +3,12 @@
 ## Description
 Version controlled repository (e.g. git)
 
+## Properties
+| Property  | Value |
+|-----------|-------|
+| Subtype   | database|
+| ID   | :overarch.architecture/vc-repository|
+| External  | true |
 ## Incoming Dataflows
 | From | Name | To | Technology | Description |
 |---|---|---|---|---|

@@ -3,6 +3,10 @@
 ## Description
 A decision in the process model, e.g. an architectural decision or a business decision
 
+## Properties
+| Property  | Value |
+|-----------|-------|
+| ID   | :overarch.concepts/decision|
 ## Other Relations
 | From | Name | To | Description |
 |---|---|---|---|

@@ -4,9 +4,11 @@
 The state machine view is a behavioural design view.
           It shows states and transitions of a state machine.
 
-
-## Tags
-view-model
+## Properties
+| Property  | Value |
+|-----------|-------|
+| ID   | :overarch.data-model/state-machine-view|
+| Tags      | view-model |
 
 ## Inherits From
 [view](../../overarch/data-model/view.md)

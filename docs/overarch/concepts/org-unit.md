@@ -3,6 +3,10 @@
 ## Description
 An organizational unit (e.g. a department) in the organization model.
 
+## Properties
+| Property  | Value |
+|-----------|-------|
+| ID   | :overarch.concepts/org-unit|
 ## Features
 | Concept | Description |
 |---|---|

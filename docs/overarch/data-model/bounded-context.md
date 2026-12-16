@@ -3,9 +3,11 @@
 ## Description
 A boundary within which a particular domain model is valid and consistent. Part of the solution space.
 
-
-## Tags
-domain-model
+## Properties
+| Property  | Value |
+|-----------|-------|
+| ID   | :overarch.data-model/bounded-context|
+| Tags      | domain-model |
 
 ## Inherits From
 [domain-model-node](../../overarch/data-model/domain-model-node.md)

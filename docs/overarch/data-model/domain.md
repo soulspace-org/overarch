@@ -3,9 +3,11 @@
 ## Description
 A specific area of knowledge, activity or subject matter. Part of the problem space.
 
-
-## Tags
-domain-model
+## Properties
+| Property  | Value |
+|-----------|-------|
+| ID   | :overarch.data-model/domain|
+| Tags      | domain-model |
 
 ## Inherits From
 [domain-model-node](../../overarch/data-model/domain-model-node.md)

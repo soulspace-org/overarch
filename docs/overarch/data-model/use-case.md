@@ -3,9 +3,11 @@
 ## Description
 A use case in the use case model.
 
-
-## Tags
-use-case-model
+## Properties
+| Property  | Value |
+|-----------|-------|
+| ID   | :overarch.data-model/use-case|
+| Tags      | use-case-model |
 
 ## Inherits From
 [use-case-model-node](../../overarch/data-model/use-case-model-node.md)

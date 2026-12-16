@@ -3,6 +3,10 @@
 ## Description
 A state in a state machine
 
+## Properties
+| Property  | Value |
+|-----------|-------|
+| ID   | :overarch.concepts/state|
 ## Subordinates
 | Concept | Description |
 |---|---|

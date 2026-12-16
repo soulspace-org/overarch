@@ -3,9 +3,11 @@
 ## Description
 An instruction to perform a specific action or operation within the domain.
 
-
-## Tags
-domain-model
+## Properties
+| Property  | Value |
+|-----------|-------|
+| ID   | :overarch.data-model/command|
+| Tags      | domain-model |
 
 ## Inherits From
 [domain-model-node](../../overarch/data-model/domain-model-node.md)

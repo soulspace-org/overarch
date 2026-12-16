@@ -3,6 +3,13 @@
 ## Description
 Render the views of the system.
 
+## Properties
+| Property  | Value |
+|-----------|-------|
+| ID   | :overarch.use-case/render-views|
+
+## Level
+user-goal
 ## Actors
 | Actor | Description |
 |---|---|

@@ -3,9 +3,11 @@
 ## Description
 An team in the organization model.
 
-
-## Tags
-organization-model
+## Properties
+| Property  | Value |
+|-----------|-------|
+| ID   | :overarch.data-model/team|
+| Tags      | organization-model |
 
 
 ## Navigation

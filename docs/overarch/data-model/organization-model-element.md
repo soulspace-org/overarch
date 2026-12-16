@@ -3,9 +3,11 @@
 ## Description
 An element in the organization model
 
-
-## Tags
-organization-model
+## Properties
+| Property  | Value |
+|-----------|-------|
+| ID   | :overarch.data-model/organization-model-element|
+| Tags      | organization-model |
 
 ## Inherits From
 [model-element](../../overarch/data-model/model-element.md)

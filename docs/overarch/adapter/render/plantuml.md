@@ -3,8 +3,11 @@
 ## Description
 Contains the PlantUML sprite mappings used by the templates for the PlantUML diagrams.
 
-## Parent
-[Overarch CLI](../../../overarch/architecture/overarch-cli.md)
+## Properties
+| Property  | Value |
+|-----------|-------|
+| ID   | :overarch.adapter.render/plantuml|
+| Parent    | [Overarch CLI](../../../overarch/architecture/overarch-cli.md)|
 ## Outgoing Synchronous Requests 
 | From | Name | To | Technology | Description |
 |---|---|---|---|---|

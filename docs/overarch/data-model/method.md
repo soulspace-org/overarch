@@ -3,9 +3,11 @@
 ## Description
 A method in a code model element.
 
-
-## Tags
-code-model
+## Properties
+| Property  | Value |
+|-----------|-------|
+| ID   | :overarch.data-model/method|
+| Tags      | code-model |
 
 ## Inherits From
 [scoped-node](../../overarch/data-model/scoped-node.md), [typed-node](../../overarch/data-model/typed-node.md), [code-model-node](../../overarch/data-model/code-model-node.md), [abstract-node](../../overarch/data-model/abstract-node.md), [visibility-node](../../overarch/data-model/visibility-node.md), [optional-node](../../overarch/data-model/optional-node.md)

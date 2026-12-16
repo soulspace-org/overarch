@@ -3,6 +3,10 @@
 ## Description
 A contract that defines a set of operations that a class must implement.
 
+## Properties
+| Property  | Value |
+|-----------|-------|
+| ID   | :overarch.concepts/interface|
 ## Features
 | Concept | Description |
 |---|---|

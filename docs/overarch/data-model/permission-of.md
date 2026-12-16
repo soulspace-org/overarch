@@ -3,9 +3,11 @@
 ## Description
 A relationship between a permission and an architecture node, e.g. a system.
 
-
-## Tags
-role-model
+## Properties
+| Property  | Value |
+|-----------|-------|
+| ID   | :overarch.data-model/permission-of|
+| Tags      | role-model |
 
 ## Inherits From
 [role-model-relation](../../overarch/data-model/role-model-relation.md)

@@ -3,9 +3,11 @@
 ## Description
 A node in the architecture model.
 
-
-## Tags
-architecture-model
+## Properties
+| Property  | Value |
+|-----------|-------|
+| ID   | :overarch.data-model/architecture-model-node|
+| Tags      | architecture-model |
 
 ## Inherits From
 [architecture-model-element](../../overarch/data-model/architecture-model-element.md), [model-node](../../overarch/data-model/model-node.md)

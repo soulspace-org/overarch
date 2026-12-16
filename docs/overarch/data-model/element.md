@@ -3,9 +3,11 @@
 ## Description
 An element of the Overarch data model.
 
-
-## Tags
-base-model
+## Properties
+| Property  | Value |
+|-----------|-------|
+| ID   | :overarch.data-model/element|
+| Tags      | base-model |
 
 ## Inherited by
 [model-element](../../overarch/data-model/model-element.md), [view](../../overarch/data-model/view.md)

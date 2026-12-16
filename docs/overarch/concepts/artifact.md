@@ -3,6 +3,10 @@
 ## Description
 An artifact in the process model, e.g. a document or a docker container
 
+## Properties
+| Property  | Value |
+|-----------|-------|
+| ID   | :overarch.concepts/artifact|
 ## Other Relations
 | From | Name | To | Description |
 |---|---|---|---|

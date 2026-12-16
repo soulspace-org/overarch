@@ -3,6 +3,10 @@
 ## Description
 Overarch shall not provide a fancy UI.
 
+## Properties
+| Property  | Value |
+|-----------|-------|
+| ID   | :overarch.architecture.goal/fancy-ui|
 
 ## Documentation
 Overarch leverages the power of existing editors and IDEs for editing

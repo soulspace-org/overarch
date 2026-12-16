@@ -3,6 +3,10 @@
 ## Description
 A (logical) building block of a container (e.g. a module or a layer)
 
+## Properties
+| Property  | Value |
+|-----------|-------|
+| ID   | :overarch.concepts/component|
 ## Superordinates
 | Concept | Description |
 |---|---|

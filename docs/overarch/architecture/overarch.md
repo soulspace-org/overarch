@@ -3,6 +3,10 @@
 ## Description
 An Open Architecture Knowledge Platform
 
+## Properties
+| Property  | Value |
+|-----------|-------|
+| ID   | :overarch.architecture/overarch|
 
 ## Implemented Requirements
 | Requirement | Description |

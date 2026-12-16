@@ -3,9 +3,11 @@
 ## Description
 A relation between artifacts and other process or deployment model nodes.
 
-
-## Tags
-process-model, deployment-model
+## Properties
+| Property  | Value |
+|-----------|-------|
+| ID   | :overarch.data-model/artifact-of|
+| Tags      | process-model, deployment-model |
 
 ## Inherits From
 [process-model-relation](../../overarch/data-model/process-model-relation.md)

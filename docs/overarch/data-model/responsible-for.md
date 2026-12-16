@@ -3,9 +3,11 @@
 ## Description
 A relation between organisational model nodes and architecture or deployment model elements.
 
-
-## Tags
-organization-model
+## Properties
+| Property  | Value |
+|-----------|-------|
+| ID   | :overarch.data-model/responsible-for|
+| Tags      | organization-model |
 
 ## Inherits From
 [organization-model-relation](../../overarch/data-model/organization-model-relation.md)

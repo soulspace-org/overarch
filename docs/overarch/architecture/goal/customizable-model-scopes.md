@@ -3,6 +3,10 @@
 ## Description
 The scope of the viewpoints on the model is selectable.
 
+## Properties
+| Property  | Value |
+|-----------|-------|
+| ID   | :overarch.architecture.goal/customizable-model-scopes|
 
 ## Documentation
 The scope defines which elements of the model are considered internal

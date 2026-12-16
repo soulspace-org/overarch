@@ -3,9 +3,11 @@
 ## Description
 An organization (e.g. a company) in the organization model.
 
-
-## Tags
-organization-model
+## Properties
+| Property  | Value |
+|-----------|-------|
+| ID   | :overarch.data-model/organization|
+| Tags      | organization-model |
 
 ## Inherits From
 [organization-model-node](../../overarch/data-model/organization-model-node.md)

@@ -3,9 +3,11 @@
 ## Description
 A dependency relationship between two elements in the code model.
 
-
-## Tags
-code-model
+## Properties
+| Property  | Value |
+|-----------|-------|
+| ID   | :overarch.data-model/dependency|
+| Tags      | code-model |
 
 ## Inherits From
 [code-model-relation](../../overarch/data-model/code-model-relation.md)

@@ -3,9 +3,11 @@
 ## Description
 A end state in a state machine.
 
-
-## Tags
-state-machine-model
+## Properties
+| Property  | Value |
+|-----------|-------|
+| ID   | :overarch.data-model/end-state|
+| Tags      | state-machine-model |
 
 ## Inherits From
 [state-machine-model-node](../../overarch/data-model/state-machine-model-node.md)

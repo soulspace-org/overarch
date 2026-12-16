@@ -3,9 +3,11 @@
 ## Description
 A reference to an element of the Overarch data model.
 
-
-## Tags
-ref-model
+## Properties
+| Property  | Value |
+|-----------|-------|
+| ID   | :overarch.data-model/ref|
+| Tags      | ref-model |
 
 
 ## Navigation

@@ -3,9 +3,11 @@
 ## Description
 The process view is a graphical view.
 
-
-## Tags
-view-model
+## Properties
+| Property  | Value |
+|-----------|-------|
+| ID   | :overarch.data-model/process-view|
+| Tags      | view-model |
 
 
 ## Navigation

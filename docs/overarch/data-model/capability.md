@@ -3,9 +3,11 @@
 ## Description
 A capability in the process model, representing the abilities, competencies and resources required to achieve certain outcomes.
 
-
-## Tags
-process-model
+## Properties
+| Property  | Value |
+|-----------|-------|
+| ID   | :overarch.data-model/capability|
+| Tags      | process-model |
 
 ## Inherits From
 [process-model-node](../../overarch/data-model/process-model-node.md)

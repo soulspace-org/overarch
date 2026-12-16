@@ -3,9 +3,11 @@
 ## Description
 A record of a significant event that happened in the domain that domain experts would recognize and care about. A fact in the past.
 
-
-## Tags
-domain-model
+## Properties
+| Property  | Value |
+|-----------|-------|
+| ID   | :overarch.data-model/domain-event|
+| Tags      | domain-model |
 
 ## Inherits From
 [domain-model-node](../../overarch/data-model/domain-model-node.md)

@@ -3,6 +3,10 @@
 ## Description
 Splits the flow into multiple concurrent flows
 
+## Properties
+| Property  | Value |
+|-----------|-------|
+| ID   | :overarch.concepts/fork|
 ## Superordinates
 | Concept | Description |
 |---|---|

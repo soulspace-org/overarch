@@ -3,6 +3,10 @@
 ## Description
 The generation of artifacts from the model is fully customizeable via templates.
 
+## Properties
+| Property  | Value |
+|-----------|-------|
+| ID   | :overarch.architecture.goal/template-based-artifact-generation|
 
 ## Documentation
 Users should be able to customize existing templates and create new

@@ -5,9 +5,11 @@ An element of the deployment model of the system under description.
           A node is a compound element which contains other nodes or containers
           referenced from the architecture model.
 
-
-## Tags
-deployment-model
+## Properties
+| Property  | Value |
+|-----------|-------|
+| ID   | :overarch.data-model/node|
+| Tags      | deployment-model |
 
 ## Inherits From
 [deployment-model-node](../../overarch/data-model/deployment-model-node.md)

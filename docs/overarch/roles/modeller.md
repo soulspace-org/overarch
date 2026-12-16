@@ -3,6 +3,10 @@
 ## Description
 Models the architecture of a system and specifies views of the model.
 
+## Properties
+| Property  | Value |
+|-----------|-------|
+| ID   | :overarch.roles/modeller|
 ## Other Relations
 | From | Name | To | Description |
 |---|---|---|---|

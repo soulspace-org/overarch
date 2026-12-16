@@ -4,9 +4,11 @@
 The system structure view is a graphical view.
           It shows the hierarchy of the system and its parts as an organigram.
 
-
-## Tags
-view-model
+## Properties
+| Property  | Value |
+|-----------|-------|
+| ID   | :overarch.data-model/system-structure-view|
+| Tags      | view-model |
 
 ## Inherits From
 [view](../../overarch/data-model/view.md)

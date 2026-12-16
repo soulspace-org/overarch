@@ -3,6 +3,10 @@
 ## Description
 Part of the infrastructure in the deployment model
 
+## Properties
+| Property  | Value |
+|-----------|-------|
+| ID   | :overarch.concepts/node|
 ## Features
 | Concept | Description |
 |---|---|

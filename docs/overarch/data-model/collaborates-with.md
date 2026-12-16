@@ -3,9 +3,11 @@
 ## Description
 A relation between two organisational model nodes.
 
-
-## Tags
-organization-model
+## Properties
+| Property  | Value |
+|-----------|-------|
+| ID   | :overarch.data-model/collaborates-with|
+| Tags      | organization-model |
 
 ## Inherits From
 [organization-model-relation](../../overarch/data-model/organization-model-relation.md)

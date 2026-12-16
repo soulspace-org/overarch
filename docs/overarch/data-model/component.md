@@ -3,9 +3,11 @@
 ## Description
 A compontent is a part of a container and describes a (logical) building block of a container (e.g. a module or a layer).
 
-
-## Tags
-architecture-model
+## Properties
+| Property  | Value |
+|-----------|-------|
+| ID   | :overarch.data-model/component|
+| Tags      | architecture-model |
 
 ## Inherits From
 [technical-architecture-model-node](../../overarch/data-model/technical-architecture-model-node.md)

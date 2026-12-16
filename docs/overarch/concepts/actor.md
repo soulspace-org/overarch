@@ -3,6 +3,10 @@
 ## Description
 An actor (role) in a use case model.
 
+## Properties
+| Property  | Value |
+|-----------|-------|
+| ID   | :overarch.concepts/actor|
 ## Subordinates
 | Concept | Description |
 |---|---|

@@ -3,8 +3,11 @@
 ## Description
 Contains the implementation of the JSON export.
 
-## Parent
-[Overarch CLI](../../../overarch/architecture/overarch-cli.md)
+## Properties
+| Property  | Value |
+|-----------|-------|
+| ID   | :overarch.adapter.exports/json|
+| Parent    | [Overarch CLI](../../../overarch/architecture/overarch-cli.md)|
 ## Outgoing Synchronous Requests 
 | From | Name | To | Technology | Description |
 |---|---|---|---|---|

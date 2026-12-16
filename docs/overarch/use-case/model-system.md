@@ -3,6 +3,13 @@
 ## Description
 Textually model the system in the Overarch data model.
 
+## Properties
+| Property  | Value |
+|-----------|-------|
+| ID   | :overarch.use-case/model-system|
+
+## Level
+user-goal
 ## Actors
 | Actor | Description |
 |---|---|

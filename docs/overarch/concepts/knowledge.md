@@ -3,6 +3,10 @@
 ## Description
 The understanding and skills acquired through experience and education.
 
+## Properties
+| Property  | Value |
+|-----------|-------|
+| ID   | :overarch.concepts/knowledge|
 ## Other Relations
 | From | Name | To | Description |
 |---|---|---|---|

@@ -2,6 +2,8 @@
 title Concept Model Elements
 class "enterprise-boundary" as overarch_dataModel_enterpriseBoundary <<schema>> {
 }
+class "container" as overarch_dataModel_container <<schema>> {
+}
 class "context-boundary" as overarch_dataModel_contextBoundary <<schema>> {
 }
 class "concept-model-node" as overarch_dataModel_conceptModelNode <<schema>> {
@@ -34,8 +36,6 @@ class "boundary-node" as overarch_dataModel_boundaryNode <<schema>> {
 class "person" as overarch_dataModel_person <<schema>> {
 }
 class "system" as overarch_dataModel_system <<schema>> {
-}
-class "container" as overarch_dataModel_container <<schema>> {
 }
 class "model-relation" as overarch_dataModel_modelRelation <<schema>> {
   from : keyword

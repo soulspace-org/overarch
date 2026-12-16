@@ -3,9 +3,11 @@
 ## Description
 A class in the code model.
 
-
-## Tags
-code-model
+## Properties
+| Property  | Value |
+|-----------|-------|
+| ID   | :overarch.data-model/class|
+| Tags      | code-model |
 
 ## Inherits From
 [code-model-node](../../overarch/data-model/code-model-node.md)

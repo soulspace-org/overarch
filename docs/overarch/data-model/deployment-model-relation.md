@@ -3,9 +3,11 @@
 ## Description
 A relation in the deployment model.
 
-
-## Tags
-deployment-model
+## Properties
+| Property  | Value |
+|-----------|-------|
+| ID   | :overarch.data-model/deployment-model-relation|
+| Tags      | deployment-model |
 
 ## Inherits From
 [deployment-model-element](../../overarch/data-model/deployment-model-element.md), [model-relation](../../overarch/data-model/model-relation.md)

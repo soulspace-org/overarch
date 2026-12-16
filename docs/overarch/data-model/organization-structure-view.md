@@ -4,9 +4,11 @@
 The organization structure view is a graphical view.
           It shows the hierarchy of the organization and its parts as an organigram.
 
-
-## Tags
-view-model
+## Properties
+| Property  | Value |
+|-----------|-------|
+| ID   | :overarch.data-model/organization-structure-view|
+| Tags      | view-model |
 
 ## Inherits From
 [view](../../overarch/data-model/view.md)

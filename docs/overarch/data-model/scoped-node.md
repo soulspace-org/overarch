@@ -3,9 +3,11 @@
 ## Description
 A node which may have a scope field.
 
-
-## Tags
-code-model
+## Properties
+| Property  | Value |
+|-----------|-------|
+| ID   | :overarch.data-model/scoped-node|
+| Tags      | code-model |
 
 ## Inherited by
 [method](../../overarch/data-model/method.md), [field](../../overarch/data-model/field.md)

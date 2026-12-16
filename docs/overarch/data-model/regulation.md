@@ -3,9 +3,11 @@
 ## Description
 A regulation in the process model, something that governs the requirements and constraints.
 
-
-## Tags
-process-model
+## Properties
+| Property  | Value |
+|-----------|-------|
+| ID   | :overarch.data-model/regulation|
+| Tags      | process-model |
 
 ## Inherits From
 [process-model-node](../../overarch/data-model/process-model-node.md)

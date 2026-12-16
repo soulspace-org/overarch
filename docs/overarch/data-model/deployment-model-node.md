@@ -3,9 +3,11 @@
 ## Description
 A node in the deployment model.
 
-
-## Tags
-deployment-model
+## Properties
+| Property  | Value |
+|-----------|-------|
+| ID   | :overarch.data-model/deployment-model-node|
+| Tags      | deployment-model |
 
 ## Inherits From
 [model-node](../../overarch/data-model/model-node.md), [deployment-model-element](../../overarch/data-model/deployment-model-element.md)

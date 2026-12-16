@@ -3,6 +3,13 @@
 ## Description
 Query the model with selection criteria.
 
+## Properties
+| Property  | Value |
+|-----------|-------|
+| ID   | :overarch.use-case/query-model|
+
+## Level
+user-goal
 ## Actors
 | Actor | Description |
 |---|---|

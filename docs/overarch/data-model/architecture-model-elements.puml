@@ -4,6 +4,8 @@ class "enterprise-boundary" as overarch_dataModel_enterpriseBoundary <<schema>> 
 }
 class "technical-architecture-model-relation" as overarch_dataModel_technicalArchitectureModelRelation <<schema>> {
 }
+class "container" as overarch_dataModel_container <<schema>> {
+}
 class "architecture-model-element" as overarch_dataModel_architectureModelElement <<schema>> {
   external : boolean [0..1]
 }
@@ -47,12 +49,10 @@ class "response" as overarch_dataModel_response <<schema>> {
 }
 class "send" as overarch_dataModel_send <<schema>> {
 }
-class "system" as overarch_dataModel_system <<schema>> {
-}
 class "technical-element" as overarch_dataModel_technicalElement <<schema>> {
   tech : string [0..1]
 }
-class "container" as overarch_dataModel_container <<schema>> {
+class "system" as overarch_dataModel_system <<schema>> {
 }
 class "request" as overarch_dataModel_request <<schema>> {
 }

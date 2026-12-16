@@ -3,9 +3,11 @@
 ## Description
 A relation in the domain model.
 
-
-## Tags
-domain-model
+## Properties
+| Property  | Value |
+|-----------|-------|
+| ID   | :overarch.data-model/domain-model-relation|
+| Tags      | domain-model |
 
 ## Inherits From
 [domain-model-element](../../overarch/data-model/domain-model-element.md), [model-relation](../../overarch/data-model/model-relation.md)

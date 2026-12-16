@@ -3,9 +3,11 @@
 ## Description
 An element of the architecture model.
 
-
-## Tags
-architecture-model
+## Properties
+| Property  | Value |
+|-----------|-------|
+| ID   | :overarch.data-model/architecture-model-element|
+| Tags      | architecture-model |
 
 ## Inherits From
 [model-element](../../overarch/data-model/model-element.md)

@@ -3,8 +3,11 @@
 ## Description
 Contains the functions for template based artifact generation and multimethods to be implemented by the concrete template engine adapter implementations.
 
-## Parent
-[Overarch CLI](../../overarch/architecture/overarch-cli.md)
+## Properties
+| Property  | Value |
+|-----------|-------|
+| ID   | :overarch.application/template|
+| Parent    | [Overarch CLI](../../overarch/architecture/overarch-cli.md)|
 ## Incoming Synchronous Requests 
 | From | Name | To | Technology | Description |
 |---|---|---|---|---|

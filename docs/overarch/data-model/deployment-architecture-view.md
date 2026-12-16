@@ -7,9 +7,11 @@ The deployment architecture view is a static architectural view.
           deployed in these nodes. It also shows the architectural relationships
           between the deployed container instances and artifacts.
 
-
-## Tags
-view-model
+## Properties
+| Property  | Value |
+|-----------|-------|
+| ID   | :overarch.data-model/deployment-architecture-view|
+| Tags      | view-model |
 
 
 ## Navigation

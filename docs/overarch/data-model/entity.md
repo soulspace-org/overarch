@@ -3,9 +3,11 @@
 ## Description
 An object that is defined by its identity rather than its attributes. Part of the solution space.
 
-
-## Tags
-domain-model
+## Properties
+| Property  | Value |
+|-----------|-------|
+| ID   | :overarch.data-model/entity|
+| Tags      | domain-model |
 
 ## Inherits From
 [domain-model-node](../../overarch/data-model/domain-model-node.md)

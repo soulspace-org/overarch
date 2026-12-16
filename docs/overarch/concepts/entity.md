@@ -3,6 +3,10 @@
 ## Description
 An object that is defined by its identity, rather than its attributes. Part of the solution space.
 
+## Properties
+| Property  | Value |
+|-----------|-------|
+| ID   | :overarch.concepts/entity|
 
 ## Concept Map
 ![Concept Map of Overarch](../../overarch/concepts/concept-view.png)

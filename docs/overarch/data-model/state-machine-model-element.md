@@ -3,9 +3,11 @@
 ## Description
 An element in a state machine model.
 
-
-## Tags
-state-machine-model
+## Properties
+| Property  | Value |
+|-----------|-------|
+| ID   | :overarch.data-model/state-machine-model-element|
+| Tags      | state-machine-model |
 
 ## Inherits From
 [model-element](../../overarch/data-model/model-element.md)

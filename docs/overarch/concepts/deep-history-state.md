@@ -3,6 +3,10 @@
 ## Description
 Remembers the last active substate in a substate
 
+## Properties
+| Property  | Value |
+|-----------|-------|
+| ID   | :overarch.concepts/deep-history-state|
 ## Superordinates
 | Concept | Description |
 |---|---|

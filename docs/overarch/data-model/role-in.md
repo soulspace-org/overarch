@@ -3,9 +3,11 @@
 ## Description
 A relation between persons and organization units or processes.
 
-
-## Tags
-organization-model, process-model
+## Properties
+| Property  | Value |
+|-----------|-------|
+| ID   | :overarch.data-model/role-in|
+| Tags      | organization-model, process-model |
 
 ## Inherits From
 [organization-model-relation](../../overarch/data-model/organization-model-relation.md), [process-model-relation](../../overarch/data-model/process-model-relation.md)

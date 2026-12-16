@@ -3,6 +3,10 @@
 ## Description
 Overarch shall not a implement a domain specific language for architecture modeling.
 
+## Properties
+| Property  | Value |
+|-----------|-------|
+| ID   | :overarch.architecture.goal/domain-specific-language|
 
 ## Documentation
 Models should be specified in plain clojure data structures and not in

@@ -3,6 +3,10 @@
 ## Description
 A value of an enumeration in the code model.
 
+## Properties
+| Property  | Value |
+|-----------|-------|
+| ID   | :overarch.concepts/enum-value|
 ## Feature of
 | Concept | Description |
 |---|---|

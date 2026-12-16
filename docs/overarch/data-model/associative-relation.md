@@ -3,9 +3,11 @@
 ## Description
 A relation that may provide associative access to the referred element.
 
-
-## Tags
-code-model
+## Properties
+| Property  | Value |
+|-----------|-------|
+| ID   | :overarch.data-model/associative-relation|
+| Tags      | code-model |
 
 ## Inherits From
 [code-model-relation](../../overarch/data-model/code-model-relation.md)

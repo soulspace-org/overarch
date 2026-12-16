@@ -3,6 +3,10 @@
 ## Description
 A technical node in the architecture model
 
+## Properties
+| Property  | Value |
+|-----------|-------|
+| ID   | :overarch.concepts/technical-architecture-node|
 ## Subordinates
 | Concept | Description |
 |---|---|
