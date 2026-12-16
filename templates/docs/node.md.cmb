@@ -14,25 +14,13 @@
 ;;; generic node markdown documentation
 ;;;
 
-(let [referring-nodes (m/referring-nodes model e {})
-      referred-nodes (m/referred-nodes model e {})
-      referring-relations (m/referring-relations model e {})
-      referred-relations (m/referred-relations model e {})
-      parent (first (m/referred-nodes model e {:el :contained-in}))
+(let [parents (m/referred-nodes model e {:el :contained-in})
       children (m/referring-nodes model e {:el :contained-in})
-      implements (m/referred-nodes model e {:el :implements})
-      implemented-by (m/referring-nodes model e {:el :implements})
-      responsible-for (m/referred-nodes model e {:el :responsible-for})
-      responsibility-of (m/referring-nodes model e {:el :responsible-for})
-      required-for (m/referred-nodes model e {:el :required-for})
-      requires (m/referring-nodes model e {:el :required-for})
-      role-in (m/referred-nodes model e {:el :role-in})
-      roles (m/referring-nodes model e {:el :role-in})
-      instance-of (m/referred-nodes model e {:el :instance-of})
-      instances (m/referring-nodes model e {:el :instance-of})
-      version-of (m/referred-nodes model e {:el :version-of})
-      versions (m/referring-nodes model e {:el :version-of})
-      ]
+      ; child types with a specific section or documented separately
+      listed-child-types #{:concept :organization :org-unit :enterprise-boundary :context-boundary
+                           :system :container :component :package :interface :class :node
+                           :start-state :state :end-state :history-state :deep-history-state
+                           :choice :fork :join :field :method :function}]
 %>
 # <%= (:name e) %> (<%= (m/element-type e) %>)
 ## Description
@@ -50,7 +38,7 @@
 %>| ID   | <%= id %>|
 <%
   )
-  (when-let [parent (first (m/referred-nodes model e {:el :contained-in}))]
+  (when-let [parent (first parents)]
 %>| Parent    | <%= (md/relative-element-link e parent) %>|
 <%
   )
@@ -88,203 +76,31 @@
     )
   )
 
-
-;;;
-;;; general relations
-;;;
-
-;;
-;; implements/implemented by
-;;
-
-  (when-let [processes (seq (filter #(= :process (:el %)) implemented-by))]
+  (when-let [level (:level e)]
 %>
-## Implementing Processes
-<%= (md/node-description-table e :process processes) %>
-<%
-  )
-
-  (when-let [processes (seq (filter #(= :process (:el %)) implements))]
-%>
-## Implemented Processes
-<%= (md/node-description-table e :process processes) %>
-<%
-  )
-
-  (when-let [use-cases (seq (filter #(= :use-case (:el %)) implemented-by))]
-%>
-## Implementing Use Cases
-<%= (md/node-description-table e :use-case use-cases) %>
-<%
-  )
-
-  (when-let [use-cases (seq (filter #(= :use-case (:el %)) implements))]
-%>
-## Implemented Use Cases
-<%= (md/node-description-table e :use-case use-cases) %>
-<%
-  )
-
-  (when-let [requirements (seq (filter #(= :requirement (:el %)) implemented-by))]
-%>
-## Implementing Requirements
-<%= (md/node-description-table e :requirement requirements) %>
-<%
-  )
-
-  (when-let [requirements (seq (filter #(= :requirement (:el %)) implements))]
-%>
-## Implemented Requirements
-<%= (md/node-description-table e :requirement requirements) %>
-<%
-  )
-
-  (when-let [decisions (seq (filter #(= :decision (:el %)) implemented-by))]
-%>
-## Implementing Decisions
-<%= (md/node-description-table e :decision decisions) %>
-<%
-  )
-
-  (when-let [decisions (seq (filter #(= :decision (:el %)) implements))]
-%>
-## Implemented Decisions
-<%= (md/node-description-table e :decision decisions) %>
-<%
-  )
-
-  (when-let [state-machines (seq (filter #(= :state-machine (:el %)) implemented-by))]
-%>
-## Implementing State Machines
-<%= (md/node-description-table e :state-machine state-machines) %>
-<%
-  )
-
-  (when-let [state-machines (seq (filter #(= :state-machine (:el %)) implements))]
-%>
-## Implemented State Machines
-<%= (md/node-description-table e :state-machine state-machines) %>
-<%
-  )
-
-
-;;
-;; roles
-;;
-
-  (when (seq roles)
-%>
-## Roles
-<%= (md/node-description-table e :person roles) %>
-<%
-  )
-
-  (when-let [processes (seq (filter #(= :process (:el %)) role-in))]
-%>
-## Role in Processes
-<%= (md/node-description-table e :process processes) %>
-<%
-  )
-
-  (when-let [organizations (seq (filter #(= :organization (:el %)) role-in))]
-%>
-## Role in Organizations
-<%= (md/node-description-table e :organization organizations) %>
-<%
-  )
-
-  (when-let [org-units (seq (filter #(= :org-unit (:el %)) role-in))]
-%>
-## Role in Organization Units
-<%= (md/node-description-table e :org-unit org-units) %>
-<%
-  )
-
-
-;;
-;; responsibilties
-;;
-
-  (when-let [responsibilities (seq (filter #(= :context-boundary (:el %)) responsible-for))]
-%>
-## Responsibility for Bounded Contexts
-<%= (md/node-description-table e :context-boundary responsibilities) %>
-<%
-  )
-
-  (when-let [responsibilities (seq (filter #(= :system (:el %)) responsible-for))]
-%>
-## Responsibility for Systems
-<%= (md/node-description-table e :system responsibilities) %>
-<%
-  )
-
-  (when-let [responsibilities (seq (filter #(= :container (:el %)) responsible-for))]
-%>
-## Responsibility for Containers
-<%= (md/node-description-table e :container responsibilities) %>
-<%
-  )
-
-  (when-let [responsibilities (seq (filter #(= :capability (:el %)) responsible-for))]
-%>
-## Responsibility for Capabilities
-<%= (md/node-description-table e :capability responsibilities) %>
-<%
-  )
-
-  (when-let [responsibilities (seq (filter #(= :organization (:el %)) responsibility-of))]
-%>
-## Responsibility of Organization
-<%= (md/node-description-table e :organization responsibilities) %>
-<%
-  )
-
-  (when-let [responsibilities (seq (filter #(= :org-unit (:el %)) responsibility-of))]
-%>
-## Responsibility of Organization Unit
-<%= (md/node-description-table e :org-unit responsibilities) %>
-<%
-  )
-
-;;
-;; permissions
-;;
-  (when-let [permissions-of (seq (m/referred-nodes model e {:el :permission-of}))]
-%>
-## Permission of
-<%= (md/node-description-table e :element permissions-of) %>
-<%  
-  )
-
-  (when-let [permissions (seq (m/referring-nodes model e {:el :permission-of}))]
-%>
-## Permissions
-<%= (md/node-description-table e :permission permissions) %>
-<%  
-  )
-
-;;
-;; requirements
-;;
-
-  (when-let [requirements (seq (filter #(= :capability (:el %)) required-for))]
-%>
-## Required for Capabilities
-<%= (md/node-description-table e :capability requirements) %>
+## Level
+<%= (name level) %>
 <%
   )
 
 
 ;;;
-;;; children in containment hierarchy
+;;; parents and children in containment hierarchy
 ;;;
+
+  (when (next parents)
+%>
+## Parents
+<%= (md/node-type-description-table e parents) %>
+<%
+  )
 
 ;;
 ;; concepts
 ;;
   (when-let [concepts (seq (filter #(= :concept (:el %)) children))]
-%>## Concepts
+%>
+## Concepts
 <%= (md/node-description-table e :concept concepts) %>
 <%
   )
@@ -304,13 +120,6 @@
 %>
 ## Sub Units
 <%= (md/node-description-table e :org-unit org-units) %>
-<%
-  )
-
-  (when-let [collaborations (seq (m/referred-relations model e {:el :collaborates-with}))]
-%>
-## Collaborations
-<%= (md/relation-description-table model e collaborations) %>
 <%
   )
 
@@ -337,19 +146,22 @@
 ;; technical architecture
 ;;
   (when-let [systems (seq (filter #(= :system (:el %)) children))]
-%>## Systems
+%>
+## Systems
 <%= (md/node-description-table e :system systems) %>
 <%
   )
 
   (when-let [containers (seq (filter #(= :container (:el %)) children))]
-%>## Containers
+%>
+## Containers
 <%= (md/node-description-table e :container containers) %>
 <%
   )
 
   (when-let [components (seq (filter #(= :component (:el %)) children))]
-%>## Components
+%>
+## Components
 <%= (md/node-description-table e :component components) %>
 <%
   )
@@ -359,19 +171,22 @@
 ;; code
 ;;
   (when-let [packages (seq (filter #(= :package (:el %)) children))]
-%>## Packages
+%>
+## Packages
 <%= (md/node-description-table e :package packages) %>
 <%
   )
 
   (when-let [interfaces (seq (filter #(= :interface (:el %)) children))]
-%>## Interfaces
+%>
+## Interfaces
 <%= (md/node-description-table e :interface interfaces) %>
 <%
   )
 
   (when-let [classes (seq (filter #(= :class (:el %)) children))]
-%>## Classes
+%>
+## Classes
 <%= (md/node-description-table e :class classes) %>
 <%
   )
@@ -382,7 +197,8 @@
 ;;
 
   (when-let [nodes (seq (filter #(= :node (:el %)) children))]
-%>## Nodes
+%>
+## Nodes
 <%= (md/node-description-table e :node nodes) %>
 <%
   )
@@ -392,37 +208,43 @@
 ;; state machines
 ;;
   (when-let [states (seq (filter #(= :start-state (:el %)) children))]
-%>## Start States
+%>
+## Start States
 <%= (md/node-description-table e :start-state states) %>
 <%
   )
 
   (when-let [states (seq (filter #(= :state (:el %)) children))]
-%>## States
+%>
+## States
 <%= (md/node-description-table e :state states) %>
 <%
   )
 
   (when-let [states (seq (filter #(= :end-state (:el %)) children))]
-%>## End States
+%>
+## End States
 <%= (md/node-description-table e :end-state states) %>
 <%
   )
 
   (when-let [states (seq (filter #(= :history-state (:el %)) children))]
-%>## History States
+%>
+## History States
 <%= (md/node-description-table e :history-state states) %>
 <%
   )
 
   (when-let [states (seq (filter #(= :deep-history-state (:el %)) children))]
-%>## Deep History States
+%>
+## Deep History States
 <%= (md/node-description-table e :deep-history-state states) %>
 <%
   )
 
   (when-let [states (seq (filter #(= :choice (:el %)) children))]
-%>## Choices
+%>
+## Choices
 <%= (md/node-description-table e :choice states) %>
 <%
   )
@@ -441,7 +263,8 @@
 <%
   )
 
-  (when-let [transitions (seq (filter #(= :transition (:el %)) children))]
+  ; the transitions between the child states
+  (when-let [transitions (seq (distinct (mapcat #(m/referred-relations model % {:el :transition}) children)))]
 %>
 ## Transitions
 <%= (md/relation-description-table model e transitions) %>
@@ -449,288 +272,28 @@
   )
 
 
+;;
+;; other children
+;;
+  (when-let [others (seq (remove #(contains? listed-child-types (:el %)) children))]
+%>
+## Other Children
+<%= (md/node-type-description-table e others) %>
+<%
+  )
+
+
 ;;;
-;;; specific relations
+;;; relations
 ;;;
-
-;;
-;; concepts
-;;
-
-  (when-let [concepts (seq (m/referred-nodes model e {:el :is-a}))]
-%>## Superordinates
-<%= (md/node-description-table e :concept concepts) %>
-<%
-  )
-
-  (when-let [concepts (seq (m/referring-nodes model e {:el :is-a}))]
-%>## Subordinates
-<%= (md/node-description-table e :concept concepts) %>
-<%
-  )
-
-  (when-let [concepts (seq (m/referred-nodes model e {:el :has}))]
-%>## Features
-<%= (md/node-description-table e :concept concepts) %>
-<%
-  )
-
-  (when-let [concepts (seq (m/referring-nodes model e {:el :has}))]
-%>## Feature of
-<%= (md/node-description-table e :concept concepts) %>
-<%
-  )
-
-  (when-let [relations (seq (concat (m/referring-relations model e {:el :rel}) (m/referred-relations model e {:el :rel})) )]
-%>## Other Relations
-<%= (md/relation-description-table model e relations) %>
-<%
-  )
-
-;;
-;; use cases
-;;
-
-  (when-let [level (:level e)]
-%>
-## Level
-<%= (name level) %>
-<%
-  )
-
-  (when-let [actors (seq (m/referring-nodes model e {:el :uses}))]
-%>## Actors
-<%= (md/node-description-table e :actor actors) %>
-<%
-  )
-
-  (when-let [use-cases (seq (m/referred-nodes model e {:el :uses}))]
-%>## Actor in Use Cases
-<%= (md/node-description-table e :use-case use-cases) %>
-<%
-  )
-
-  (when-let [use-cases (seq (m/referring-nodes model e {:el :include}))]
-%>## Including Use Cases
-<%= (md/node-description-table e :use-case use-cases) %>
-<%
-  )
-
-  (when-let [use-cases (seq (m/referred-nodes model e {:el :include}))]
-%>## Included Use Cases
-<%= (md/node-description-table e :use-case use-cases) %>
-<%
-  )
-
-  (when-let [use-cases (seq (m/referred-nodes model e {:el :extends}))]
-%>## Extended Use Cases
-<%= (md/node-description-table e :use-case use-cases) %>
-<%
-  )
-
-  (when-let [use-cases (seq (m/referring-nodes model e {:el :extends}))]
-%>## Extending Use Cases
-<%= (md/node-description-table e :use-case use-cases) %>
-<%
-  )
-
-;;
-;; processes
-;;
-
-  (when-let [inputs (seq (m/referring-nodes model e {:el :input-of}))]
-%>## Input Artifacts
-<%= (md/node-description-table e :artifact inputs) %>
-<%
-  )
-
-  (when-let [processes (seq (m/referred-nodes model e {:el :input-of}))]
-%>## Input of
-<%= (md/node-description-table e :process processes) %>
-<%
-  )
-
-  (when-let [outputs (seq (m/referring-nodes model e {:el :output-of}))]
-%>## Output Artifacts
-<%= (md/node-description-table e :artifact outputs) %>
-<%
-  )
-
-  (when-let [processes (seq (m/referred-nodes model e {:el :output-of}))]
-%>## Output of
-<%= (md/node-description-table e :process processes) %>
-<%
-  )
+;;; specific sections for the relation types of the models and a section for all other relations
+;;;
+%><%= (md/relation-sections-markdown model e) %><%
 
 
-;;
-;; artifacts 
-;;
-
-  (when-let [artifacts (seq (m/referring-nodes model e {:el :artifact-of}))]
-%>## Artifacts
-<%= (md/node-description-table e :artifact artifacts) %>
-<%
-  )
-
-  (when-let [subject (seq (m/referred-nodes model e {:el :artifact-of}))]
-%>## Artifact of
-<%= (md/node-description-table e :subject subject) %>
-<%
-  )
-
-;;
-;; versions
-;;
-
-  (when-let [versions (seq (m/referring-nodes model e {:el :version-of}))]
-%>## Versions
-<%= (md/node-description-table e :version versions) %>
-<%
-  )
-
-  (when-let [artifacts (seq (m/referred-nodes model e {:el :version-of}))]
-%>## Version of
-<%= (md/node-description-table e :artifact artifacts) %>
-<%
-  )
-
-
-;;
-;; architecture
-;;
-
-  (when-let [requests (seq (m/referring-relations model e {:el :request}))]
-%>## Incoming Synchronous Requests 
-<%= (md/technical-relation-description-table model e requests) %>
-<%
-  )
-
-  (when-let [requests (seq (m/referred-relations model e {:el :request}))]
-%>## Outgoing Synchronous Requests 
-<%= (md/technical-relation-description-table model e requests) %>
-<%
-  )
-
-  (when-let [publishes (seq (m/referring-relations model e {:el :publish}))]
-%>## Incoming Asynchronous Publish/Produce 
-<%= (md/technical-relation-description-table model e publishes) %>
-<%
-  )
-
-  (when-let [publishes (seq (m/referred-relations model e {:el :publish}))]
-%>## Outgoing Asynchronous Publish/Produce
-<%= (md/technical-relation-description-table model e publishes) %>
-<%
-  )
-
-  (when-let [subscribes (seq (m/referring-relations model e {:el :subscribe}))]
-%>## Incoming Asynchronous Subscribe/Consume 
-<%= (md/technical-relation-description-table model e subscribes) %>
-<%
-  )
-
-  (when-let [subscribes (seq (m/referred-relations model e {:el :subscribe}))]
-%>## Outgoing Asynchronous Subscribe/Consume
-<%= (md/technical-relation-description-table model e subscribes) %>
-<%
-  )
-
-  (when-let [sends (seq (m/referring-relations model e {:el :send}))]
-%>## Incoming Asynchronous Sends
-<%= (md/technical-relation-description-table model e sends) %>
-<%
-  )
-
-  (when-let [sends (seq (m/referred-relations model e {:el :send}))]
-%>## Outgoing Asynchronous Sends
-<%= (md/technical-relation-description-table model e sends) %>
-<%
-  )
-
-  (when-let [dataflows (seq (m/referring-relations model e {:el :dataflow}))]
-%>## Incoming Dataflows
-<%= (md/technical-relation-description-table model e dataflows) %>
-<%
-  )
-
-  (when-let [dataflows (seq (m/referred-relations model e {:el :dataflow}))]
-%>## Outgoing Dataflows
-<%= (md/technical-relation-description-table model e dataflows) %>
-<%
-  )
-
-
-;;
-;; instances
-;;
-
-  (when-let [instances (seq (m/referring-nodes model e {:el :instance-of}))]
-%>## Instances
-<%= (md/node-description-table e :version instances) %>
-<%
-  )
-
-  (when-let [subject (seq (m/referred-nodes model e {:el :instance-of}))]
-%>## Instance of
-<%= (md/node-description-table e :type subject) %>
-<%
-  )
-
-;;
-;; deployment
-;;
-
-  (when-let [links (seq (concat (m/referring-relations model e {:el :link}) (m/referred-relations model e {:el :link})))]
-%>## Links to
-<%= (md/technical-relation-description-table model e links) %>
-<%
-  )
-
-  (when-let [containers (seq (m/referring-nodes model e {:el :deployed-to}))]
-%>## Deployed Containers
-<%= (md/node-description-table e :container containers) %>
-<%
-  )
-
-  (when-let [nodes (seq (m/referred-nodes model e {:el :deployed-to}))]
-%>## Deployed to
-<%= (md/node-description-table e :node nodes) %>
-<%
-  )
-
-;;
-;; code (TODO add functions, enums, ...)
-;;
-
-  (when-let [interfaces (seq (m/referred-nodes model e {:el :implementation}))]
-%>
-## Implements
-<%= (str/join ", " (map #(md/relative-element-link e %) interfaces)) %>
-<%
-  )
-
-  (when-let [implemented-by (seq (m/referring-nodes model e {:el :implementation}))]
-%>
-## Implemented By
-<%= (str/join ", " (map #(md/relative-element-link e %) implemented-by)) %>
-<%
-  )
-
-  (when-let [superclasses (seq (m/referred-nodes model e {:el :inheritance}))]
-%>
-## Inherits From
-<%= (str/join ", " (map #(md/relative-element-link e %) superclasses)) %>
-<%
-  )
-
-  (when-let [subclasses  (seq (m/referring-nodes model e {:el :inheritance}))]
-%>
-## Inherited by
-<%= (str/join ", " (map #(md/relative-element-link e %) subclasses)) %>
-<%
-  )
-
+;;;
+;;; fields and methods
+;;;
   (when-let [fields (seq (filter #(= :field (:el %)) children))]
 %>
 ## Fields

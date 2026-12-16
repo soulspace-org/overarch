@@ -12,7 +12,26 @@
    :context-boundary "Subdomain/Bounded Context"
    :subject "Subject"
    :type "Type"
-   :element "Element"})
+   :element "Element"
+   :org-unit "Organization Unit"
+   :container-instance "Container Instance"
+   :state-machine "State Machine"
+   :start-state "Start State"
+   :end-state "End State"
+   :history-state "History State"
+   :deep-history-state "Deep History State"
+   :domain-event "Domain Event"
+   :bounded-context "Bounded Context"
+   :enterprise-boundary "Enterprise Boundary"
+   :enum-value "Enum Value"
+   :non-goal "Non-Goal"})
+
+(defn type-name
+  "Returns the display name for the element type `type`."
+  [type]
+  (if type
+    (get type->name type (str/capitalize (name type)))
+    ""))
 
 ;;;
 ;;; General Render functions
