@@ -366,6 +366,20 @@
   )
 
 ;;
+;; 
+;;
+  (when 
+    (and (contains? #{:state-machine} (:el e)) (m/resolve-view model e "state-machine-view"))
+%>
+## State Machine View
+<%= (md/relative-diagram-link e (m/resolve-view model e "state-machine-view")) %>
+
+<%= (md/relative-view-link e (m/resolve-view model e "state-machine-view")) %>
+<%
+  )
+
+
+;;
 ;; architecture
 ;;
 
@@ -458,7 +472,6 @@
 <%= (md/relative-view-link e (m/resolve-view model e "organization-structure-view")) %>
 <%
   )
-
 %>
 
 ## Navigation
@@ -466,7 +479,6 @@
 
 <%= (md/relative-file-link e "views.md" "List of all Views") %>
 <%
-
 ) ; end of let
 %>
 
