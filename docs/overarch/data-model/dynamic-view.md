@@ -11,8 +11,10 @@ The dynamic view is an architectural and behavioural view.
 | ID   | :overarch.data-model/dynamic-view|
 | Tags      | view-model |
 
-## Inherits From
-[architecture-view](../../overarch/data-model/architecture-view.md)
+## Inherits from
+| Node | Type | Description |
+|---|---|---|
+| [architecture-view](../../overarch/data-model/architecture-view.md) | Schema | An architectural view. |
 
 
 ## Navigation

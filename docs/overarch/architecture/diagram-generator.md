@@ -9,18 +9,21 @@ generates diagrams from text (e.g. Graphviz, PlantUML, Mermaid)
 | ID   | :overarch.architecture/diagram-generator|
 | External  | true |
 | Tags      | generic |
-## Incoming Synchronous Requests 
+
+## Incoming Synchronous Requests
 | From | Name | To | Technology | Description |
 |---|---|---|---|---|
 | [Build Pipeline](../../overarch/architecture/build-pipeline.md) | calls | [Diagram Generators](../../overarch/architecture/diagram-generator.md) |  | generate diagrams |
-## Incoming Dataflows
-| From | Name | To | Technology | Description |
-|---|---|---|---|---|
-| [Repository](../../overarch/architecture/vc-repository.md) | generated diagram files | [Diagram Generators](../../overarch/architecture/diagram-generator.md) |  |  |
+
 ## Outgoing Dataflows
 | From | Name | To | Technology | Description |
 |---|---|---|---|---|
 | [Diagram Generators](../../overarch/architecture/diagram-generator.md) | generated images | [Repository](../../overarch/architecture/vc-repository.md) |  |  |
+
+## Incoming Dataflows
+| From | Name | To | Technology | Description |
+|---|---|---|---|---|
+| [Repository](../../overarch/architecture/vc-repository.md) | generated diagram files | [Diagram Generators](../../overarch/architecture/diagram-generator.md) |  |  |
 
 ## System Context View
 ![Context View of Overarch](../../overarch/architecture/context-view.png)

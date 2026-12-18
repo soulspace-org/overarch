@@ -9,8 +9,10 @@ A relation between a risk and other elements.
 | ID   | :overarch.data-model/risk-for|
 | Tags      | process-model |
 
-## Inherits From
-[process-model-relation](../../overarch/data-model/process-model-relation.md)
+## Inherits from
+| Node | Type | Description |
+|---|---|---|
+| [process-model-relation](../../overarch/data-model/process-model-relation.md) | Schema | A relation in the process model |
 
 
 ## Navigation

@@ -9,11 +9,16 @@ A relation in the state machine model.
 | ID   | :overarch.data-model/state-machine-model-relation|
 | Tags      | state-machine-model |
 
-## Inherits From
-[state-machine-model-element](../../overarch/data-model/state-machine-model-element.md), [model-relation](../../overarch/data-model/model-relation.md)
+## Inherits from
+| Node | Type | Description |
+|---|---|---|
+| [model-relation](../../overarch/data-model/model-relation.md) | Schema | An element which is a relation in the Overarch data model and describes the relationship of two model nodes. |
+| [state-machine-model-element](../../overarch/data-model/state-machine-model-element.md) | Schema | An element in a state machine model. |
 
 ## Inherited by
-[transition](../../overarch/data-model/transition.md)
+| Node | Type | Description |
+|---|---|---|
+| [transition](../../overarch/data-model/transition.md) | Schema | A transition from on state to another in effect of an event in the state machine. |
 
 
 ## Navigation

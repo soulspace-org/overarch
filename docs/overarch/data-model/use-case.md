@@ -9,8 +9,10 @@ A use case in the use case model.
 | ID   | :overarch.data-model/use-case|
 | Tags      | use-case-model |
 
-## Inherits From
-[use-case-model-node](../../overarch/data-model/use-case-model-node.md)
+## Inherits from
+| Node | Type | Description |
+|---|---|---|
+| [use-case-model-node](../../overarch/data-model/use-case-model-node.md) | Schema | A node in the use case model of overarch. |
 
 ## Fields
 ### level

@@ -12,8 +12,10 @@ An actor (role) in a use case model.
 | ID   | :overarch.data-model/actor|
 | Tags      | use-case-model |
 
-## Inherits From
-[use-case-model-node](../../overarch/data-model/use-case-model-node.md)
+## Inherits from
+| Node | Type | Description |
+|---|---|---|
+| [use-case-model-node](../../overarch/data-model/use-case-model-node.md) | Schema | A node in the use case model of overarch. |
 
 
 ## Navigation

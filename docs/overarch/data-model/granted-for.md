@@ -9,8 +9,10 @@ A relationship between a permission and a role.
 | ID   | :overarch.data-model/granted-for|
 | Tags      | role-model |
 
-## Inherits From
-[role-model-relation](../../overarch/data-model/role-model-relation.md)
+## Inherits from
+| Node | Type | Description |
+|---|---|---|
+| [role-model-relation](../../overarch/data-model/role-model-relation.md) | Schema | A relation in the role model. |
 
 
 ## Navigation

@@ -7,12 +7,13 @@ A field of a class, namespace or schema in the code model.
 | Property  | Value |
 |-----------|-------|
 | ID   | :overarch.concepts/field|
+
 ## Feature of
-| Concept | Description |
-|---|---|
-| [Class](../../overarch/concepts/class.md) | A class in the code model. |
-| [Namespace](../../overarch/concepts/namespace.md) | A namespace in the code model. |
-| [Schema](../../overarch/concepts/schema.md) | Describes the structure of data, e.g. a database schema or a JSON schema. |
+| Node | Type | Description |
+|---|---|---|
+| [Class](../../overarch/concepts/class.md) | Concept | A class in the code model. |
+| [Namespace](../../overarch/concepts/namespace.md) | Concept | A namespace in the code model. |
+| [Schema](../../overarch/concepts/schema.md) | Concept | Describes the structure of data, e.g. a database schema or a JSON schema. |
 
 ## Concept Map
 ![Concept Map of Overarch](../../overarch/concepts/concept-view.png)

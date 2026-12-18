@@ -8,7 +8,13 @@ Contains the implementation of the JSON export.
 |-----------|-------|
 | ID   | :overarch.adapter.exports/json|
 | Parent    | [Overarch CLI](../../../overarch/architecture/overarch-cli.md)|
-## Outgoing Synchronous Requests 
+
+## Implements
+| Node | Type | Description |
+|---|---|---|
+| [application.export](../../../overarch/application/export.md) | Component | Contains the export multimethods to be implemented by the concrete export adapter implementations. |
+
+## Outgoing Synchronous Requests
 | From | Name | To | Technology | Description |
 |---|---|---|---|---|
 | [adapter.exports.json](../../../overarch/adapter/exports/json.md) | calls | [util.io](../../../overarch/util/io.md) |  | writes JSON |

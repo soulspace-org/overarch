@@ -9,8 +9,10 @@ A control in the process model, representing checks to ensure the desired outcom
 | ID   | :overarch.data-model/control|
 | Tags      | process-model |
 
-## Inherits From
-[process-model-node](../../overarch/data-model/process-model-node.md)
+## Inherits from
+| Node | Type | Description |
+|---|---|---|
+| [process-model-node](../../overarch/data-model/process-model-node.md) | Schema | A node in the process model |
 
 
 ## Navigation

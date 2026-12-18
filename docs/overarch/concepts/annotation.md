@@ -7,10 +7,11 @@ An annotation in the code model.
 | Property  | Value |
 |-----------|-------|
 | ID   | :overarch.concepts/annotation|
+
 ## Feature of
-| Concept | Description |
-|---|---|
-| [Package](../../overarch/concepts/package.md) | A collection of related classes or modules. |
+| Node | Type | Description |
+|---|---|---|
+| [Package](../../overarch/concepts/package.md) | Concept | A collection of related classes or modules. |
 
 ## Concept Map
 ![Concept Map of Overarch](../../overarch/concepts/concept-view.png)

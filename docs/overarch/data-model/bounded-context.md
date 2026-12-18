@@ -9,8 +9,10 @@ A boundary within which a particular domain model is valid and consistent. Part 
 | ID   | :overarch.data-model/bounded-context|
 | Tags      | domain-model |
 
-## Inherits From
-[domain-model-node](../../overarch/data-model/domain-model-node.md)
+## Inherits from
+| Node | Type | Description |
+|---|---|---|
+| [domain-model-node](../../overarch/data-model/domain-model-node.md) | Schema | A node in the domain model. |
 
 
 ## Navigation

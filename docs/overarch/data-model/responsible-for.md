@@ -9,8 +9,10 @@ A relation between organisational model nodes and architecture or deployment mod
 | ID   | :overarch.data-model/responsible-for|
 | Tags      | organization-model |
 
-## Inherits From
-[organization-model-relation](../../overarch/data-model/organization-model-relation.md)
+## Inherits from
+| Node | Type | Description |
+|---|---|---|
+| [organization-model-relation](../../overarch/data-model/organization-model-relation.md) | Schema | A relation in the organization model |
 
 
 ## Navigation

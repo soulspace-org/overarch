@@ -9,11 +9,16 @@ An element in the organization model
 | ID   | :overarch.data-model/organization-model-element|
 | Tags      | organization-model |
 
-## Inherits From
-[model-element](../../overarch/data-model/model-element.md)
+## Inherits from
+| Node | Type | Description |
+|---|---|---|
+| [model-element](../../overarch/data-model/model-element.md) | Schema | A model element in the Overarch data model. It serves as a base type for all model elements. |
 
 ## Inherited by
-[organization-model-node](../../overarch/data-model/organization-model-node.md), [organization-model-relation](../../overarch/data-model/organization-model-relation.md)
+| Node | Type | Description |
+|---|---|---|
+| [organization-model-node](../../overarch/data-model/organization-model-node.md) | Schema | A node in the organization model |
+| [organization-model-relation](../../overarch/data-model/organization-model-relation.md) | Schema | A relation in the organization model |
 
 
 ## Navigation

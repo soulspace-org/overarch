@@ -9,8 +9,10 @@ A version of an artifact in the process model
 | ID   | :overarch.data-model/version|
 | Tags      | process-model, deployment-model |
 
-## Inherits From
-[process-model-node](../../overarch/data-model/process-model-node.md)
+## Inherits from
+| Node | Type | Description |
+|---|---|---|
+| [process-model-node](../../overarch/data-model/process-model-node.md) | Schema | A node in the process model |
 
 
 ## Navigation

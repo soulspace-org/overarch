@@ -9,11 +9,16 @@ An element in the domain model.
 | ID   | :overarch.data-model/domain-model-element|
 | Tags      | domain-model |
 
-## Inherits From
-[model-element](../../overarch/data-model/model-element.md)
+## Inherits from
+| Node | Type | Description |
+|---|---|---|
+| [model-element](../../overarch/data-model/model-element.md) | Schema | A model element in the Overarch data model. It serves as a base type for all model elements. |
 
 ## Inherited by
-[domain-model-relation](../../overarch/data-model/domain-model-relation.md), [domain-model-node](../../overarch/data-model/domain-model-node.md)
+| Node | Type | Description |
+|---|---|---|
+| [domain-model-node](../../overarch/data-model/domain-model-node.md) | Schema | A node in the domain model. |
+| [domain-model-relation](../../overarch/data-model/domain-model-relation.md) | Schema | A relation in the domain model. |
 
 
 ## Navigation

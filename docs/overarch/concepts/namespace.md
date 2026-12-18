@@ -7,16 +7,18 @@ A namespace in the code model.
 | Property  | Value |
 |-----------|-------|
 | ID   | :overarch.concepts/namespace|
+
 ## Features
-| Concept | Description |
-|---|---|
-| [Field](../../overarch/concepts/field.md) | A field of a class, namespace or schema in the code model. |
-| [Function](../../overarch/concepts/function.md) | A function in the code model. |
-| [Protocol](../../overarch/concepts/protocol.md) | A contract that defines a set of operations that a type must implement. |
+| Node | Type | Description |
+|---|---|---|
+| [Field](../../overarch/concepts/field.md) | Concept | A field of a class, namespace or schema in the code model. |
+| [Function](../../overarch/concepts/function.md) | Concept | A function in the code model. |
+| [Protocol](../../overarch/concepts/protocol.md) | Concept | A contract that defines a set of operations that a type must implement. |
+
 ## Feature of
-| Concept | Description |
-|---|---|
-| [Component](../../overarch/concepts/component.md) | A (logical) building block of a container (e.g. a module or a layer) |
+| Node | Type | Description |
+|---|---|---|
+| [Component](../../overarch/concepts/component.md) | Concept | A (logical) building block of a container (e.g. a module or a layer) |
 
 ## Concept Map
 ![Concept Map of Overarch](../../overarch/concepts/concept-view.png)

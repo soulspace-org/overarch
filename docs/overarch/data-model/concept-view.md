@@ -10,8 +10,15 @@ The concept view is a graphical view.
 | ID   | :overarch.data-model/concept-view|
 | Tags      | view-model |
 
-## Inherits From
-[view](../../overarch/data-model/view.md)
+## Inherits from
+| Node | Type | Description |
+|---|---|---|
+| [view](../../overarch/data-model/view.md) | Schema | An element for describing a view. |
+
+## Outgoing Aggregations
+| From | Name | To | Description |
+|---|---|---|---|
+| [concept-view](../../overarch/data-model/concept-view.md) |  | [concept-model-element](../../overarch/data-model/concept-model-element.md) |  |
 
 
 ## Navigation

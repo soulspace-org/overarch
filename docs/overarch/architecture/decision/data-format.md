@@ -88,6 +88,11 @@ customization and configuration data.
   available for tools written in languages, for which no EDN reader is
   available
 
+## Implemented by
+| Node | Type | Description |
+|---|---|---|
+| [Overarch](../../../overarch/architecture/overarch.md) | System | An Open Architecture Knowledge Platform |
+
 
 ## Navigation
 [List of views in namespace](./views-in-namespace.md)

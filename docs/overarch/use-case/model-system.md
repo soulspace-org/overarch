@@ -10,14 +10,16 @@ Textually model the system in the Overarch data model.
 
 ## Level
 user-goal
-## Actors
-| Actor | Description |
-|---|---|
-| [Modeller](../../overarch/roles/modeller.md) | Models the architecture of a system and specifies views of the model. |
-## Actor in Use Cases
-| Use Case | Description |
-|---|---|
-| [Editor/IDE](../../overarch/architecture/editor.md) | Tool for describing the architecture model and the views. |
+
+## Uses
+| Node | Type | Description |
+|---|---|---|
+| [Editor/IDE](../../overarch/architecture/editor.md) | System | Tool for describing the architecture model and the views. |
+
+## Used by
+| Node | Type | Description |
+|---|---|---|
+| [Modeller](../../overarch/roles/modeller.md) | Person/Role | Models the architecture of a system and specifies views of the model. |
 
 ## Use Case View
 ![Use Case View of Overarch](../../overarch/use-case/use-case-view.png)

@@ -9,8 +9,15 @@ An organization (e.g. a company) in the organization model.
 | ID   | :overarch.data-model/organization|
 | Tags      | organization-model |
 
-## Inherits From
-[organization-model-node](../../overarch/data-model/organization-model-node.md)
+## Inherits from
+| Node | Type | Description |
+|---|---|---|
+| [organization-model-node](../../overarch/data-model/organization-model-node.md) | Schema | A node in the organization model |
+
+## Outgoing Compositions
+| From | Name | To | Description |
+|---|---|---|---|
+| [organization](../../overarch/data-model/organization.md) |  | [organization-model-node](../../overarch/data-model/organization-model-node.md) |  |
 
 
 ## Navigation

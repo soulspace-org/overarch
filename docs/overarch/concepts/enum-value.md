@@ -7,10 +7,11 @@ A value of an enumeration in the code model.
 | Property  | Value |
 |-----------|-------|
 | ID   | :overarch.concepts/enum-value|
+
 ## Feature of
-| Concept | Description |
-|---|---|
-| [Enum](../../overarch/concepts/enum.md) | An enumeration in the code model. |
+| Node | Type | Description |
+|---|---|---|
+| [Enum](../../overarch/concepts/enum.md) | Concept | An enumeration in the code model. |
 
 ## Concept Map
 ![Concept Map of Overarch](../../overarch/concepts/concept-view.png)

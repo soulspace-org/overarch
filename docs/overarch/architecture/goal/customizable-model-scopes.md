@@ -17,6 +17,11 @@ viewpoints and the generation of artifacts.
 By supporting customizable model scopes, models can be created on an enterprise
 level and still be views from the scope of e.g. a single system.
 
+## Implemented by
+| Node | Type | Description |
+|---|---|---|
+| [Overarch](../../../overarch/architecture/overarch.md) | System | An Open Architecture Knowledge Platform |
+
 
 ## Navigation
 [List of views in namespace](./views-in-namespace.md)

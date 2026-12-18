@@ -9,8 +9,10 @@ A rule or guideline that governs the behavior or actions within the domain.
 | ID   | :overarch.data-model/policy|
 | Tags      | domain-model |
 
-## Inherits From
-[domain-model-node](../../overarch/data-model/domain-model-node.md)
+## Inherits from
+| Node | Type | Description |
+|---|---|---|
+| [domain-model-node](../../overarch/data-model/domain-model-node.md) | Schema | A node in the domain model. |
 
 
 ## Navigation

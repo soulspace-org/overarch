@@ -9,11 +9,27 @@ A node in the organization model
 | ID   | :overarch.data-model/organization-model-node|
 | Tags      | organization-model |
 
-## Inherits From
-[model-node](../../overarch/data-model/model-node.md), [organization-model-element](../../overarch/data-model/organization-model-element.md)
+## Inherits from
+| Node | Type | Description |
+|---|---|---|
+| [model-node](../../overarch/data-model/model-node.md) | Schema | An element which is a node in the Overarch data model. |
+| [organization-model-element](../../overarch/data-model/organization-model-element.md) | Schema | An element in the organization model |
 
 ## Inherited by
-[organization](../../overarch/data-model/organization.md), [org-unit](../../overarch/data-model/org-unit.md)
+| Node | Type | Description |
+|---|---|---|
+| [org-unit](../../overarch/data-model/org-unit.md) | Schema | An organizational unit (e.g. a department) in the organization model. |
+| [organization](../../overarch/data-model/organization.md) | Schema | An organization (e.g. a company) in the organization model. |
+
+## Incoming Aggregations
+| From | Name | To | Description |
+|---|---|---|---|
+| [organization-structure-view](../../overarch/data-model/organization-structure-view.md) |  | [organization-model-node](../../overarch/data-model/organization-model-node.md) |  |
+
+## Incoming Compositions
+| From | Name | To | Description |
+|---|---|---|---|
+| [organization](../../overarch/data-model/organization.md) |  | [organization-model-node](../../overarch/data-model/organization-model-node.md) |  |
 
 
 ## Navigation

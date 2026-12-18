@@ -12,6 +12,11 @@ Clojure is used as sole implementation language
 ## Documentation
 ## Problem
 
+## Implemented by
+| Node | Type | Description |
+|---|---|---|
+| [Overarch](../../../overarch/architecture/overarch.md) | System | An Open Architecture Knowledge Platform |
+
 
 ## Navigation
 [List of views in namespace](./views-in-namespace.md)

@@ -9,11 +9,29 @@ A relation in the process model
 | ID   | :overarch.data-model/process-model-relation|
 | Tags      | process-model |
 
-## Inherits From
-[process-model-element](../../overarch/data-model/process-model-element.md), [model-relation](../../overarch/data-model/model-relation.md)
+## Inherits from
+| Node | Type | Description |
+|---|---|---|
+| [model-relation](../../overarch/data-model/model-relation.md) | Schema | An element which is a relation in the Overarch data model and describes the relationship of two model nodes. |
+| [process-model-element](../../overarch/data-model/process-model-element.md) | Schema | An element in the process model |
 
 ## Inherited by
-[control-for](../../overarch/data-model/control-for.md), [required-for](../../overarch/data-model/required-for.md), [artifact-of](../../overarch/data-model/artifact-of.md), [role-in](../../overarch/data-model/role-in.md), [non-goal-for](../../overarch/data-model/non-goal-for.md), [test-for](../../overarch/data-model/test-for.md), [output-of](../../overarch/data-model/output-of.md), [risk-for](../../overarch/data-model/risk-for.md), [input-of](../../overarch/data-model/input-of.md), [stakeholder-of](../../overarch/data-model/stakeholder-of.md), [regulation-for](../../overarch/data-model/regulation-for.md), [version-of](../../overarch/data-model/version-of.md), [goal-for](../../overarch/data-model/goal-for.md), [constraint-for](../../overarch/data-model/constraint-for.md)
+| Node | Type | Description |
+|---|---|---|
+| [artifact-of](../../overarch/data-model/artifact-of.md) | Schema | A relation between artifacts and other process or deployment model nodes. |
+| [constraint-for](../../overarch/data-model/constraint-for.md) | Schema | A relation between a constraint and other elements. |
+| [control-for](../../overarch/data-model/control-for.md) | Schema | A relation between a control and other elements. |
+| [goal-for](../../overarch/data-model/goal-for.md) | Schema | A relation between a goal and other elements. |
+| [input-of](../../overarch/data-model/input-of.md) | Schema | A relation between artifacts, information or knowledge and processes. |
+| [non-goal-for](../../overarch/data-model/non-goal-for.md) | Schema | A relation between a non-goal and other elements. |
+| [output-of](../../overarch/data-model/output-of.md) | Schema | A relation between artifacts, information or knowledge and processes. |
+| [regulation-for](../../overarch/data-model/regulation-for.md) | Schema | A relation between a regulation and other elements. |
+| [required-for](../../overarch/data-model/required-for.md) | Schema | A relation between a requirement and other elements. |
+| [risk-for](../../overarch/data-model/risk-for.md) | Schema | A relation between a risk and other elements. |
+| [role-in](../../overarch/data-model/role-in.md) | Schema | A relation between persons and organization units or processes. |
+| [stakeholder-of](../../overarch/data-model/stakeholder-of.md) | Schema | A relation between a stakeholder and other elements. |
+| [test-for](../../overarch/data-model/test-for.md) | Schema | A relation between a test and other elements. |
+| [version-of](../../overarch/data-model/version-of.md) | Schema | A relation between versions and artifacts. |
 
 
 ## Navigation

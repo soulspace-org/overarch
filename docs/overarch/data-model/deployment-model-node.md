@@ -9,11 +9,27 @@ A node in the deployment model.
 | ID   | :overarch.data-model/deployment-model-node|
 | Tags      | deployment-model |
 
-## Inherits From
-[model-node](../../overarch/data-model/model-node.md), [deployment-model-element](../../overarch/data-model/deployment-model-element.md)
+## Inherits from
+| Node | Type | Description |
+|---|---|---|
+| [deployment-model-element](../../overarch/data-model/deployment-model-element.md) | Schema | An element in the deployment model. |
+| [model-node](../../overarch/data-model/model-node.md) | Schema | An element which is a node in the Overarch data model. |
 
 ## Inherited by
-[node](../../overarch/data-model/node.md), [container-instance](../../overarch/data-model/container-instance.md)
+| Node | Type | Description |
+|---|---|---|
+| [container-instance](../../overarch/data-model/container-instance.md) | Schema | An element of the deployment model of the system under description. A container-instance is a specific instance of a container of the architecture model, deployed on a node, e.g. the instance of a service container in a test or production environment. |
+| [node](../../overarch/data-model/node.md) | Schema | An element of the deployment model of the system under description. A node is a compound element which contains other nodes or containers referenced from the architecture model. |
+
+## Incoming Aggregations
+| From | Name | To | Description |
+|---|---|---|---|
+| [deployment-structure-view](../../overarch/data-model/deployment-structure-view.md) |  | [deployment-model-node](../../overarch/data-model/deployment-model-node.md) |  |
+
+## Incoming Compositions
+| From | Name | To | Description |
+|---|---|---|---|
+| [node](../../overarch/data-model/node.md) |  | [deployment-model-node](../../overarch/data-model/deployment-model-node.md) |  |
 
 
 ## Navigation

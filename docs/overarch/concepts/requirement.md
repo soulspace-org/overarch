@@ -7,10 +7,11 @@ A Requirement in the process model, e.g. a functional or non-functional requirem
 | Property  | Value |
 |-----------|-------|
 | ID   | :overarch.concepts/requirement|
+
 ## Other Relations
-| From | Name | To | Description |
-|---|---|---|---|
-| [Technical Architecture Node](../../overarch/concepts/technical-architecture-node.md) | implements | [Requirement](../../overarch/concepts/requirement.md) |  |
+| From | Type | Name | To | Description |
+|---|---|---|---|---|
+| [Technical Architecture Node](../../overarch/concepts/technical-architecture-node.md) | rel | implements | [Requirement](../../overarch/concepts/requirement.md) |  |
 
 ## Concept Map
 ![Concept Map of Overarch](../../overarch/concepts/concept-view.png)

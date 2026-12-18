@@ -9,11 +9,22 @@ An element in the deployment model.
 | ID   | :overarch.data-model/deployment-model-element|
 | Tags      | deployment-model |
 
-## Inherits From
-[model-element](../../overarch/data-model/model-element.md), [technical-element](../../overarch/data-model/technical-element.md)
+## Inherits from
+| Node | Type | Description |
+|---|---|---|
+| [model-element](../../overarch/data-model/model-element.md) | Schema | A model element in the Overarch data model. It serves as a base type for all model elements. |
+| [technical-element](../../overarch/data-model/technical-element.md) | Schema | An element which is implemented in the given technologies. |
 
 ## Inherited by
-[deployment-model-node](../../overarch/data-model/deployment-model-node.md), [deployment-model-relation](../../overarch/data-model/deployment-model-relation.md)
+| Node | Type | Description |
+|---|---|---|
+| [deployment-model-node](../../overarch/data-model/deployment-model-node.md) | Schema | A node in the deployment model. |
+| [deployment-model-relation](../../overarch/data-model/deployment-model-relation.md) | Schema | A relation in the deployment model. |
+
+## Incoming Aggregations
+| From | Name | To | Description |
+|---|---|---|---|
+| [deployment-view](../../overarch/data-model/deployment-view.md) |  | [deployment-model-element](../../overarch/data-model/deployment-model-element.md) |  |
 
 
 ## Navigation

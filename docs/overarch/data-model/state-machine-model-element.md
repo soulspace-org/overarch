@@ -9,11 +9,17 @@ An element in a state machine model.
 | ID   | :overarch.data-model/state-machine-model-element|
 | Tags      | state-machine-model |
 
-## Inherits From
-[model-element](../../overarch/data-model/model-element.md)
+## Inherits from
+| Node | Type | Description |
+|---|---|---|
+| [model-element](../../overarch/data-model/model-element.md) | Schema | A model element in the Overarch data model. It serves as a base type for all model elements. |
 
 ## Inherited by
-[state-machine](../../overarch/data-model/state-machine.md), [state-machine-model-node](../../overarch/data-model/state-machine-model-node.md), [state-machine-model-relation](../../overarch/data-model/state-machine-model-relation.md)
+| Node | Type | Description |
+|---|---|---|
+| [state-machine](../../overarch/data-model/state-machine.md) | Schema | A state machine as root element of the state machine model. A state machine encapsulates a set of states of a system and the transitions between these states. |
+| [state-machine-model-node](../../overarch/data-model/state-machine-model-node.md) | Schema | A node in the state machine model. |
+| [state-machine-model-relation](../../overarch/data-model/state-machine-model-relation.md) | Schema | A relation in the state machine model. |
 
 
 ## Navigation

@@ -11,8 +11,15 @@ An element of the deployment model of the system under description.
 | ID   | :overarch.data-model/node|
 | Tags      | deployment-model |
 
-## Inherits From
-[deployment-model-node](../../overarch/data-model/deployment-model-node.md)
+## Inherits from
+| Node | Type | Description |
+|---|---|---|
+| [deployment-model-node](../../overarch/data-model/deployment-model-node.md) | Schema | A node in the deployment model. |
+
+## Outgoing Compositions
+| From | Name | To | Description |
+|---|---|---|---|
+| [node](../../overarch/data-model/node.md) |  | [deployment-model-node](../../overarch/data-model/deployment-model-node.md) |  |
 
 
 ## Navigation

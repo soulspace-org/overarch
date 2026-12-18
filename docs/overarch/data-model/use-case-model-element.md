@@ -9,11 +9,21 @@ An element in a use case model.
 | ID   | :overarch.data-model/use-case-model-element|
 | Tags      | use-case-model |
 
-## Inherits From
-[model-element](../../overarch/data-model/model-element.md)
+## Inherits from
+| Node | Type | Description |
+|---|---|---|
+| [model-element](../../overarch/data-model/model-element.md) | Schema | A model element in the Overarch data model. It serves as a base type for all model elements. |
 
 ## Inherited by
-[use-case-model-node](../../overarch/data-model/use-case-model-node.md), [use-case-model-relation](../../overarch/data-model/use-case-model-relation.md)
+| Node | Type | Description |
+|---|---|---|
+| [use-case-model-node](../../overarch/data-model/use-case-model-node.md) | Schema | A node in the use case model of overarch. |
+| [use-case-model-relation](../../overarch/data-model/use-case-model-relation.md) | Schema | A relation in the use case model of overarch. |
+
+## Incoming Aggregations
+| From | Name | To | Description |
+|---|---|---|---|
+| [use-case-view](../../overarch/data-model/use-case-view.md) |  | [use-case-model-element](../../overarch/data-model/use-case-model-element.md) |  |
 
 
 ## Navigation

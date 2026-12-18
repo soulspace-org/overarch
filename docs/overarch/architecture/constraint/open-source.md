@@ -12,6 +12,11 @@ The Overarch system shall be open source.
 The Overarch system shall be open source with a permissive license (no strong copy-left)
 and the source code shall be available on a public repository.
 
+## Implemented by
+| Node | Type | Description |
+|---|---|---|
+| [Overarch](../../../overarch/architecture/overarch.md) | System | An Open Architecture Knowledge Platform |
+
 
 ## Navigation
 [List of views in namespace](./views-in-namespace.md)

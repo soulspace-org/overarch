@@ -7,10 +7,11 @@ An instruction to perform a specific action or operation within the domain. Part
 | Property  | Value |
 |-----------|-------|
 | ID   | :overarch.concepts/command|
+
 ## Other Relations
-| From | Name | To | Description |
-|---|---|---|---|
-| [Policy](../../overarch/concepts/policy.md) | triggers | [Command](../../overarch/concepts/command.md) | command triggered by the policy |
+| From | Type | Name | To | Description |
+|---|---|---|---|---|
+| [Policy](../../overarch/concepts/policy.md) | rel | triggers | [Command](../../overarch/concepts/command.md) | command triggered by the policy |
 
 ## Concept Map
 ![Concept Map of Overarch](../../overarch/concepts/concept-view.png)

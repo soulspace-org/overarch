@@ -9,11 +9,24 @@ A node in the domain model.
 | ID   | :overarch.data-model/domain-model-node|
 | Tags      | domain-model |
 
-## Inherits From
-[model-node](../../overarch/data-model/model-node.md), [domain-model-element](../../overarch/data-model/domain-model-element.md)
+## Inherits from
+| Node | Type | Description |
+|---|---|---|
+| [domain-model-element](../../overarch/data-model/domain-model-element.md) | Schema | An element in the domain model. |
+| [model-node](../../overarch/data-model/model-node.md) | Schema | An element which is a node in the Overarch data model. |
 
 ## Inherited by
-[policy](../../overarch/data-model/policy.md), [entity](../../overarch/data-model/entity.md), [aggregate](../../overarch/data-model/aggregate.md), [model](../../overarch/data-model/model.md), [domain-event](../../overarch/data-model/domain-event.md), [value-object](../../overarch/data-model/value-object.md), [domain](../../overarch/data-model/domain.md), [command](../../overarch/data-model/command.md), [bounded-context](../../overarch/data-model/bounded-context.md)
+| Node | Type | Description |
+|---|---|---|
+| [aggregate](../../overarch/data-model/aggregate.md) | Schema | A cluster of domain objects that can be treated as a single unit for consistency and invariants. Part of the solution space. |
+| [bounded-context](../../overarch/data-model/bounded-context.md) | Schema | A boundary within which a particular domain model is valid and consistent. Part of the solution space. |
+| [command](../../overarch/data-model/command.md) | Schema | An instruction to perform a specific action or operation within the domain. |
+| [domain](../../overarch/data-model/domain.md) | Schema | A specific area of knowledge, activity or subject matter. Part of the problem space. |
+| [domain-event](../../overarch/data-model/domain-event.md) | Schema | A record of a significant event that happened in the domain that domain experts would recognize and care about. A fact in the past. |
+| [entity](../../overarch/data-model/entity.md) | Schema | An object that is defined by its identity rather than its attributes. Part of the solution space. |
+| [model](../../overarch/data-model/model.md) | Schema | A representation of a domain that captures the essential aspects. Part of the solution space. |
+| [policy](../../overarch/data-model/policy.md) | Schema | A rule or guideline that governs the behavior or actions within the domain. |
+| [value-object](../../overarch/data-model/value-object.md) | Schema | An object that is defined by its attributes rather than its identity. Part of the solution space. |
 
 
 ## Navigation

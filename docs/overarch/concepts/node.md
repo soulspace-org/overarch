@@ -7,20 +7,22 @@ Part of the infrastructure in the deployment model
 | Property  | Value |
 |-----------|-------|
 | ID   | :overarch.concepts/node|
+
 ## Features
-| Concept | Description |
-|---|---|
-| [Node](../../overarch/concepts/node.md) | Part of the infrastructure in the deployment model |
+| Node | Type | Description |
+|---|---|---|
+| [Node](../../overarch/concepts/node.md) | Concept | Part of the infrastructure in the deployment model |
+
 ## Feature of
-| Concept | Description |
-|---|---|
-| [Node](../../overarch/concepts/node.md) | Part of the infrastructure in the deployment model |
+| Node | Type | Description |
+|---|---|---|
+| [Node](../../overarch/concepts/node.md) | Concept | Part of the infrastructure in the deployment model |
+
 ## Other Relations
-| From | Name | To | Description |
-|---|---|---|---|
-| [Container](../../overarch/concepts/container.md) | deployed on | [Node](../../overarch/concepts/node.md) |  |
-| [Node](../../overarch/concepts/node.md) | link | [Node](../../overarch/concepts/node.md) |  |
-| [Node](../../overarch/concepts/node.md) | link | [Node](../../overarch/concepts/node.md) |  |
+| From | Type | Name | To | Description |
+|---|---|---|---|---|
+| [Container](../../overarch/concepts/container.md) | rel | deployed on | [Node](../../overarch/concepts/node.md) |  |
+| [Node](../../overarch/concepts/node.md) | rel | link | [Node](../../overarch/concepts/node.md) |  |
 
 ## Concept Map
 ![Concept Map of Overarch](../../overarch/concepts/concept-view.png)

@@ -9,8 +9,10 @@ A state with a deep history.
 | ID   | :overarch.data-model/deep-history-state|
 | Tags      | state-machine-model |
 
-## Inherits From
-[state-machine-model-node](../../overarch/data-model/state-machine-model-node.md)
+## Inherits from
+| Node | Type | Description |
+|---|---|---|
+| [state-machine-model-node](../../overarch/data-model/state-machine-model-node.md) | Schema | A node in the state machine model. |
 
 
 ## Navigation

@@ -9,8 +9,10 @@ An instruction to perform a specific action or operation within the domain.
 | ID   | :overarch.data-model/command|
 | Tags      | domain-model |
 
-## Inherits From
-[domain-model-node](../../overarch/data-model/domain-model-node.md)
+## Inherits from
+| Node | Type | Description |
+|---|---|---|
+| [domain-model-node](../../overarch/data-model/domain-model-node.md) | Schema | A node in the domain model. |
 
 
 ## Navigation

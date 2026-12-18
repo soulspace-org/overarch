@@ -8,12 +8,13 @@ Contains the PlantUML sprite mappings used by the templates for the PlantUML dia
 |-----------|-------|
 | ID   | :overarch.adapter.render/plantuml|
 | Parent    | [Overarch CLI](../../../overarch/architecture/overarch-cli.md)|
-## Outgoing Synchronous Requests 
+
+## Outgoing Synchronous Requests
 | From | Name | To | Technology | Description |
 |---|---|---|---|---|
 | [adapter.render.plantuml](../../../overarch/adapter/render/plantuml.md) | calls | [util.io](../../../overarch/util/io.md) |  | loads sprite mappings |
-| [adapter.render.plantuml](../../../overarch/adapter/render/plantuml.md) | queries | [domain.view](../../../overarch/domain/view.md) |  | view |
 | [adapter.render.plantuml](../../../overarch/adapter/render/plantuml.md) | queries | [domain.model](../../../overarch/domain/model.md) |  | model |
+| [adapter.render.plantuml](../../../overarch/adapter/render/plantuml.md) | queries | [domain.view](../../../overarch/domain/view.md) |  | view |
 
 
 ## Navigation

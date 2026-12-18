@@ -9,11 +9,25 @@ An element for describing a view.
 | ID   | :overarch.data-model/view|
 | Tags      | view-model |
 
-## Inherits From
-[element](../../overarch/data-model/element.md)
+## Inherits from
+| Node | Type | Description |
+|---|---|---|
+| [element](../../overarch/data-model/element.md) | Schema | An element of the Overarch data model. |
 
 ## Inherited by
-[system-structure-view](../../overarch/data-model/system-structure-view.md), [concept-view](../../overarch/data-model/concept-view.md), [architecture-view](../../overarch/data-model/architecture-view.md), [code-view](../../overarch/data-model/code-view.md), [state-machine-view](../../overarch/data-model/state-machine-view.md), [model-view](../../overarch/data-model/model-view.md), [glossary-view](../../overarch/data-model/glossary-view.md), [deployment-structure-view](../../overarch/data-model/deployment-structure-view.md), [deployment-view](../../overarch/data-model/deployment-view.md), [organization-structure-view](../../overarch/data-model/organization-structure-view.md), [use-case-view](../../overarch/data-model/use-case-view.md)
+| Node | Type | Description |
+|---|---|---|
+| [architecture-view](../../overarch/data-model/architecture-view.md) | Schema | An architectural view. |
+| [code-view](../../overarch/data-model/code-view.md) | Schema | The code view is a static design view. It shows the code structure of some components of the system. |
+| [concept-view](../../overarch/data-model/concept-view.md) | Schema | The concept view is a graphical view. It shows the concepts as a concept map with the relations between the concepts. |
+| [deployment-structure-view](../../overarch/data-model/deployment-structure-view.md) | Schema | The deployment structure view is a graphical view. It shows the hierarchy of the infrastructure and deployments as an organigram. |
+| [deployment-view](../../overarch/data-model/deployment-view.md) | Schema | The deployment view is a static architectural view. It shows the deployment of a system with the infrastructure modelled as nodes and the container instances and artifacts of the system deployed in these nodes. |
+| [glossary-view](../../overarch/data-model/glossary-view.md) | Schema | The glossary view is a textual view. It shows the main elements and concepts of the system under description alphabetically sorted. |
+| [model-view](../../overarch/data-model/model-view.md) | Schema | The model view is a graphical view. It shows all selected elements as a graph. |
+| [organization-structure-view](../../overarch/data-model/organization-structure-view.md) | Schema | The organization structure view is a graphical view. It shows the hierarchy of the organization and its parts as an organigram. |
+| [state-machine-view](../../overarch/data-model/state-machine-view.md) | Schema | The state machine view is a behavioural design view. It shows states and transitions of a state machine. |
+| [system-structure-view](../../overarch/data-model/system-structure-view.md) | Schema | The system structure view is a graphical view. It shows the hierarchy of the system and its parts as an organigram. |
+| [use-case-view](../../overarch/data-model/use-case-view.md) | Schema | The use case view is a behavioural view of the (functional) requirements. It shows the actors of the system and the use cases to provide an overview of the functionality of the system under description. |
 
 ## Fields
 ### include

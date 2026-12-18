@@ -12,8 +12,15 @@ The deployment view is a static architectural view.
 | ID   | :overarch.data-model/deployment-view|
 | Tags      | view-model |
 
-## Inherits From
-[view](../../overarch/data-model/view.md)
+## Inherits from
+| Node | Type | Description |
+|---|---|---|
+| [view](../../overarch/data-model/view.md) | Schema | An element for describing a view. |
+
+## Outgoing Aggregations
+| From | Name | To | Description |
+|---|---|---|---|
+| [deployment-view](../../overarch/data-model/deployment-view.md) |  | [deployment-model-element](../../overarch/data-model/deployment-model-element.md) |  |
 
 
 ## Navigation

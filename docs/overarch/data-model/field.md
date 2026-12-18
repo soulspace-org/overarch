@@ -9,8 +9,20 @@ A field in a code model element.
 | ID   | :overarch.data-model/field|
 | Tags      | code-model |
 
-## Inherits From
-[scoped-node](../../overarch/data-model/scoped-node.md), [typed-node](../../overarch/data-model/typed-node.md), [code-model-node](../../overarch/data-model/code-model-node.md), [visibility-node](../../overarch/data-model/visibility-node.md), [optional-node](../../overarch/data-model/optional-node.md)
+## Inherits from
+| Node | Type | Description |
+|---|---|---|
+| [code-model-node](../../overarch/data-model/code-model-node.md) | Schema | A node in the code model. |
+| [optional-node](../../overarch/data-model/optional-node.md) | Schema | A node which may have an optional field. |
+| [scoped-node](../../overarch/data-model/scoped-node.md) | Schema | A node which may have a scope field. |
+| [typed-node](../../overarch/data-model/typed-node.md) | Schema | A node which may have a type field. |
+| [visibility-node](../../overarch/data-model/visibility-node.md) | Schema | A node which may have a visibility field. |
+
+## Incoming Compositions
+| From | Name | To | Description |
+|---|---|---|---|
+| [class](../../overarch/data-model/class.md) |  | [field](../../overarch/data-model/field.md) |  |
+| [schema](../../overarch/data-model/schema.md) |  | [field](../../overarch/data-model/field.md) |  |
 
 
 ## Navigation

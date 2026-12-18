@@ -10,8 +10,15 @@ A package in the code model.
 | ID   | :overarch.data-model/package|
 | Tags      | code-model |
 
-## Inherits From
-[code-model-node](../../overarch/data-model/code-model-node.md)
+## Inherits from
+| Node | Type | Description |
+|---|---|---|
+| [code-model-node](../../overarch/data-model/code-model-node.md) | Schema | A node in the code model. |
+
+## Outgoing Compositions
+| From | Name | To | Description |
+|---|---|---|---|
+| [package](../../overarch/data-model/package.md) |  | [code-model-node](../../overarch/data-model/code-model-node.md) |  |
 
 
 ## Navigation

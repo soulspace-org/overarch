@@ -7,10 +7,11 @@ A decision in the process model, e.g. an architectural decision or a business de
 | Property  | Value |
 |-----------|-------|
 | ID   | :overarch.concepts/decision|
+
 ## Other Relations
-| From | Name | To | Description |
-|---|---|---|---|
-| [Technical Architecture Node](../../overarch/concepts/technical-architecture-node.md) | implements | [Decision](../../overarch/concepts/decision.md) |  |
+| From | Type | Name | To | Description |
+|---|---|---|---|---|
+| [Technical Architecture Node](../../overarch/concepts/technical-architecture-node.md) | rel | implements | [Decision](../../overarch/concepts/decision.md) |  |
 
 ## Concept Map
 ![Concept Map of Overarch](../../overarch/concepts/concept-view.png)

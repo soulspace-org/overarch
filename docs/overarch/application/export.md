@@ -8,7 +8,14 @@ Contains the export multimethods to be implemented by the concrete export adapte
 |-----------|-------|
 | ID   | :overarch.application/export|
 | Parent    | [Overarch CLI](../../overarch/architecture/overarch-cli.md)|
-## Incoming Synchronous Requests 
+
+## Implemented by
+| Node | Type | Description |
+|---|---|---|
+| [adapter.exports.json](../../overarch/adapter/exports/json.md) | Component | Contains the implementation of the JSON export. |
+| [adapter.exports.structurizr](../../overarch/adapter/exports/structurizr.md) | Component | Contains the implementation of the Structurizr export. |
+
+## Incoming Synchronous Requests
 | From | Name | To | Technology | Description |
 |---|---|---|---|---|
 | [adapter.ui.cli](../../overarch/adapter/ui/cli.md) | calls | [application.export](../../overarch/application/export.md) |  | export functions |

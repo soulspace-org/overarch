@@ -7,12 +7,13 @@ Information in the process model.
 | Property  | Value |
 |-----------|-------|
 | ID   | :overarch.concepts/information|
+
 ## Other Relations
-| From | Name | To | Description |
-|---|---|---|---|
-| [Information](../../overarch/concepts/information.md) | output of | [Process](../../overarch/concepts/process.md) | information produced by the process |
-| [Information](../../overarch/concepts/information.md) | required for | [Process](../../overarch/concepts/process.md) | information required to fullfill the process |
-| [Information](../../overarch/concepts/information.md) | required for | [Knowledge](../../overarch/concepts/knowledge.md) | information required to gain knowledge |
+| From | Type | Name | To | Description |
+|---|---|---|---|---|
+| [Information](../../overarch/concepts/information.md) | rel | output of | [Process](../../overarch/concepts/process.md) | information produced by the process |
+| [Information](../../overarch/concepts/information.md) | rel | required for | [Knowledge](../../overarch/concepts/knowledge.md) | information required to gain knowledge |
+| [Information](../../overarch/concepts/information.md) | rel | required for | [Process](../../overarch/concepts/process.md) | information required to fullfill the process |
 
 ## Concept Map
 ![Concept Map of Overarch](../../overarch/concepts/concept-view.png)

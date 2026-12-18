@@ -7,11 +7,12 @@ A parameter of a method or function in the code model.
 | Property  | Value |
 |-----------|-------|
 | ID   | :overarch.concepts/parameter|
+
 ## Feature of
-| Concept | Description |
-|---|---|
-| [Function](../../overarch/concepts/function.md) | A function in the code model. |
-| [Method](../../overarch/concepts/method.md) | A method of a class or interface in the code model. |
+| Node | Type | Description |
+|---|---|---|
+| [Function](../../overarch/concepts/function.md) | Concept | A function in the code model. |
+| [Method](../../overarch/concepts/method.md) | Concept | A method of a class or interface in the code model. |
 
 ## Concept Map
 ![Concept Map of Overarch](../../overarch/concepts/concept-view.png)

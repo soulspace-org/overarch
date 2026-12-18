@@ -7,14 +7,16 @@ An enumeration in the code model.
 | Property  | Value |
 |-----------|-------|
 | ID   | :overarch.concepts/enum|
+
 ## Features
-| Concept | Description |
-|---|---|
-| [Enum Value](../../overarch/concepts/enum-value.md) | A value of an enumeration in the code model. |
+| Node | Type | Description |
+|---|---|---|
+| [Enum Value](../../overarch/concepts/enum-value.md) | Concept | A value of an enumeration in the code model. |
+
 ## Feature of
-| Concept | Description |
-|---|---|
-| [Package](../../overarch/concepts/package.md) | A collection of related classes or modules. |
+| Node | Type | Description |
+|---|---|---|
+| [Package](../../overarch/concepts/package.md) | Concept | A collection of related classes or modules. |
 
 ## Concept Map
 ![Concept Map of Overarch](../../overarch/concepts/concept-view.png)

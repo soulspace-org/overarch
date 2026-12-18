@@ -9,8 +9,10 @@ An implementation relationship between a code and an interface/protocol in the c
 | ID   | :overarch.data-model/implementation|
 | Tags      | code-model |
 
-## Inherits From
-[type-hierarchy-relation](../../overarch/data-model/type-hierarchy-relation.md)
+## Inherits from
+| Node | Type | Description |
+|---|---|---|
+| [type-hierarchy-relation](../../overarch/data-model/type-hierarchy-relation.md) | Schema | A relation that establishes a type hierarchy. |
 
 
 ## Navigation

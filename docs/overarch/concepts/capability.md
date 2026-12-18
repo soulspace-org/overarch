@@ -7,13 +7,14 @@ A capability in the process model, e.g. a business capability or a technical cap
 | Property  | Value |
 |-----------|-------|
 | ID   | :overarch.concepts/capability|
+
 ## Other Relations
-| From | Name | To | Description |
-|---|---|---|---|
-| [Process](../../overarch/concepts/process.md) | required for | [Capability](../../overarch/concepts/capability.md) | process required for the capability |
-| [Knowledge](../../overarch/concepts/knowledge.md) | required for | [Capability](../../overarch/concepts/capability.md) | knowledge required for the capability |
-| [Technical Architecture Node](../../overarch/concepts/technical-architecture-node.md) | required for | [Capability](../../overarch/concepts/capability.md) | technical component required for the capability |
-| [Organizational Unit](../../overarch/concepts/org-unit.md) | responsible for | [Capability](../../overarch/concepts/capability.md) | organizational unit responsible for the capability |
+| From | Type | Name | To | Description |
+|---|---|---|---|---|
+| [Knowledge](../../overarch/concepts/knowledge.md) | rel | required for | [Capability](../../overarch/concepts/capability.md) | knowledge required for the capability |
+| [Process](../../overarch/concepts/process.md) | rel | required for | [Capability](../../overarch/concepts/capability.md) | process required for the capability |
+| [Technical Architecture Node](../../overarch/concepts/technical-architecture-node.md) | rel | required for | [Capability](../../overarch/concepts/capability.md) | technical component required for the capability |
+| [Organizational Unit](../../overarch/concepts/org-unit.md) | rel | responsible for | [Capability](../../overarch/concepts/capability.md) | organizational unit responsible for the capability |
 
 ## Concept Map
 ![Concept Map of Overarch](../../overarch/concepts/concept-view.png)

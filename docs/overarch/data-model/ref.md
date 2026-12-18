@@ -9,6 +9,11 @@ A reference to an element of the Overarch data model.
 | ID   | :overarch.data-model/ref|
 | Tags      | ref-model |
 
+## Outgoing Associations
+| From | Name | To | Description |
+|---|---|---|---|
+| [ref](../../overarch/data-model/ref.md) |  | [element](../../overarch/data-model/element.md) | The identifier of the element in the Overarch data model that the reference is referring to. |
+
 
 ## Navigation
 [List of views in namespace](./views-in-namespace.md)

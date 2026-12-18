@@ -9,11 +9,31 @@ A model element in the Overarch data model. It serves as a base type for all mod
 | ID   | :overarch.data-model/model-element|
 | Tags      | model-model |
 
-## Inherits From
-[element](../../overarch/data-model/element.md)
+## Inherits from
+| Node | Type | Description |
+|---|---|---|
+| [element](../../overarch/data-model/element.md) | Schema | An element of the Overarch data model. |
 
 ## Inherited by
-[role-model-element](../../overarch/data-model/role-model-element.md), [architecture-model-element](../../overarch/data-model/architecture-model-element.md), [concept-model-element](../../overarch/data-model/concept-model-element.md), [model-node](../../overarch/data-model/model-node.md), [organization-model-element](../../overarch/data-model/organization-model-element.md), [process-model-element](../../overarch/data-model/process-model-element.md), [domain-model-element](../../overarch/data-model/domain-model-element.md), [state-machine-model-element](../../overarch/data-model/state-machine-model-element.md), [use-case-model-element](../../overarch/data-model/use-case-model-element.md), [deployment-model-element](../../overarch/data-model/deployment-model-element.md), [code-model-element](../../overarch/data-model/code-model-element.md), [model-relation](../../overarch/data-model/model-relation.md)
+| Node | Type | Description |
+|---|---|---|
+| [architecture-model-element](../../overarch/data-model/architecture-model-element.md) | Schema | An element of the architecture model. |
+| [code-model-element](../../overarch/data-model/code-model-element.md) | Schema | An element in a code model. |
+| [concept-model-element](../../overarch/data-model/concept-model-element.md) | Schema | An element in the concept model. |
+| [deployment-model-element](../../overarch/data-model/deployment-model-element.md) | Schema | An element in the deployment model. |
+| [domain-model-element](../../overarch/data-model/domain-model-element.md) | Schema | An element in the domain model. |
+| [model-node](../../overarch/data-model/model-node.md) | Schema | An element which is a node in the Overarch data model. |
+| [model-relation](../../overarch/data-model/model-relation.md) | Schema | An element which is a relation in the Overarch data model and describes the relationship of two model nodes. |
+| [organization-model-element](../../overarch/data-model/organization-model-element.md) | Schema | An element in the organization model |
+| [process-model-element](../../overarch/data-model/process-model-element.md) | Schema | An element in the process model |
+| [role-model-element](../../overarch/data-model/role-model-element.md) | Schema | An element of the role model. |
+| [state-machine-model-element](../../overarch/data-model/state-machine-model-element.md) | Schema | An element in a state machine model. |
+| [use-case-model-element](../../overarch/data-model/use-case-model-element.md) | Schema | An element in a use case model. |
+
+## Incoming Aggregations
+| From | Name | To | Description |
+|---|---|---|---|
+| [model-view](../../overarch/data-model/model-view.md) |  | [model-element](../../overarch/data-model/model-element.md) |  |
 
 ## Fields
 ### maturity

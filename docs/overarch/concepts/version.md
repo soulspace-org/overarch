@@ -7,10 +7,11 @@ A version of an artifact in the process model
 | Property  | Value |
 |-----------|-------|
 | ID   | :overarch.concepts/version|
+
 ## Other Relations
-| From | Name | To | Description |
-|---|---|---|---|
-| [Version](../../overarch/concepts/version.md) | version of | [Artifact](../../overarch/concepts/artifact.md) | version of an artifact |
+| From | Type | Name | To | Description |
+|---|---|---|---|---|
+| [Version](../../overarch/concepts/version.md) | rel | version of | [Artifact](../../overarch/concepts/artifact.md) | version of an artifact |
 
 ## Concept Map
 ![Concept Map of Overarch](../../overarch/concepts/concept-view.png)

@@ -7,15 +7,17 @@ A system relevant in the architecture
 | Property  | Value |
 |-----------|-------|
 | ID   | :overarch.concepts/system|
+
 ## Superordinates
-| Concept | Description |
-|---|---|
-| [Actor](../../overarch/concepts/actor.md) | An actor (role) in a use case model. |
-| [Technical Architecture Node](../../overarch/concepts/technical-architecture-node.md) | A technical node in the architecture model |
+| Node | Type | Description |
+|---|---|---|
+| [Actor](../../overarch/concepts/actor.md) | Concept | An actor (role) in a use case model. |
+| [Technical Architecture Node](../../overarch/concepts/technical-architecture-node.md) | Concept | A technical node in the architecture model |
+
 ## Features
-| Concept | Description |
-|---|---|
-| [Container](../../overarch/concepts/container.md) | a deployed process in the architecture (e.g. a service or an application) |
+| Node | Type | Description |
+|---|---|---|
+| [Container](../../overarch/concepts/container.md) | Concept | a deployed process in the architecture (e.g. a service or an application) |
 
 ## Concept Map
 ![Concept Map of Overarch](../../overarch/concepts/concept-view.png)

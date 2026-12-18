@@ -9,11 +9,21 @@ An element of the architecture model.
 | ID   | :overarch.data-model/architecture-model-element|
 | Tags      | architecture-model |
 
-## Inherits From
-[model-element](../../overarch/data-model/model-element.md)
+## Inherits from
+| Node | Type | Description |
+|---|---|---|
+| [model-element](../../overarch/data-model/model-element.md) | Schema | A model element in the Overarch data model. It serves as a base type for all model elements. |
 
 ## Inherited by
-[architecture-model-relation](../../overarch/data-model/architecture-model-relation.md), [architecture-model-node](../../overarch/data-model/architecture-model-node.md)
+| Node | Type | Description |
+|---|---|---|
+| [architecture-model-node](../../overarch/data-model/architecture-model-node.md) | Schema | A node in the architecture model. |
+| [architecture-model-relation](../../overarch/data-model/architecture-model-relation.md) | Schema | A relation in the architecture model. |
+
+## Incoming Aggregations
+| From | Name | To | Description |
+|---|---|---|---|
+| [architecture-view](../../overarch/data-model/architecture-view.md) |  | [architecture-model-element](../../overarch/data-model/architecture-model-element.md) |  |
 
 ## Fields
 ### external

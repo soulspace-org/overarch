@@ -9,8 +9,10 @@ An inheritance relationship between two classes in the code model.
 | ID   | :overarch.data-model/inheritance|
 | Tags      | code-model |
 
-## Inherits From
-[type-hierarchy-relation](../../overarch/data-model/type-hierarchy-relation.md)
+## Inherits from
+| Node | Type | Description |
+|---|---|---|
+| [type-hierarchy-relation](../../overarch/data-model/type-hierarchy-relation.md) | Schema | A relation that establishes a type hierarchy. |
 
 
 ## Navigation

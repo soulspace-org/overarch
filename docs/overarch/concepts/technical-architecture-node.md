@@ -7,23 +7,25 @@ A technical node in the architecture model
 | Property  | Value |
 |-----------|-------|
 | ID   | :overarch.concepts/technical-architecture-node|
+
 ## Subordinates
-| Concept | Description |
-|---|---|
-| [Component](../../overarch/concepts/component.md) | A (logical) building block of a container (e.g. a module or a layer) |
-| [Container](../../overarch/concepts/container.md) | a deployed process in the architecture (e.g. a service or an application) |
-| [System](../../overarch/concepts/system.md) | A system relevant in the architecture |
+| Node | Type | Description |
+|---|---|---|
+| [Component](../../overarch/concepts/component.md) | Concept | A (logical) building block of a container (e.g. a module or a layer) |
+| [Container](../../overarch/concepts/container.md) | Concept | a deployed process in the architecture (e.g. a service or an application) |
+| [System](../../overarch/concepts/system.md) | Concept | A system relevant in the architecture |
+
 ## Other Relations
-| From | Name | To | Description |
-|---|---|---|---|
-| [Technical Architecture Node](../../overarch/concepts/technical-architecture-node.md) | implements | [Decision](../../overarch/concepts/decision.md) |  |
-| [Technical Architecture Node](../../overarch/concepts/technical-architecture-node.md) | implements | [Requirement](../../overarch/concepts/requirement.md) |  |
-| [Technical Architecture Node](../../overarch/concepts/technical-architecture-node.md) | implements | [Process](../../overarch/concepts/process.md) |  |
-| [Technical Architecture Node](../../overarch/concepts/technical-architecture-node.md) | implements | [Use Case](../../overarch/concepts/use-case.md) |  |
-| [Technical Architecture Node](../../overarch/concepts/technical-architecture-node.md) | implements | [State Machine](../../overarch/concepts/state-machine.md) |  |
-| [Person](../../overarch/concepts/person.md) | request | [Technical Architecture Node](../../overarch/concepts/technical-architecture-node.md) |  |
-| [Technical Architecture Node](../../overarch/concepts/technical-architecture-node.md) | required for | [Capability](../../overarch/concepts/capability.md) | technical component required for the capability |
-| [Organizational Unit](../../overarch/concepts/org-unit.md) | responsible for | [Technical Architecture Node](../../overarch/concepts/technical-architecture-node.md) | organizational unit responsible for the technical architecture node (system, container, component) |
+| From | Type | Name | To | Description |
+|---|---|---|---|---|
+| [Technical Architecture Node](../../overarch/concepts/technical-architecture-node.md) | rel | implements | [Decision](../../overarch/concepts/decision.md) |  |
+| [Technical Architecture Node](../../overarch/concepts/technical-architecture-node.md) | rel | implements | [Process](../../overarch/concepts/process.md) |  |
+| [Technical Architecture Node](../../overarch/concepts/technical-architecture-node.md) | rel | implements | [Requirement](../../overarch/concepts/requirement.md) |  |
+| [Technical Architecture Node](../../overarch/concepts/technical-architecture-node.md) | rel | implements | [State Machine](../../overarch/concepts/state-machine.md) |  |
+| [Technical Architecture Node](../../overarch/concepts/technical-architecture-node.md) | rel | implements | [Use Case](../../overarch/concepts/use-case.md) |  |
+| [Person](../../overarch/concepts/person.md) | rel | request | [Technical Architecture Node](../../overarch/concepts/technical-architecture-node.md) |  |
+| [Technical Architecture Node](../../overarch/concepts/technical-architecture-node.md) | rel | required for | [Capability](../../overarch/concepts/capability.md) | technical component required for the capability |
+| [Organizational Unit](../../overarch/concepts/org-unit.md) | rel | responsible for | [Technical Architecture Node](../../overarch/concepts/technical-architecture-node.md) | organizational unit responsible for the technical architecture node (system, container, component) |
 
 ## Concept Map
 ![Concept Map of Overarch](../../overarch/concepts/concept-view.png)

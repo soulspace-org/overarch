@@ -9,8 +9,15 @@ An enumeration of typed related values in the code model.
 | ID   | :overarch.data-model/enum|
 | Tags      | code-model |
 
-## Inherits From
-[code-model-node](../../overarch/data-model/code-model-node.md)
+## Inherits from
+| Node | Type | Description |
+|---|---|---|
+| [code-model-node](../../overarch/data-model/code-model-node.md) | Schema | A node in the code model. |
+
+## Outgoing Compositions
+| From | Name | To | Description |
+|---|---|---|---|
+| [enum](../../overarch/data-model/enum.md) |  | [enum-value](../../overarch/data-model/enum-value.md) |  |
 
 
 ## Navigation

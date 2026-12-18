@@ -7,17 +7,19 @@ A human actor or role (deprecated, use role).
 | Property  | Value |
 |-----------|-------|
 | ID   | :overarch.concepts/person|
+
 ## Superordinates
-| Concept | Description |
-|---|---|
-| [Actor](../../overarch/concepts/actor.md) | An actor (role) in a use case model. |
+| Node | Type | Description |
+|---|---|---|
+| [Actor](../../overarch/concepts/actor.md) | Concept | An actor (role) in a use case model. |
+
 ## Other Relations
-| From | Name | To | Description |
-|---|---|---|---|
-| [Person](../../overarch/concepts/person.md) | request | [Technical Architecture Node](../../overarch/concepts/technical-architecture-node.md) |  |
-| [Knowledge](../../overarch/concepts/knowledge.md) | required | [Person](../../overarch/concepts/person.md) | knowledge required for a role |
-| [Person](../../overarch/concepts/person.md) | role in | [Organizational Unit](../../overarch/concepts/org-unit.md) | role in the organizational unit |
-| [Person](../../overarch/concepts/person.md) | role in | [Process](../../overarch/concepts/process.md) | personal role in a process |
+| From | Type | Name | To | Description |
+|---|---|---|---|---|
+| [Person](../../overarch/concepts/person.md) | rel | request | [Technical Architecture Node](../../overarch/concepts/technical-architecture-node.md) |  |
+| [Knowledge](../../overarch/concepts/knowledge.md) | rel | required | [Person](../../overarch/concepts/person.md) | knowledge required for a role |
+| [Person](../../overarch/concepts/person.md) | rel | role in | [Organizational Unit](../../overarch/concepts/org-unit.md) | role in the organizational unit |
+| [Person](../../overarch/concepts/person.md) | rel | role in | [Process](../../overarch/concepts/process.md) | personal role in a process |
 
 ## Concept Map
 ![Concept Map of Overarch](../../overarch/concepts/concept-view.png)

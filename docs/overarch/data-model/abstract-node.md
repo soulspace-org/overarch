@@ -10,7 +10,9 @@ A node which may have an abstract field.
 | Tags      | code-model |
 
 ## Inherited by
-[method](../../overarch/data-model/method.md)
+| Node | Type | Description |
+|---|---|---|
+| [method](../../overarch/data-model/method.md) | Schema | A method in a code model element. |
 
 ## Fields
 ### abstract

@@ -1,7 +1,5 @@
 @startuml use-case-model-elements
 title Use Case Model Elements
-class "container" as overarch_dataModel_container <<schema>> {
-}
 class "actor" as overarch_dataModel_actor <<schema>> {
 }
 class "model-node" as overarch_dataModel_modelNode <<schema>> {
@@ -34,9 +32,11 @@ class "role" as overarch_dataModel_role <<schema>> {
 }
 class "use-case-model-element" as overarch_dataModel_useCaseModelElement <<schema>> {
 }
+class "system" as overarch_dataModel_system <<schema>> {
+}
 class "include" as overarch_dataModel_include <<schema>> {
 }
-class "system" as overarch_dataModel_system <<schema>> {
+class "container" as overarch_dataModel_container <<schema>> {
 }
 class "uses" as overarch_dataModel_uses <<schema>> {
 }

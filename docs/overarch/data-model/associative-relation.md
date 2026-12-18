@@ -9,11 +9,17 @@ A relation that may provide associative access to the referred element.
 | ID   | :overarch.data-model/associative-relation|
 | Tags      | code-model |
 
-## Inherits From
-[code-model-relation](../../overarch/data-model/code-model-relation.md)
+## Inherits from
+| Node | Type | Description |
+|---|---|---|
+| [code-model-relation](../../overarch/data-model/code-model-relation.md) | Schema | A relation in the code model. |
 
 ## Inherited by
-[composition](../../overarch/data-model/composition.md), [association](../../overarch/data-model/association.md), [aggregation](../../overarch/data-model/aggregation.md)
+| Node | Type | Description |
+|---|---|---|
+| [aggregation](../../overarch/data-model/aggregation.md) | Schema | A aggregation relationship between two classes in the code model. |
+| [association](../../overarch/data-model/association.md) | Schema | A association relationship between two classes in the code model. |
+| [composition](../../overarch/data-model/composition.md) | Schema | A composition relationship between two classes in the code model. |
 
 ## Fields
 ### from-card

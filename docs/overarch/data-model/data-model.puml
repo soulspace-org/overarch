@@ -4,24 +4,16 @@ skinparam linetype ortho
 title Overarch Data Model
 class "deployment-model-node" as overarch_dataModel_deploymentModelNode <<schema>> {
 }
-class "join" as overarch_dataModel_join <<schema>> {
-}
 class "enterprise-boundary" as overarch_dataModel_enterpriseBoundary <<schema>> {
 }
 class "technical-architecture-model-relation" as overarch_dataModel_technicalArchitectureModelRelation <<schema>> {
 }
-class "container" as overarch_dataModel_container <<schema>> {
-}
-class "deployment-architecture-view" as overarch_dataModel_deploymentArchitectureView <<schema>> {
-}
-class "actor" as overarch_dataModel_actor <<schema>> {
+class "state-machine" as overarch_dataModel_stateMachine <<schema>> {
 }
 class "instance-of" as overarch_dataModel_instanceOf <<schema>> {
 }
 class "role-model-element" as overarch_dataModel_roleModelElement <<schema>> {
   external : boolean [0..1]
-}
-class "system-structure-view" as overarch_dataModel_systemStructureView <<schema>> {
 }
 class "architecture-model-element" as overarch_dataModel_architectureModelElement <<schema>> {
   external : boolean [0..1]
@@ -29,8 +21,6 @@ class "architecture-model-element" as overarch_dataModel_architectureModelElemen
 class "context-boundary" as overarch_dataModel_contextBoundary <<schema>> {
 }
 class "implements" as overarch_dataModel_implements <<schema>> {
-}
-class "state-machine" as overarch_dataModel_stateMachine <<schema>> {
 }
 class "control-for" as overarch_dataModel_controlFor <<schema>> {
 }
@@ -50,6 +40,10 @@ class "domain-view" as overarch_dataModel_domainView <<schema>> {
 }
 class "concept-model-element" as overarch_dataModel_conceptModelElement <<schema>> {
 }
+class "node" as overarch_dataModel_node <<schema>> {
+}
+class "actor" as overarch_dataModel_actor <<schema>> {
+}
 class "publish" as overarch_dataModel_publish <<schema>> {
 }
 class "organization-model-node" as overarch_dataModel_organizationModelNode <<schema>> {
@@ -57,8 +51,6 @@ class "organization-model-node" as overarch_dataModel_organizationModelNode <<sc
 class "architecture-model-relation" as overarch_dataModel_architectureModelRelation <<schema>> {
 }
 class "required-for" as overarch_dataModel_requiredFor <<schema>> {
-}
-class "concept-view" as overarch_dataModel_conceptView <<schema>> {
 }
 class "capability" as overarch_dataModel_capability <<schema>> {
 }
@@ -74,8 +66,6 @@ class "organization" as overarch_dataModel_organization <<schema>> {
 }
 class "organization-model-relation" as overarch_dataModel_organizationModelRelation <<schema>> {
 }
-class "system-landscape-view" as overarch_dataModel_systemLandscapeView <<schema>> {
-}
 class "artifact-of" as overarch_dataModel_artifactOf <<schema>> {
 }
 class "domain-model-relation" as overarch_dataModel_domainModelRelation <<schema>> {
@@ -87,13 +77,15 @@ class "model-node" as overarch_dataModel_modelNode <<schema>> {
 }
 class "transition" as overarch_dataModel_transition <<schema>> {
 }
+class "organization-structure-view" as overarch_dataModel_organizationStructureView <<schema>> {
+}
+class "state-machine-view" as overarch_dataModel_stateMachineView <<schema>> {
+}
 class "class" as overarch_dataModel_class <<schema>> {
 }
 class "enum" as overarch_dataModel_enum <<schema>> {
 }
 class "architecture-view" as overarch_dataModel_architectureView <<schema>> {
-}
-class "container-view" as overarch_dataModel_containerView <<schema>> {
 }
 class "scoped-node" as overarch_dataModel_scopedNode <<schema>> {
   scope : keyword [0..1]
@@ -113,6 +105,8 @@ class "composition" as overarch_dataModel_composition <<schema>> {
 }
 class "is-a" as overarch_dataModel_isA <<schema>> {
 }
+class "container-view" as overarch_dataModel_containerView <<schema>> {
+}
 class "role-in" as overarch_dataModel_roleIn <<schema>> {
 }
 class "organization-model-element" as overarch_dataModel_organizationModelElement <<schema>> {
@@ -121,11 +115,11 @@ class "granted-for" as overarch_dataModel_grantedFor <<schema>> {
 }
 class "artifact" as overarch_dataModel_artifact <<schema>> {
 }
+class "deployment-view" as overarch_dataModel_deploymentView <<schema>> {
+}
 class "process-model-element" as overarch_dataModel_processModelElement <<schema>> {
 }
 class "deployed-to" as overarch_dataModel_deployedTo <<schema>> {
-}
-class "code-view" as overarch_dataModel_codeView <<schema>> {
 }
 class "element" as overarch_dataModel_element <<schema>> {
   desc : string [0..1]
@@ -146,14 +140,18 @@ class "test-for" as overarch_dataModel_testFor <<schema>> {
 }
 class "concept" as overarch_dataModel_concept <<schema>> {
 }
+class "protocol" as overarch_dataModel_protocol <<schema>> {
+}
 class "deployment-model-relation" as overarch_dataModel_deploymentModelRelation <<schema>> {
 }
 class "process-model-relation" as overarch_dataModel_processModelRelation <<schema>> {
 }
-class "state-machine-view" as overarch_dataModel_stateMachineView <<schema>> {
-}
 class "use-case" as overarch_dataModel_useCase <<schema>> {
   level : keyword
+}
+class "use-case-view" as overarch_dataModel_useCaseView <<schema>> {
+}
+class "container-instance" as overarch_dataModel_containerInstance <<schema>> {
 }
 class "process-view" as overarch_dataModel_processView <<schema>> {
 }
@@ -162,8 +160,6 @@ class "risk" as overarch_dataModel_risk <<schema>> {
 class "information" as overarch_dataModel_information <<schema>> {
 }
 class "stakeholder" as overarch_dataModel_stakeholder <<schema>> {
-}
-class "context-view" as overarch_dataModel_contextView <<schema>> {
 }
 class "permission" as overarch_dataModel_permission <<schema>> {
 }
@@ -181,9 +177,9 @@ class "start-state" as overarch_dataModel_startState <<schema>> {
 }
 class "state-machine-model-node" as overarch_dataModel_stateMachineModelNode <<schema>> {
 }
-class "use-case-model-node" as overarch_dataModel_useCaseModelNode <<schema>> {
+class "dynamic-view" as overarch_dataModel_dynamicView <<schema>> {
 }
-class "node" as overarch_dataModel_node <<schema>> {
+class "use-case-model-node" as overarch_dataModel_useCaseModelNode <<schema>> {
 }
 class "architecture-model-node" as overarch_dataModel_architectureModelNode <<schema>> {
 }
@@ -195,6 +191,8 @@ class "typed-node" as overarch_dataModel_typedNode <<schema>> {
 class "link" as overarch_dataModel_link <<schema>> {
 }
 class "output-of" as overarch_dataModel_outputOf <<schema>> {
+}
+class "deployment-structure-view" as overarch_dataModel_deploymentStructureView <<schema>> {
 }
 class "decision" as overarch_dataModel_decision <<schema>> {
 }
@@ -210,11 +208,11 @@ class "risk-for" as overarch_dataModel_riskFor <<schema>> {
 }
 class "code-model-node" as overarch_dataModel_codeModelNode <<schema>> {
 }
-class "interface" as overarch_dataModel_interface <<schema>> {
+class "glossary-view" as overarch_dataModel_glossaryView <<schema>> {
 }
 class "contained-in" as overarch_dataModel_containedIn <<schema>> {
 }
-class "container-instance" as overarch_dataModel_containerInstance <<schema>> {
+class "fork" as overarch_dataModel_fork <<schema>> {
 }
 class "permission-of" as overarch_dataModel_permissionOf <<schema>> {
 }
@@ -225,8 +223,6 @@ class "generalizes" as overarch_dataModel_generalizes <<schema>> {
 class "test" as overarch_dataModel_test <<schema>> {
 }
 class "person" as overarch_dataModel_person <<schema>> {
-}
-class "package" as overarch_dataModel_package <<schema>> {
 }
 class "stakeholder-of" as overarch_dataModel_stakeholderOf <<schema>> {
 }
@@ -240,11 +236,7 @@ class "responsible-for" as overarch_dataModel_responsibleFor <<schema>> {
 }
 class "response" as overarch_dataModel_response <<schema>> {
 }
-class "protocol" as overarch_dataModel_protocol <<schema>> {
-}
 class "domain-model-node" as overarch_dataModel_domainModelNode <<schema>> {
-}
-class "model-view" as overarch_dataModel_modelView <<schema>> {
 }
 class "use-case-model-relation" as overarch_dataModel_useCaseModelRelation <<schema>> {
 }
@@ -252,7 +244,11 @@ class "role" as overarch_dataModel_role <<schema>> {
 }
 class "send" as overarch_dataModel_send <<schema>> {
 }
+class "code-view" as overarch_dataModel_codeView <<schema>> {
+}
 class "domain-model-element" as overarch_dataModel_domainModelElement <<schema>> {
+}
+class "system-landscape-view" as overarch_dataModel_systemLandscapeView <<schema>> {
 }
 class "state-machine-model-element" as overarch_dataModel_stateMachineModelElement <<schema>> {
 }
@@ -274,8 +270,6 @@ class "version" as overarch_dataModel_version <<schema>> {
 }
 class "requirement" as overarch_dataModel_requirement <<schema>> {
 }
-class "glossary-view" as overarch_dataModel_glossaryView <<schema>> {
-}
 class "collaborates-with" as overarch_dataModel_collaboratesWith <<schema>> {
 }
 class "association" as overarch_dataModel_association <<schema>> {
@@ -285,6 +279,8 @@ class "version-of" as overarch_dataModel_versionOf <<schema>> {
 class "deployment-model-element" as overarch_dataModel_deploymentModelElement <<schema>> {
 }
 class "role-model-relation" as overarch_dataModel_roleModelRelation <<schema>> {
+}
+class "system" as overarch_dataModel_system <<schema>> {
 }
 class "associative-relation" as overarch_dataModel_associativeRelation <<schema>> {
   from-card : string [0..1]
@@ -296,34 +292,38 @@ class "associative-relation" as overarch_dataModel_associativeRelation <<schema>
 class "technical-element" as overarch_dataModel_technicalElement <<schema>> {
   tech : string [0..1]
 }
-class "deployment-structure-view" as overarch_dataModel_deploymentStructureView <<schema>> {
-}
-class "namespace" as overarch_dataModel_namespace <<schema>> {
+class "schema" as overarch_dataModel_schema <<schema>> {
 }
 class "include" as overarch_dataModel_include <<schema>> {
-}
-class "deployment-view" as overarch_dataModel_deploymentView <<schema>> {
 }
 class "aggregation" as overarch_dataModel_aggregation <<schema>> {
 }
 class "dependency" as overarch_dataModel_dependency <<schema>> {
 }
+class "package" as overarch_dataModel_package <<schema>> {
+}
 class "org-unit" as overarch_dataModel_orgUnit <<schema>> {
 }
 class "state" as overarch_dataModel_state <<schema>> {
 }
+class "join" as overarch_dataModel_join <<schema>> {
+}
 class "command" as overarch_dataModel_command <<schema>> {
 }
-class "organization-structure-view" as overarch_dataModel_organizationStructureView <<schema>> {
-}
-class "component-view" as overarch_dataModel_componentView <<schema>> {
+class "namespace" as overarch_dataModel_namespace <<schema>> {
 }
 class "abstract-node" as overarch_dataModel_abstractNode <<schema>> {
   abstract : boolean [0..1]
 }
 class "code-model-element" as overarch_dataModel_codeModelElement <<schema>> {
 }
+class "context-view" as overarch_dataModel_contextView <<schema>> {
+}
+class "component-view" as overarch_dataModel_componentView <<schema>> {
+}
 class "constraint" as overarch_dataModel_constraint <<schema>> {
+}
+class "interface" as overarch_dataModel_interface <<schema>> {
 }
 class "goal" as overarch_dataModel_goal <<schema>> {
 }
@@ -333,10 +333,6 @@ class "visibility-node" as overarch_dataModel_visibilityNode <<schema>> {
   visibility : string [0..1]
 }
 class "goal-for" as overarch_dataModel_goalFor <<schema>> {
-}
-class "system" as overarch_dataModel_system <<schema>> {
-}
-class "schema" as overarch_dataModel_schema <<schema>> {
 }
 class "constraint-for" as overarch_dataModel_constraintFor <<schema>> {
 }
@@ -352,17 +348,23 @@ class "view" as overarch_dataModel_view <<schema>> {
   theme : map
   title : string
 }
+class "container" as overarch_dataModel_container <<schema>> {
+}
+class "concept-view" as overarch_dataModel_conceptView <<schema>> {
+}
 class "bounded-context" as overarch_dataModel_boundedContext <<schema>> {
 }
 class "uses" as overarch_dataModel_uses <<schema>> {
 }
-class "dynamic-view" as overarch_dataModel_dynamicView <<schema>> {
+class "model-view" as overarch_dataModel_modelView <<schema>> {
+}
+class "deployment-architecture-view" as overarch_dataModel_deploymentArchitectureView <<schema>> {
 }
 class "state-machine-model-relation" as overarch_dataModel_stateMachineModelRelation <<schema>> {
 }
-class "fork" as overarch_dataModel_fork <<schema>> {
-}
 class "request" as overarch_dataModel_request <<schema>> {
+}
+class "system-structure-view" as overarch_dataModel_systemStructureView <<schema>> {
 }
 class "optional-node" as overarch_dataModel_optionalNode <<schema>> {
   optional : boolean [0..1]
@@ -372,8 +374,6 @@ class "field" as overarch_dataModel_field <<schema>> {
 class "model-relation" as overarch_dataModel_modelRelation <<schema>> {
   from : keyword
   to : keyword
-}
-class "use-case-view" as overarch_dataModel_useCaseView <<schema>> {
 }
 class "concept-model-relation" as overarch_dataModel_conceptModelRelation <<schema>> {
 }

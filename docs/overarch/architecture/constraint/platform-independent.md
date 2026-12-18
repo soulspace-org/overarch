@@ -13,6 +13,11 @@ The Overarch system shall be platform independent and run on different
 operating systems (Linux, Windows, MacOS) and different hardware platforms
 (e.g. x86, ARM).
 
+## Implemented by
+| Node | Type | Description |
+|---|---|---|
+| [Overarch](../../../overarch/architecture/overarch.md) | System | An Open Architecture Knowledge Platform |
+
 
 ## Navigation
 [List of views in namespace](./views-in-namespace.md)

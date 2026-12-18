@@ -7,15 +7,17 @@ An actor (role) in a use case model.
 | Property  | Value |
 |-----------|-------|
 | ID   | :overarch.concepts/actor|
+
 ## Subordinates
-| Concept | Description |
-|---|---|
-| [Person](../../overarch/concepts/person.md) | A human actor or role (deprecated, use role). |
-| [System](../../overarch/concepts/system.md) | A system relevant in the architecture |
+| Node | Type | Description |
+|---|---|---|
+| [Person](../../overarch/concepts/person.md) | Concept | A human actor or role (deprecated, use role). |
+| [System](../../overarch/concepts/system.md) | Concept | A system relevant in the architecture |
+
 ## Other Relations
-| From | Name | To | Description |
-|---|---|---|---|
-| [Actor](../../overarch/concepts/actor.md) | uses | [Use Case](../../overarch/concepts/use-case.md) | describes the goal or usage of the use case by an actor |
+| From | Type | Name | To | Description |
+|---|---|---|---|---|
+| [Actor](../../overarch/concepts/actor.md) | rel | uses | [Use Case](../../overarch/concepts/use-case.md) | describes the goal or usage of the use case by an actor |
 
 ## Concept Map
 ![Concept Map of Overarch](../../overarch/concepts/concept-view.png)

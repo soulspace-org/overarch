@@ -10,7 +10,10 @@ A node which may have a scope field.
 | Tags      | code-model |
 
 ## Inherited by
-[method](../../overarch/data-model/method.md), [field](../../overarch/data-model/field.md)
+| Node | Type | Description |
+|---|---|---|
+| [field](../../overarch/data-model/field.md) | Schema | A field in a code model element. |
+| [method](../../overarch/data-model/method.md) | Schema | A method in a code model element. |
 
 ## Fields
 ### scope

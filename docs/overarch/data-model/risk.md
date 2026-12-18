@@ -9,8 +9,10 @@ A risk in the process model, representing potential events that could negatively
 | ID   | :overarch.data-model/risk|
 | Tags      | process-model |
 
-## Inherits From
-[process-model-node](../../overarch/data-model/process-model-node.md)
+## Inherits from
+| Node | Type | Description |
+|---|---|---|
+| [process-model-node](../../overarch/data-model/process-model-node.md) | Schema | A node in the process model |
 
 
 ## Navigation

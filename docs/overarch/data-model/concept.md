@@ -9,8 +9,10 @@ A concept in the (ubiquous) language of the system.
 | ID   | :overarch.data-model/concept|
 | Tags      | concept-model |
 
-## Inherits From
-[concept-model-node](../../overarch/data-model/concept-model-node.md)
+## Inherits from
+| Node | Type | Description |
+|---|---|---|
+| [concept-model-node](../../overarch/data-model/concept-model-node.md) | Schema | A node in the concept model. |
 
 
 ## Navigation

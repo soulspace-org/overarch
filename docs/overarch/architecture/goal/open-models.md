@@ -16,6 +16,11 @@ providing exporters to other common file formats like JSON. Other tools can
 read these files and implement features based on the information, which are not
 provided by Overarch itself.
 
+## Implemented by
+| Node | Type | Description |
+|---|---|---|
+| [Overarch](../../../overarch/architecture/overarch.md) | System | An Open Architecture Knowledge Platform |
+
 
 ## Navigation
 [List of views in namespace](./views-in-namespace.md)

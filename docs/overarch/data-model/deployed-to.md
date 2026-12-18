@@ -9,8 +9,10 @@ A deployment relation between a container or an artifact and a node in the deplo
 | ID   | :overarch.data-model/deployed-to|
 | Tags      | deployment-model |
 
-## Inherits From
-[deployment-model-relation](../../overarch/data-model/deployment-model-relation.md)
+## Inherits from
+| Node | Type | Description |
+|---|---|---|
+| [deployment-model-relation](../../overarch/data-model/deployment-model-relation.md) | Schema | A relation in the deployment model. |
 
 
 ## Navigation

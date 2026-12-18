@@ -7,30 +7,33 @@ A state in a state machine
 | Property  | Value |
 |-----------|-------|
 | ID   | :overarch.concepts/state|
+
 ## Subordinates
-| Concept | Description |
-|---|---|
-| [Choice](../../overarch/concepts/choice.md) | Selects one of several alternative paths |
-| [Deep History State](../../overarch/concepts/deep-history-state.md) | Remembers the last active substate in a substate |
-| [End State](../../overarch/concepts/end-state.md) | A final state of a state machine |
-| [Fork](../../overarch/concepts/fork.md) | Splits the flow into multiple concurrent flows |
-| [History State](../../overarch/concepts/history-state.md) | Remembers the last active substate |
-| [Join](../../overarch/concepts/join.md) | Joins multiple concurrent flows into one flow |
-| [Start State](../../overarch/concepts/start-state.md) | The initial state of a state machine |
+| Node | Type | Description |
+|---|---|---|
+| [Choice](../../overarch/concepts/choice.md) | Concept | Selects one of several alternative paths |
+| [Deep History State](../../overarch/concepts/deep-history-state.md) | Concept | Remembers the last active substate in a substate |
+| [End State](../../overarch/concepts/end-state.md) | Concept | A final state of a state machine |
+| [Fork](../../overarch/concepts/fork.md) | Concept | Splits the flow into multiple concurrent flows |
+| [History State](../../overarch/concepts/history-state.md) | Concept | Remembers the last active substate |
+| [Join](../../overarch/concepts/join.md) | Concept | Joins multiple concurrent flows into one flow |
+| [Start State](../../overarch/concepts/start-state.md) | Concept | The initial state of a state machine |
+
 ## Features
-| Concept | Description |
-|---|---|
-| [State](../../overarch/concepts/state.md) | A state in a state machine |
+| Node | Type | Description |
+|---|---|---|
+| [State](../../overarch/concepts/state.md) | Concept | A state in a state machine |
+
 ## Feature of
-| Concept | Description |
-|---|---|
-| [State](../../overarch/concepts/state.md) | A state in a state machine |
-| [State Machine](../../overarch/concepts/state-machine.md) | A collection of states and transitions |
+| Node | Type | Description |
+|---|---|---|
+| [State](../../overarch/concepts/state.md) | Concept | A state in a state machine |
+| [State Machine](../../overarch/concepts/state-machine.md) | Concept | A collection of states and transitions |
+
 ## Other Relations
-| From | Name | To | Description |
-|---|---|---|---|
-| [State](../../overarch/concepts/state.md) | transition | [State](../../overarch/concepts/state.md) | describes the transition fom one state to another state triggered by an event |
-| [State](../../overarch/concepts/state.md) | transition | [State](../../overarch/concepts/state.md) | describes the transition fom one state to another state triggered by an event |
+| From | Type | Name | To | Description |
+|---|---|---|---|---|
+| [State](../../overarch/concepts/state.md) | rel | transition | [State](../../overarch/concepts/state.md) | describes the transition fom one state to another state triggered by an event |
 
 ## Concept Map
 ![Concept Map of Overarch](../../overarch/concepts/concept-view.png)

@@ -9,11 +9,17 @@ A node in the role model.
 | ID   | :overarch.data-model/role-model-node|
 | Tags      | role-model |
 
-## Inherits From
-[role-model-element](../../overarch/data-model/role-model-element.md), [model-node](../../overarch/data-model/model-node.md)
+## Inherits from
+| Node | Type | Description |
+|---|---|---|
+| [model-node](../../overarch/data-model/model-node.md) | Schema | An element which is a node in the Overarch data model. |
+| [role-model-element](../../overarch/data-model/role-model-element.md) | Schema | An element of the role model. |
 
 ## Inherited by
-[permission](../../overarch/data-model/permission.md), [role](../../overarch/data-model/role.md)
+| Node | Type | Description |
+|---|---|---|
+| [permission](../../overarch/data-model/permission.md) | Schema | A permission, entitlement or access right for some action e.g. in a system. |
+| [role](../../overarch/data-model/role.md) | Schema | A human actor or role working with the system under description. A person can be used in the architecture model and the use case model. |
 
 
 ## Navigation

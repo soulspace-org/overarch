@@ -7,21 +7,23 @@ A class in the code model.
 | Property  | Value |
 |-----------|-------|
 | ID   | :overarch.concepts/class|
+
 ## Features
-| Concept | Description |
-|---|---|
-| [Field](../../overarch/concepts/field.md) | A field of a class, namespace or schema in the code model. |
-| [Method](../../overarch/concepts/method.md) | A method of a class or interface in the code model. |
+| Node | Type | Description |
+|---|---|---|
+| [Field](../../overarch/concepts/field.md) | Concept | A field of a class, namespace or schema in the code model. |
+| [Method](../../overarch/concepts/method.md) | Concept | A method of a class or interface in the code model. |
+
 ## Feature of
-| Concept | Description |
-|---|---|
-| [Package](../../overarch/concepts/package.md) | A collection of related classes or modules. |
+| Node | Type | Description |
+|---|---|---|
+| [Package](../../overarch/concepts/package.md) | Concept | A collection of related classes or modules. |
+
 ## Other Relations
-| From | Name | To | Description |
-|---|---|---|---|
-| [Class](../../overarch/concepts/class.md) | implementation | [Interface](../../overarch/concepts/interface.md) |  |
-| [Class](../../overarch/concepts/class.md) | inheritance | [Class](../../overarch/concepts/class.md) |  |
-| [Class](../../overarch/concepts/class.md) | inheritance | [Class](../../overarch/concepts/class.md) |  |
+| From | Type | Name | To | Description |
+|---|---|---|---|---|
+| [Class](../../overarch/concepts/class.md) | rel | implementation | [Interface](../../overarch/concepts/interface.md) |  |
+| [Class](../../overarch/concepts/class.md) | rel | inheritance | [Class](../../overarch/concepts/class.md) |  |
 
 ## Concept Map
 ![Concept Map of Overarch](../../overarch/concepts/concept-view.png)

@@ -7,19 +7,22 @@ A (logical) building block of a container (e.g. a module or a layer)
 | Property  | Value |
 |-----------|-------|
 | ID   | :overarch.concepts/component|
+
 ## Superordinates
-| Concept | Description |
-|---|---|
-| [Technical Architecture Node](../../overarch/concepts/technical-architecture-node.md) | A technical node in the architecture model |
+| Node | Type | Description |
+|---|---|---|
+| [Technical Architecture Node](../../overarch/concepts/technical-architecture-node.md) | Concept | A technical node in the architecture model |
+
 ## Features
-| Concept | Description |
-|---|---|
-| [Namespace](../../overarch/concepts/namespace.md) | A namespace in the code model. |
-| [Package](../../overarch/concepts/package.md) | A collection of related classes or modules. |
+| Node | Type | Description |
+|---|---|---|
+| [Namespace](../../overarch/concepts/namespace.md) | Concept | A namespace in the code model. |
+| [Package](../../overarch/concepts/package.md) | Concept | A collection of related classes or modules. |
+
 ## Feature of
-| Concept | Description |
-|---|---|
-| [Container](../../overarch/concepts/container.md) | a deployed process in the architecture (e.g. a service or an application) |
+| Node | Type | Description |
+|---|---|---|
+| [Container](../../overarch/concepts/container.md) | Concept | a deployed process in the architecture (e.g. a service or an application) |
 
 ## Concept Map
 ![Concept Map of Overarch](../../overarch/concepts/concept-view.png)

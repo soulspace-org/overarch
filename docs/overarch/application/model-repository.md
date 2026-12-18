@@ -8,7 +8,8 @@ Contains a stateful representation of the model and accessor functions to the mo
 |-----------|-------|
 | ID   | :overarch.application/model-repository|
 | Parent    | [Overarch CLI](../../overarch/architecture/overarch-cli.md)|
-## Incoming Synchronous Requests 
+
+## Incoming Synchronous Requests
 | From | Name | To | Technology | Description |
 |---|---|---|---|---|
 | [adapter.ui.cli](../../overarch/adapter/ui/cli.md) | loads | [application.model-repository](../../overarch/application/model-repository.md) |  | model |

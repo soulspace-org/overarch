@@ -9,11 +9,19 @@ A relation in the use case model of overarch.
 | ID   | :overarch.data-model/use-case-model-relation|
 | Tags      | use-case-model |
 
-## Inherits From
-[use-case-model-element](../../overarch/data-model/use-case-model-element.md), [model-relation](../../overarch/data-model/model-relation.md)
+## Inherits from
+| Node | Type | Description |
+|---|---|---|
+| [model-relation](../../overarch/data-model/model-relation.md) | Schema | An element which is a relation in the Overarch data model and describes the relationship of two model nodes. |
+| [use-case-model-element](../../overarch/data-model/use-case-model-element.md) | Schema | An element in a use case model. |
 
 ## Inherited by
-[extends](../../overarch/data-model/extends.md), [generalizes](../../overarch/data-model/generalizes.md), [include](../../overarch/data-model/include.md), [uses](../../overarch/data-model/uses.md)
+| Node | Type | Description |
+|---|---|---|
+| [extends](../../overarch/data-model/extends.md) | Schema | An extends relationship between two use cases. |
+| [generalizes](../../overarch/data-model/generalizes.md) | Schema | A generalizes relationship between two use case elements. |
+| [include](../../overarch/data-model/include.md) | Schema | A include relationship between two use cases. |
+| [uses](../../overarch/data-model/uses.md) | Schema | A use relationship between an actor and a use case (or vice versa). |
 
 
 ## Navigation

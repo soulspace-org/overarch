@@ -7,14 +7,16 @@ A collection of states and transitions
 | Property  | Value |
 |-----------|-------|
 | ID   | :overarch.concepts/state-machine|
+
 ## Features
-| Concept | Description |
-|---|---|
-| [State](../../overarch/concepts/state.md) | A state in a state machine |
+| Node | Type | Description |
+|---|---|---|
+| [State](../../overarch/concepts/state.md) | Concept | A state in a state machine |
+
 ## Other Relations
-| From | Name | To | Description |
-|---|---|---|---|
-| [Technical Architecture Node](../../overarch/concepts/technical-architecture-node.md) | implements | [State Machine](../../overarch/concepts/state-machine.md) |  |
+| From | Type | Name | To | Description |
+|---|---|---|---|---|
+| [Technical Architecture Node](../../overarch/concepts/technical-architecture-node.md) | rel | implements | [State Machine](../../overarch/concepts/state-machine.md) |  |
 
 ## Concept Map
 ![Concept Map of Overarch](../../overarch/concepts/concept-view.png)

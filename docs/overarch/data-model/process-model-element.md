@@ -9,11 +9,16 @@ An element in the process model
 | ID   | :overarch.data-model/process-model-element|
 | Tags      | process-model |
 
-## Inherits From
-[model-element](../../overarch/data-model/model-element.md)
+## Inherits from
+| Node | Type | Description |
+|---|---|---|
+| [model-element](../../overarch/data-model/model-element.md) | Schema | A model element in the Overarch data model. It serves as a base type for all model elements. |
 
 ## Inherited by
-[process-model-relation](../../overarch/data-model/process-model-relation.md), [process-model-node](../../overarch/data-model/process-model-node.md)
+| Node | Type | Description |
+|---|---|---|
+| [process-model-node](../../overarch/data-model/process-model-node.md) | Schema | A node in the process model |
+| [process-model-relation](../../overarch/data-model/process-model-relation.md) | Schema | A relation in the process model |
 
 
 ## Navigation

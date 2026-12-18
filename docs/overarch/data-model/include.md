@@ -9,8 +9,10 @@ A include relationship between two use cases.
 | ID   | :overarch.data-model/include|
 | Tags      | use-case-model |
 
-## Inherits From
-[use-case-model-relation](../../overarch/data-model/use-case-model-relation.md)
+## Inherits from
+| Node | Type | Description |
+|---|---|---|
+| [use-case-model-relation](../../overarch/data-model/use-case-model-relation.md) | Schema | A relation in the use case model of overarch. |
 
 
 ## Navigation

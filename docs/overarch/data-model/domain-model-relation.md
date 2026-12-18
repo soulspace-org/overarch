@@ -9,8 +9,11 @@ A relation in the domain model.
 | ID   | :overarch.data-model/domain-model-relation|
 | Tags      | domain-model |
 
-## Inherits From
-[domain-model-element](../../overarch/data-model/domain-model-element.md), [model-relation](../../overarch/data-model/model-relation.md)
+## Inherits from
+| Node | Type | Description |
+|---|---|---|
+| [domain-model-element](../../overarch/data-model/domain-model-element.md) | Schema | An element in the domain model. |
+| [model-relation](../../overarch/data-model/model-relation.md) | Schema | An element which is a relation in the Overarch data model and describes the relationship of two model nodes. |
 
 
 ## Navigation

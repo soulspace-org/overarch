@@ -9,11 +9,33 @@ A node in the code model.
 | ID   | :overarch.data-model/code-model-node|
 | Tags      | code-model |
 
-## Inherits From
-[model-node](../../overarch/data-model/model-node.md), [code-model-element](../../overarch/data-model/code-model-element.md)
+## Inherits from
+| Node | Type | Description |
+|---|---|---|
+| [code-model-element](../../overarch/data-model/code-model-element.md) | Schema | An element in a code model. |
+| [model-node](../../overarch/data-model/model-node.md) | Schema | An element which is a node in the Overarch data model. |
 
 ## Inherited by
-[enum-value](../../overarch/data-model/enum-value.md), [class](../../overarch/data-model/class.md), [enum](../../overarch/data-model/enum.md), [function](../../overarch/data-model/function.md), [parameter](../../overarch/data-model/parameter.md), [interface](../../overarch/data-model/interface.md), [package](../../overarch/data-model/package.md), [protocol](../../overarch/data-model/protocol.md), [method](../../overarch/data-model/method.md), [namespace](../../overarch/data-model/namespace.md), [schema](../../overarch/data-model/schema.md), [field](../../overarch/data-model/field.md)
+| Node | Type | Description |
+|---|---|---|
+| [class](../../overarch/data-model/class.md) | Schema | A class in the code model. |
+| [enum](../../overarch/data-model/enum.md) | Schema | An enumeration of typed related values in the code model. |
+| [enum-value](../../overarch/data-model/enum-value.md) | Schema | A value of an enumeration in the code model. |
+| [field](../../overarch/data-model/field.md) | Schema | A field in a code model element. |
+| [function](../../overarch/data-model/function.md) | Schema | A function in the code model. |
+| [interface](../../overarch/data-model/interface.md) | Schema | An interface in the code model. An interface defines related methods. |
+| [method](../../overarch/data-model/method.md) | Schema | A method in a code model element. |
+| [namespace](../../overarch/data-model/namespace.md) | Schema | A namespace in the code model. Namespaces provide a hierarchical structure for the organisation of the elements of the class model. |
+| [package](../../overarch/data-model/package.md) | Schema | A package in the code model. Packages provide a hierarchical structure for the organisation of the elements of the class model. |
+| [parameter](../../overarch/data-model/parameter.md) | Schema | A parameter in a code model method or function. |
+| [protocol](../../overarch/data-model/protocol.md) | Schema | A protocol in the code model. A protocol defines related functions. |
+| [schema](../../overarch/data-model/schema.md) | Schema | A schema in the code model. A schema defines the shape of data. |
+
+## Incoming Compositions
+| From | Name | To | Description |
+|---|---|---|---|
+| [namespace](../../overarch/data-model/namespace.md) |  | [code-model-node](../../overarch/data-model/code-model-node.md) |  |
+| [package](../../overarch/data-model/package.md) |  | [code-model-node](../../overarch/data-model/code-model-node.md) |  |
 
 
 ## Navigation

@@ -10,8 +10,15 @@ A schema in the code model.
 | ID   | :overarch.data-model/schema|
 | Tags      | code-model |
 
-## Inherits From
-[code-model-node](../../overarch/data-model/code-model-node.md)
+## Inherits from
+| Node | Type | Description |
+|---|---|---|
+| [code-model-node](../../overarch/data-model/code-model-node.md) | Schema | A node in the code model. |
+
+## Outgoing Compositions
+| From | Name | To | Description |
+|---|---|---|---|
+| [schema](../../overarch/data-model/schema.md) |  | [field](../../overarch/data-model/field.md) |  |
 
 
 ## Navigation

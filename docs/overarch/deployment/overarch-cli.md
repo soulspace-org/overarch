@@ -8,10 +8,11 @@
 |-----------|-------|
 | ID   | :overarch.deployment/overarch-cli|
 | Parent    | [Java Virtual Machine](../../overarch/deployment/jvm.md)|
+
 ## Instance of
-| Type | Description |
-|---|---|
-| [Overarch CLI](../../overarch/architecture/overarch-cli.md) | CLI tool for the generation of value from the knowledge. |
+| Node | Type | Description |
+|---|---|---|
+| [Overarch CLI](../../overarch/architecture/overarch-cli.md) | Container | CLI tool for the generation of value from the knowledge. |
 
 
 ## Navigation

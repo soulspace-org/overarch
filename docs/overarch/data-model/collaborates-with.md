@@ -9,8 +9,10 @@ A relation between two organisational model nodes.
 | ID   | :overarch.data-model/collaborates-with|
 | Tags      | organization-model |
 
-## Inherits From
-[organization-model-relation](../../overarch/data-model/organization-model-relation.md)
+## Inherits from
+| Node | Type | Description |
+|---|---|---|
+| [organization-model-relation](../../overarch/data-model/organization-model-relation.md) | Schema | A relation in the organization model |
 
 
 ## Navigation

@@ -9,6 +9,11 @@ Java Virtual Machine
 | ID   | :overarch.deployment/jvm|
 | Parent    | [Operating System](../../overarch/deployment/os.md)|
 
+## Other Children
+| Node | Type | Description |
+|---|---|---|
+| [Overarch CLI](../../overarch/deployment/overarch-cli.md) | Container Instance |  |
+
 
 ## Navigation
 [List of views in namespace](./views-in-namespace.md)

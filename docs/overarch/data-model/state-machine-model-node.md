@@ -9,11 +9,29 @@ A node in the state machine model.
 | ID   | :overarch.data-model/state-machine-model-node|
 | Tags      | state-machine-model |
 
-## Inherits From
-[model-node](../../overarch/data-model/model-node.md), [state-machine-model-element](../../overarch/data-model/state-machine-model-element.md)
+## Inherits from
+| Node | Type | Description |
+|---|---|---|
+| [model-node](../../overarch/data-model/model-node.md) | Schema | An element which is a node in the Overarch data model. |
+| [state-machine-model-element](../../overarch/data-model/state-machine-model-element.md) | Schema | An element in a state machine model. |
 
 ## Inherited by
-[join](../../overarch/data-model/join.md), [choice](../../overarch/data-model/choice.md), [start-state](../../overarch/data-model/start-state.md), [history-state](../../overarch/data-model/history-state.md), [deep-history-state](../../overarch/data-model/deep-history-state.md), [end-state](../../overarch/data-model/end-state.md), [state](../../overarch/data-model/state.md), [fork](../../overarch/data-model/fork.md)
+| Node | Type | Description |
+|---|---|---|
+| [choice](../../overarch/data-model/choice.md) | Schema | A choice of transitions in a state machine. A choice has a single incoming transition and multiple outgoing transitions with the result of the condition of the choice. |
+| [deep-history-state](../../overarch/data-model/deep-history-state.md) | Schema | A state with a deep history. |
+| [end-state](../../overarch/data-model/end-state.md) | Schema | A end state in a state machine. |
+| [fork](../../overarch/data-model/fork.md) | Schema | A fork of transitions in a state machine. A fork has a single incoming transition and multiple outgoing transitions. |
+| [history-state](../../overarch/data-model/history-state.md) | Schema | A state with history. |
+| [join](../../overarch/data-model/join.md) | Schema | A join of transitions in a state machine. A join has multiple incoming transitions and a single outgoing transition. |
+| [start-state](../../overarch/data-model/start-state.md) | Schema | A start state in a state machine. |
+| [state](../../overarch/data-model/state.md) | Schema | A state in a state machine. |
+
+## Incoming Compositions
+| From | Name | To | Description |
+|---|---|---|---|
+| [state](../../overarch/data-model/state.md) |  | [state-machine-model-node](../../overarch/data-model/state-machine-model-node.md) |  |
+| [state-machine](../../overarch/data-model/state-machine.md) |  | [state-machine-model-node](../../overarch/data-model/state-machine-model-node.md) |  |
 
 
 ## Navigation

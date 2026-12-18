@@ -9,8 +9,18 @@ A parameter in a code model method or function.
 | ID   | :overarch.data-model/parameter|
 | Tags      | code-model |
 
-## Inherits From
-[typed-node](../../overarch/data-model/typed-node.md), [code-model-node](../../overarch/data-model/code-model-node.md), [optional-node](../../overarch/data-model/optional-node.md)
+## Inherits from
+| Node | Type | Description |
+|---|---|---|
+| [code-model-node](../../overarch/data-model/code-model-node.md) | Schema | A node in the code model. |
+| [optional-node](../../overarch/data-model/optional-node.md) | Schema | A node which may have an optional field. |
+| [typed-node](../../overarch/data-model/typed-node.md) | Schema | A node which may have a type field. |
+
+## Incoming Compositions
+| From | Name | To | Description |
+|---|---|---|---|
+| [function](../../overarch/data-model/function.md) |  | [parameter](../../overarch/data-model/parameter.md) |  |
+| [method](../../overarch/data-model/method.md) |  | [parameter](../../overarch/data-model/parameter.md) |  |
 
 
 ## Navigation

@@ -8,15 +8,22 @@ Contains the functions for template based artifact generation and multimethods t
 |-----------|-------|
 | ID   | :overarch.application/template|
 | Parent    | [Overarch CLI](../../overarch/architecture/overarch-cli.md)|
-## Incoming Synchronous Requests 
-| From | Name | To | Technology | Description |
-|---|---|---|---|---|
-| [adapter.ui.cli](../../overarch/adapter/ui/cli.md) | calls | [application.template](../../overarch/application/template.md) |  | template functions |
-## Outgoing Synchronous Requests 
+
+## Implemented by
+| Node | Type | Description |
+|---|---|---|
+| [adapter.template.comb](../../overarch/adapter/template/comb.md) | Component | Contains the implementation of a template engine for Comb templates. |
+
+## Outgoing Synchronous Requests
 | From | Name | To | Technology | Description |
 |---|---|---|---|---|
 | [application.template](../../overarch/application/template.md) | accesses | [domain.view](../../overarch/domain/view.md) |  | view |
 | [application.template](../../overarch/application/template.md) | queries | [domain.model](../../overarch/domain/model.md) |  | model |
+
+## Incoming Synchronous Requests
+| From | Name | To | Technology | Description |
+|---|---|---|---|---|
+| [adapter.ui.cli](../../overarch/adapter/ui/cli.md) | calls | [application.template](../../overarch/application/template.md) |  | template functions |
 
 
 ## Navigation

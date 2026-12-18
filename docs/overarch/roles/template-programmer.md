@@ -7,11 +7,13 @@ Creates templates for artifact generation.
 | Property  | Value |
 |-----------|-------|
 | ID   | :overarch.roles/template-programmer|
-## Actor in Use Cases
-| Use Case | Description |
-|---|---|
-| [create templates](../../overarch/use-case/create-templates.md) | Create templates to generate artifacts from model selections. |
-## Outgoing Synchronous Requests 
+
+## Uses
+| Node | Type | Description |
+|---|---|---|
+| [create templates](../../overarch/use-case/create-templates.md) | Use Case | Create templates to generate artifacts from model selections. |
+
+## Outgoing Synchronous Requests
 | From | Name | To | Technology | Description |
 |---|---|---|---|---|
 | [Template Programmer](../../overarch/roles/template-programmer.md) | programs in | [Editor/IDE](../../overarch/architecture/editor.md) |  | creates templates |

@@ -9,11 +9,24 @@ An element which is a node in the Overarch data model.
 | ID   | :overarch.data-model/model-node|
 | Tags      | model-model |
 
-## Inherits From
-[model-element](../../overarch/data-model/model-element.md)
+## Inherits from
+| Node | Type | Description |
+|---|---|---|
+| [model-element](../../overarch/data-model/model-element.md) | Schema | A model element in the Overarch data model. It serves as a base type for all model elements. |
 
 ## Inherited by
-[deployment-model-node](../../overarch/data-model/deployment-model-node.md), [concept-model-node](../../overarch/data-model/concept-model-node.md), [organization-model-node](../../overarch/data-model/organization-model-node.md), [state-machine-model-node](../../overarch/data-model/state-machine-model-node.md), [use-case-model-node](../../overarch/data-model/use-case-model-node.md), [architecture-model-node](../../overarch/data-model/architecture-model-node.md), [code-model-node](../../overarch/data-model/code-model-node.md), [domain-model-node](../../overarch/data-model/domain-model-node.md), [process-model-node](../../overarch/data-model/process-model-node.md), [role-model-node](../../overarch/data-model/role-model-node.md)
+| Node | Type | Description |
+|---|---|---|
+| [architecture-model-node](../../overarch/data-model/architecture-model-node.md) | Schema | A node in the architecture model. |
+| [code-model-node](../../overarch/data-model/code-model-node.md) | Schema | A node in the code model. |
+| [concept-model-node](../../overarch/data-model/concept-model-node.md) | Schema | A node in the concept model. |
+| [deployment-model-node](../../overarch/data-model/deployment-model-node.md) | Schema | A node in the deployment model. |
+| [domain-model-node](../../overarch/data-model/domain-model-node.md) | Schema | A node in the domain model. |
+| [organization-model-node](../../overarch/data-model/organization-model-node.md) | Schema | A node in the organization model |
+| [process-model-node](../../overarch/data-model/process-model-node.md) | Schema | A node in the process model |
+| [role-model-node](../../overarch/data-model/role-model-node.md) | Schema | A node in the role model. |
+| [state-machine-model-node](../../overarch/data-model/state-machine-model-node.md) | Schema | A node in the state machine model. |
+| [use-case-model-node](../../overarch/data-model/use-case-model-node.md) | Schema | A node in the use case model of overarch. |
 
 
 ## Navigation

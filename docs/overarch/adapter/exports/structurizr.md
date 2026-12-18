@@ -8,7 +8,13 @@ Contains the implementation of the Structurizr export.
 |-----------|-------|
 | ID   | :overarch.adapter.exports/structurizr|
 | Parent    | [Overarch CLI](../../../overarch/architecture/overarch-cli.md)|
-## Outgoing Synchronous Requests 
+
+## Implements
+| Node | Type | Description |
+|---|---|---|
+| [application.export](../../../overarch/application/export.md) | Component | Contains the export multimethods to be implemented by the concrete export adapter implementations. |
+
+## Outgoing Synchronous Requests
 | From | Name | To | Technology | Description |
 |---|---|---|---|---|
 | [adapter.exports.structurizr](../../../overarch/adapter/exports/structurizr.md) | queries | [domain.model](../../../overarch/domain/model.md) |  | model |

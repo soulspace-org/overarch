@@ -10,8 +10,15 @@ An interface in the code model.
 | ID   | :overarch.data-model/interface|
 | Tags      | code-model |
 
-## Inherits From
-[code-model-node](../../overarch/data-model/code-model-node.md)
+## Inherits from
+| Node | Type | Description |
+|---|---|---|
+| [code-model-node](../../overarch/data-model/code-model-node.md) | Schema | A node in the code model. |
+
+## Outgoing Compositions
+| From | Name | To | Description |
+|---|---|---|---|
+| [interface](../../overarch/data-model/interface.md) |  | [method](../../overarch/data-model/method.md) |  |
 
 
 ## Navigation

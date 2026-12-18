@@ -8,36 +8,46 @@ An Open Architecture Knowledge Platform
 |-----------|-------|
 | ID   | :overarch.architecture/overarch|
 
-## Implemented Requirements
-| Requirement | Description |
-|---|---|
-| [Namespaced IDs for elements](../../overarch/architecture/requirement/namespaced-ids.md) | For models to be composeable, the IDs for elements of Overarch models must be namespaced to avoid clashes across different models. |
-| [Watch model path](../../overarch/architecture/requirement/watch-model-path.md) | The model path should be watched for changes and the model should be reloaded when changes are detected. |
-
-## Implemented Decisions
-| Decision | Description |
-|---|---|
-| [Data Format for Models](../../overarch/architecture/decision/data-format.md) | Extensible Data Notation (EDN) is used as the data format for models and other customization/configuration data |
-| [Implementation Architecture](../../overarch/architecture/decision/implementation-architecture.md) | Clean Architecture is used to structure the implementation |
-| [Implementation Language](../../overarch/architecture/decision/implementation-language.md) | Clojure is used as sole implementation language |
-| [Internal Data Representation](../../overarch/architecture/decision/data-representation.md) | Model elements are stored in a graph of nodes and relations |
 ## Containers
 | Container | Description |
 |---|---|
 | [Overarch CLI](../../overarch/architecture/overarch-cli.md) | CLI tool for the generation of value from the knowledge. |
-## Incoming Synchronous Requests 
+
+## Implements
+| Node | Type | Description |
+|---|---|---|
+| [Composeable Models](../../overarch/architecture/goal/composeable-models.md) | Goal | Models from different sources can be composed to form a larger model. |
+| [Customizable Scopes](../../overarch/architecture/goal/customizable-model-scopes.md) | Goal | The scope of the viewpoints on the model is selectable. |
+| [Customizable View Specifications](../../overarch/architecture/goal/customizable-view-specifications.md) | Goal | The viewpoints on the model are fully customizable. |
+| [Data Format for Models](../../overarch/architecture/decision/data-format.md) | Decision | Extensible Data Notation (EDN) is used as the data format for models and other customization/configuration data |
+| [Extensible Models](../../overarch/architecture/goal/extensible-model-elements.md) | Goal | Model elements are open and can be extended with additional information. |
+| [Implementation Architecture](../../overarch/architecture/decision/implementation-architecture.md) | Decision | Clean Architecture is used to structure the implementation |
+| [Implementation Language](../../overarch/architecture/decision/implementation-language.md) | Decision | Clojure is used as sole implementation language |
+| [Internal Data Representation](../../overarch/architecture/decision/data-representation.md) | Decision | Model elements are stored in a graph of nodes and relations |
+| [Namespaced IDs for elements](../../overarch/architecture/requirement/namespaced-ids.md) | Requirement | For models to be composeable, the IDs for elements of Overarch models must be namespaced to avoid clashes across different models. |
+| [Open Architecture Knowledge Platform](../../overarch/architecture/goal/knowledge-models.md) | Goal | An Overarch model shall capture architectural knowledge on different levels (e.g. enterprise, business, system, code, deployment). |
+| [Open Models](../../overarch/architecture/goal/open-models.md) | Goal | The knowledge captured in the models shall be open and accessible for other tools |
+| [Open Source](../../overarch/architecture/constraint/open-source.md) | Constraint | The Overarch system shall be open source. |
+| [Platform Independent](../../overarch/architecture/constraint/platform-independent.md) | Constraint | The Overarch system shall be platform independent. |
+| [Queryable Models](../../overarch/architecture/goal/queryably-models.md) | Goal | Model can be queried to answer specific questions or to select a specific subset of the model. |
+| [Template-based Artifact Generation](../../overarch/architecture/goal/template-based-artifact-generation.md) | Goal | The generation of artifacts from the model is fully customizeable via templates. |
+| [Watch model path](../../overarch/architecture/requirement/watch-model-path.md) | Requirement | The model path should be watched for changes and the model should be reloaded when changes are detected. |
+
+## Incoming Synchronous Requests
 | From | Name | To | Technology | Description |
 |---|---|---|---|---|
 | [Build Pipeline](../../overarch/architecture/build-pipeline.md) | calls | [Overarch](../../overarch/architecture/overarch.md) |  | generate artifacts |
 | [Modeller](../../overarch/roles/modeller.md) | uses | [Overarch](../../overarch/architecture/overarch.md) |  | for diagram generation and model transformation. |
-## Incoming Dataflows
-| From | Name | To | Technology | Description |
-|---|---|---|---|---|
-| [Repository](../../overarch/architecture/vc-repository.md) | models, templates | [Overarch](../../overarch/architecture/overarch.md) |  |  |
+
 ## Outgoing Dataflows
 | From | Name | To | Technology | Description |
 |---|---|---|---|---|
 | [Overarch](../../overarch/architecture/overarch.md) | generated artifacts | [Repository](../../overarch/architecture/vc-repository.md) |  | e.g. markdown, dot/puml files |
+
+## Incoming Dataflows
+| From | Name | To | Technology | Description |
+|---|---|---|---|---|
+| [Repository](../../overarch/architecture/vc-repository.md) | models, templates | [Overarch](../../overarch/architecture/overarch.md) |  |  |
 
 ## System Context View
 ![Context View of Overarch](../../overarch/architecture/context-view.png)

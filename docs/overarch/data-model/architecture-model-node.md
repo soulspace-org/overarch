@@ -9,11 +9,25 @@ A node in the architecture model.
 | ID   | :overarch.data-model/architecture-model-node|
 | Tags      | architecture-model |
 
-## Inherits From
-[architecture-model-element](../../overarch/data-model/architecture-model-element.md), [model-node](../../overarch/data-model/model-node.md)
+## Inherits from
+| Node | Type | Description |
+|---|---|---|
+| [architecture-model-element](../../overarch/data-model/architecture-model-element.md) | Schema | An element of the architecture model. |
+| [model-node](../../overarch/data-model/model-node.md) | Schema | An element which is a node in the Overarch data model. |
 
 ## Inherited by
-[enterprise-boundary](../../overarch/data-model/enterprise-boundary.md), [context-boundary](../../overarch/data-model/context-boundary.md), [technical-architecture-model-node](../../overarch/data-model/technical-architecture-model-node.md), [person](../../overarch/data-model/person.md)
+| Node | Type | Description |
+|---|---|---|
+| [context-boundary](../../overarch/data-model/context-boundary.md) | Schema | A boundary of a bounded context. |
+| [enterprise-boundary](../../overarch/data-model/enterprise-boundary.md) | Schema | A boundary of an enterprise or a company. |
+| [person](../../overarch/data-model/person.md) | Schema | A human actor or role working with the system under description. A person can be used in the architecture model and the use case model. |
+| [technical-architecture-model-node](../../overarch/data-model/technical-architecture-model-node.md) | Schema | A technical node in the architecture model. |
+
+## Incoming Compositions
+| From | Name | To | Description |
+|---|---|---|---|
+| [context-boundary](../../overarch/data-model/context-boundary.md) |  | [architecture-model-node](../../overarch/data-model/architecture-model-node.md) |  |
+| [enterprise-boundary](../../overarch/data-model/enterprise-boundary.md) |  | [architecture-model-node](../../overarch/data-model/architecture-model-node.md) |  |
 
 
 ## Navigation

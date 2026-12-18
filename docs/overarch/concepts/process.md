@@ -7,16 +7,17 @@ A process in the process model, e.g. a business process or a software developmen
 | Property  | Value |
 |-----------|-------|
 | ID   | :overarch.concepts/process|
+
 ## Other Relations
-| From | Name | To | Description |
-|---|---|---|---|
-| [Technical Architecture Node](../../overarch/concepts/technical-architecture-node.md) | implements | [Process](../../overarch/concepts/process.md) |  |
-| [Artifact](../../overarch/concepts/artifact.md) | input of | [Process](../../overarch/concepts/process.md) | artifact required by the process |
-| [Artifact](../../overarch/concepts/artifact.md) | output of | [Process](../../overarch/concepts/process.md) | artifact produced by the process |
-| [Information](../../overarch/concepts/information.md) | output of | [Process](../../overarch/concepts/process.md) | information produced by the process |
-| [Information](../../overarch/concepts/information.md) | required for | [Process](../../overarch/concepts/process.md) | information required to fullfill the process |
-| [Process](../../overarch/concepts/process.md) | required for | [Capability](../../overarch/concepts/capability.md) | process required for the capability |
-| [Person](../../overarch/concepts/person.md) | role in | [Process](../../overarch/concepts/process.md) | personal role in a process |
+| From | Type | Name | To | Description |
+|---|---|---|---|---|
+| [Technical Architecture Node](../../overarch/concepts/technical-architecture-node.md) | rel | implements | [Process](../../overarch/concepts/process.md) |  |
+| [Artifact](../../overarch/concepts/artifact.md) | rel | input of | [Process](../../overarch/concepts/process.md) | artifact required by the process |
+| [Artifact](../../overarch/concepts/artifact.md) | rel | output of | [Process](../../overarch/concepts/process.md) | artifact produced by the process |
+| [Information](../../overarch/concepts/information.md) | rel | output of | [Process](../../overarch/concepts/process.md) | information produced by the process |
+| [Information](../../overarch/concepts/information.md) | rel | required for | [Process](../../overarch/concepts/process.md) | information required to fullfill the process |
+| [Process](../../overarch/concepts/process.md) | rel | required for | [Capability](../../overarch/concepts/capability.md) | process required for the capability |
+| [Person](../../overarch/concepts/person.md) | rel | role in | [Process](../../overarch/concepts/process.md) | personal role in a process |
 
 ## Concept Map
 ![Concept Map of Overarch](../../overarch/concepts/concept-view.png)

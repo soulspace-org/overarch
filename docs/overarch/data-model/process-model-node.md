@@ -9,11 +9,31 @@ A node in the process model
 | ID   | :overarch.data-model/process-model-node|
 | Tags      | process-model |
 
-## Inherits From
-[model-node](../../overarch/data-model/model-node.md), [process-model-element](../../overarch/data-model/process-model-element.md)
+## Inherits from
+| Node | Type | Description |
+|---|---|---|
+| [model-node](../../overarch/data-model/model-node.md) | Schema | An element which is a node in the Overarch data model. |
+| [process-model-element](../../overarch/data-model/process-model-element.md) | Schema | An element in the process model |
 
 ## Inherited by
-[capability](../../overarch/data-model/capability.md), [control](../../overarch/data-model/control.md), [regulation](../../overarch/data-model/regulation.md), [artifact](../../overarch/data-model/artifact.md), [risk](../../overarch/data-model/risk.md), [information](../../overarch/data-model/information.md), [stakeholder](../../overarch/data-model/stakeholder.md), [non-goal](../../overarch/data-model/non-goal.md), [decision](../../overarch/data-model/decision.md), [process](../../overarch/data-model/process.md), [test](../../overarch/data-model/test.md), [version](../../overarch/data-model/version.md), [requirement](../../overarch/data-model/requirement.md), [constraint](../../overarch/data-model/constraint.md), [goal](../../overarch/data-model/goal.md), [knowledge](../../overarch/data-model/knowledge.md)
+| Node | Type | Description |
+|---|---|---|
+| [artifact](../../overarch/data-model/artifact.md) | Schema | An artifact in the process model, representing a tangible or intangible output produced during the execution of a process. |
+| [capability](../../overarch/data-model/capability.md) | Schema | A capability in the process model, representing the abilities, competencies and resources required to achieve certain outcomes. |
+| [constraint](../../overarch/data-model/constraint.md) | Schema | A constraint in the process model, representing limitations or restrictions that must be adhered to. |
+| [control](../../overarch/data-model/control.md) | Schema | A control in the process model, representing checks to ensure the desired outcomes. |
+| [decision](../../overarch/data-model/decision.md) | Schema | A decision in the process model |
+| [goal](../../overarch/data-model/goal.md) | Schema | A goal in the process model |
+| [information](../../overarch/data-model/information.md) | Schema | An information element in the process model, representing meaningful data. |
+| [knowledge](../../overarch/data-model/knowledge.md) | Schema | A knowledge element in the process model, representing understanding and expertise. |
+| [non-goal](../../overarch/data-model/non-goal.md) | Schema | A non-goal in the process model, something that is not in scope. |
+| [process](../../overarch/data-model/process.md) | Schema | A process in the process model, representing a sequence of activities aimed at achieving specific outcomes. |
+| [regulation](../../overarch/data-model/regulation.md) | Schema | A regulation in the process model, something that governs the requirements and constraints. |
+| [requirement](../../overarch/data-model/requirement.md) | Schema | A requirement in the process model |
+| [risk](../../overarch/data-model/risk.md) | Schema | A risk in the process model, representing potential events that could negatively impact the achievement of objectives. |
+| [stakeholder](../../overarch/data-model/stakeholder.md) | Schema | A stakeholder in the process model, representing an individual or group with an interest or concern. |
+| [test](../../overarch/data-model/test.md) | Schema | A test in the process model |
+| [version](../../overarch/data-model/version.md) | Schema | A version of an artifact in the process model |
 
 
 ## Navigation

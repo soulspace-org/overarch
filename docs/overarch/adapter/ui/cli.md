@@ -8,16 +8,18 @@ Parses the command line options and dispatches functions on them.
 |-----------|-------|
 | ID   | :overarch.adapter.ui/cli|
 | Parent    | [Overarch CLI](../../../overarch/architecture/overarch-cli.md)|
-## Other Relations
-| From | Name | To | Description |
-|---|---|---|---|
-| [Modeller](../../../overarch/roles/modeller.md) | starts | [adapter.ui.cli](../../../overarch/adapter/ui/cli.md) | with the provided options. |
-## Outgoing Synchronous Requests 
+
+## Outgoing Synchronous Requests
 | From | Name | To | Technology | Description |
 |---|---|---|---|---|
 | [adapter.ui.cli](../../../overarch/adapter/ui/cli.md) | calls | [application.export](../../../overarch/application/export.md) |  | export functions |
 | [adapter.ui.cli](../../../overarch/adapter/ui/cli.md) | calls | [application.template](../../../overarch/application/template.md) |  | template functions |
 | [adapter.ui.cli](../../../overarch/adapter/ui/cli.md) | loads | [application.model-repository](../../../overarch/application/model-repository.md) |  | model |
+
+## Other Relations
+| From | Type | Name | To | Description |
+|---|---|---|---|---|
+| [Modeller](../../../overarch/roles/modeller.md) | rel | starts | [adapter.ui.cli](../../../overarch/adapter/ui/cli.md) | with the provided options. |
 
 
 ## Navigation

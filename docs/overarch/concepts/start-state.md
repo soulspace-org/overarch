@@ -7,10 +7,11 @@ The initial state of a state machine
 | Property  | Value |
 |-----------|-------|
 | ID   | :overarch.concepts/start-state|
+
 ## Superordinates
-| Concept | Description |
-|---|---|
-| [State](../../overarch/concepts/state.md) | A state in a state machine |
+| Node | Type | Description |
+|---|---|---|
+| [State](../../overarch/concepts/state.md) | Concept | A state in a state machine |
 
 ## Concept Map
 ![Concept Map of Overarch](../../overarch/concepts/concept-view.png)

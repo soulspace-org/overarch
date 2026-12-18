@@ -9,8 +9,10 @@ A process in the process model, representing a sequence of activities aimed at a
 | ID   | :overarch.data-model/process|
 | Tags      | process-model |
 
-## Inherits From
-[process-model-node](../../overarch/data-model/process-model-node.md)
+## Inherits from
+| Node | Type | Description |
+|---|---|---|
+| [process-model-node](../../overarch/data-model/process-model-node.md) | Schema | A node in the process model |
 
 
 ## Navigation

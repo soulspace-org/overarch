@@ -7,12 +7,13 @@ The understanding and skills acquired through experience and education.
 | Property  | Value |
 |-----------|-------|
 | ID   | :overarch.concepts/knowledge|
+
 ## Other Relations
-| From | Name | To | Description |
-|---|---|---|---|
-| [Knowledge](../../overarch/concepts/knowledge.md) | required | [Person](../../overarch/concepts/person.md) | knowledge required for a role |
-| [Information](../../overarch/concepts/information.md) | required for | [Knowledge](../../overarch/concepts/knowledge.md) | information required to gain knowledge |
-| [Knowledge](../../overarch/concepts/knowledge.md) | required for | [Capability](../../overarch/concepts/capability.md) | knowledge required for the capability |
+| From | Type | Name | To | Description |
+|---|---|---|---|---|
+| [Knowledge](../../overarch/concepts/knowledge.md) | rel | required | [Person](../../overarch/concepts/person.md) | knowledge required for a role |
+| [Information](../../overarch/concepts/information.md) | rel | required for | [Knowledge](../../overarch/concepts/knowledge.md) | information required to gain knowledge |
+| [Knowledge](../../overarch/concepts/knowledge.md) | rel | required for | [Capability](../../overarch/concepts/capability.md) | knowledge required for the capability |
 
 ## Concept Map
 ![Concept Map of Overarch](../../overarch/concepts/concept-view.png)

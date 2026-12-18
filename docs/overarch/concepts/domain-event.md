@@ -7,10 +7,11 @@ An event that represents a significant change in the state of the domain. Part o
 | Property  | Value |
 |-----------|-------|
 | ID   | :overarch.concepts/domain-event|
+
 ## Other Relations
-| From | Name | To | Description |
-|---|---|---|---|
-| [Domain Event](../../overarch/concepts/domain-event.md) | triggers | [Policy](../../overarch/concepts/policy.md) | policy triggered by the domain event |
+| From | Type | Name | To | Description |
+|---|---|---|---|---|
+| [Domain Event](../../overarch/concepts/domain-event.md) | rel | triggers | [Policy](../../overarch/concepts/policy.md) | policy triggered by the domain event |
 
 ## Concept Map
 ![Concept Map of Overarch](../../overarch/concepts/concept-view.png)

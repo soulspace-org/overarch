@@ -11,6 +11,11 @@ Model can be queried to answer specific questions or to select a specific subset
 ## Documentation
 
 
+## Implemented by
+| Node | Type | Description |
+|---|---|---|
+| [Overarch](../../../overarch/architecture/overarch.md) | System | An Open Architecture Knowledge Platform |
+
 
 ## Navigation
 [List of views in namespace](./views-in-namespace.md)

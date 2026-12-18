@@ -45,6 +45,11 @@ The input model has to be transformed on read, but that complexity is
 encapsulated and needed only once on read.
 
 
+## Implemented by
+| Node | Type | Description |
+|---|---|---|
+| [Overarch](../../../overarch/architecture/overarch.md) | System | An Open Architecture Knowledge Platform |
+
 
 ## Navigation
 [List of views in namespace](./views-in-namespace.md)

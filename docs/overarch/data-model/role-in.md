@@ -9,8 +9,11 @@ A relation between persons and organization units or processes.
 | ID   | :overarch.data-model/role-in|
 | Tags      | organization-model, process-model |
 
-## Inherits From
-[organization-model-relation](../../overarch/data-model/organization-model-relation.md), [process-model-relation](../../overarch/data-model/process-model-relation.md)
+## Inherits from
+| Node | Type | Description |
+|---|---|---|
+| [organization-model-relation](../../overarch/data-model/organization-model-relation.md) | Schema | A relation in the organization model |
+| [process-model-relation](../../overarch/data-model/process-model-relation.md) | Schema | A relation in the process model |
 
 
 ## Navigation

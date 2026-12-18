@@ -9,8 +9,10 @@ A transition from on state to another in effect of an event in the state machine
 | ID   | :overarch.data-model/transition|
 | Tags      | state-machine-model |
 
-## Inherits From
-[state-machine-model-relation](../../overarch/data-model/state-machine-model-relation.md)
+## Inherits from
+| Node | Type | Description |
+|---|---|---|
+| [state-machine-model-relation](../../overarch/data-model/state-machine-model-relation.md) | Schema | A relation in the state machine model. |
 
 
 ## Navigation

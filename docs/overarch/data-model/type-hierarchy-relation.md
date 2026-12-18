@@ -9,11 +9,16 @@ A relation that establishes a type hierarchy.
 | ID   | :overarch.data-model/type-hierarchy-relation|
 | Tags      | code-model |
 
-## Inherits From
-[code-model-relation](../../overarch/data-model/code-model-relation.md)
+## Inherits from
+| Node | Type | Description |
+|---|---|---|
+| [code-model-relation](../../overarch/data-model/code-model-relation.md) | Schema | A relation in the code model. |
 
 ## Inherited by
-[inheritance](../../overarch/data-model/inheritance.md), [implementation](../../overarch/data-model/implementation.md)
+| Node | Type | Description |
+|---|---|---|
+| [implementation](../../overarch/data-model/implementation.md) | Schema | An implementation relationship between a code and an interface/protocol in the class model. |
+| [inheritance](../../overarch/data-model/inheritance.md) | Schema | An inheritance relationship between two classes in the code model. |
 
 
 ## Navigation

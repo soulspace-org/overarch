@@ -9,11 +9,22 @@ An element in the concept model.
 | ID   | :overarch.data-model/concept-model-element|
 | Tags      | concept-model |
 
-## Inherits From
-[model-element](../../overarch/data-model/model-element.md)
+## Inherits from
+| Node | Type | Description |
+|---|---|---|
+| [model-element](../../overarch/data-model/model-element.md) | Schema | A model element in the Overarch data model. It serves as a base type for all model elements. |
 
 ## Inherited by
-[concept-model-node](../../overarch/data-model/concept-model-node.md), [concept-model-relation](../../overarch/data-model/concept-model-relation.md)
+| Node | Type | Description |
+|---|---|---|
+| [concept-model-node](../../overarch/data-model/concept-model-node.md) | Schema | A node in the concept model. |
+| [concept-model-relation](../../overarch/data-model/concept-model-relation.md) | Schema | A relation in the concept model. |
+
+## Incoming Aggregations
+| From | Name | To | Description |
+|---|---|---|---|
+| [concept-view](../../overarch/data-model/concept-view.md) |  | [concept-model-element](../../overarch/data-model/concept-model-element.md) |  |
+| [glossary-view](../../overarch/data-model/glossary-view.md) |  | [concept-model-element](../../overarch/data-model/concept-model-element.md) |  |
 
 
 ## Navigation

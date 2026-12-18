@@ -9,8 +9,10 @@ An element is an instance of another element.
 | ID   | :overarch.data-model/instance-of|
 | Tags      | trace-model |
 
-## Inherits From
-[model-relation](../../overarch/data-model/model-relation.md)
+## Inherits from
+| Node | Type | Description |
+|---|---|---|
+| [model-relation](../../overarch/data-model/model-relation.md) | Schema | An element which is a relation in the Overarch data model and describes the relationship of two model nodes. |
 
 
 ## Navigation

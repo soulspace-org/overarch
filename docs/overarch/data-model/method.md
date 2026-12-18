@@ -9,8 +9,26 @@ A method in a code model element.
 | ID   | :overarch.data-model/method|
 | Tags      | code-model |
 
-## Inherits From
-[scoped-node](../../overarch/data-model/scoped-node.md), [typed-node](../../overarch/data-model/typed-node.md), [code-model-node](../../overarch/data-model/code-model-node.md), [abstract-node](../../overarch/data-model/abstract-node.md), [visibility-node](../../overarch/data-model/visibility-node.md), [optional-node](../../overarch/data-model/optional-node.md)
+## Inherits from
+| Node | Type | Description |
+|---|---|---|
+| [abstract-node](../../overarch/data-model/abstract-node.md) | Schema | A node which may have an abstract field. |
+| [code-model-node](../../overarch/data-model/code-model-node.md) | Schema | A node in the code model. |
+| [optional-node](../../overarch/data-model/optional-node.md) | Schema | A node which may have an optional field. |
+| [scoped-node](../../overarch/data-model/scoped-node.md) | Schema | A node which may have a scope field. |
+| [typed-node](../../overarch/data-model/typed-node.md) | Schema | A node which may have a type field. |
+| [visibility-node](../../overarch/data-model/visibility-node.md) | Schema | A node which may have a visibility field. |
+
+## Outgoing Compositions
+| From | Name | To | Description |
+|---|---|---|---|
+| [method](../../overarch/data-model/method.md) |  | [parameter](../../overarch/data-model/parameter.md) |  |
+
+## Incoming Compositions
+| From | Name | To | Description |
+|---|---|---|---|
+| [class](../../overarch/data-model/class.md) |  | [method](../../overarch/data-model/method.md) |  |
+| [interface](../../overarch/data-model/interface.md) |  | [method](../../overarch/data-model/method.md) |  |
 
 
 ## Navigation

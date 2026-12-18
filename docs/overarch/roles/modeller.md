@@ -7,25 +7,28 @@ Models the architecture of a system and specifies views of the model.
 | Property  | Value |
 |-----------|-------|
 | ID   | :overarch.roles/modeller|
-## Other Relations
-| From | Name | To | Description |
-|---|---|---|---|
-| [Modeller](../../overarch/roles/modeller.md) | starts | [adapter.ui.cli](../../overarch/adapter/ui/cli.md) | with the provided options. |
-## Actor in Use Cases
-| Use Case | Description |
-|---|---|
-| [define views](../../overarch/use-case/define-views.md) | Textually define views of the system in the Overarch view model. |
-| [export model](../../overarch/use-case/export-model.md) | Export the model in different formats. |
-| [generate artifacts ](../../overarch/use-case/generate-artifacts.md) | Generate artifacts with templates from model selections. |
-| [model system](../../overarch/use-case/model-system.md) | Textually model the system in the Overarch data model. |
-| [query model](../../overarch/use-case/query-model.md) | Query the model with selection criteria. |
-| [render views](../../overarch/use-case/render-views.md) | Render the views of the system. |
-## Outgoing Synchronous Requests 
+
+## Uses
+| Node | Type | Description |
+|---|---|---|
+| [define views](../../overarch/use-case/define-views.md) | Use Case | Textually define views of the system in the Overarch view model. |
+| [export model](../../overarch/use-case/export-model.md) | Use Case | Export the model in different formats. |
+| [generate artifacts ](../../overarch/use-case/generate-artifacts.md) | Use Case | Generate artifacts with templates from model selections. |
+| [model system](../../overarch/use-case/model-system.md) | Use Case | Textually model the system in the Overarch data model. |
+| [query model](../../overarch/use-case/query-model.md) | Use Case | Query the model with selection criteria. |
+| [render views](../../overarch/use-case/render-views.md) | Use Case | Render the views of the system. |
+
+## Outgoing Synchronous Requests
 | From | Name | To | Technology | Description |
 |---|---|---|---|---|
 | [Modeller](../../overarch/roles/modeller.md) | models in | [Editor/IDE](../../overarch/architecture/editor.md) |  | creates models and views |
 | [Modeller](../../overarch/roles/modeller.md) | uses | [Overarch](../../overarch/architecture/overarch.md) |  | for diagram generation and model transformation. |
 | [Modeller](../../overarch/roles/modeller.md) | uses | [Overarch CLI](../../overarch/architecture/overarch-cli.md) |  | for diagram generation and model transformation. |
+
+## Other Relations
+| From | Type | Name | To | Description |
+|---|---|---|---|---|
+| [Modeller](../../overarch/roles/modeller.md) | rel | starts | [adapter.ui.cli](../../overarch/adapter/ui/cli.md) | with the provided options. |
 
 
 ## Navigation

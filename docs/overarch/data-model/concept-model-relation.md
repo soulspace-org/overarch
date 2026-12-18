@@ -9,11 +9,18 @@ A relation in the concept model.
 | ID   | :overarch.data-model/concept-model-relation|
 | Tags      | concept-model |
 
-## Inherits From
-[concept-model-element](../../overarch/data-model/concept-model-element.md), [model-relation](../../overarch/data-model/model-relation.md)
+## Inherits from
+| Node | Type | Description |
+|---|---|---|
+| [concept-model-element](../../overarch/data-model/concept-model-element.md) | Schema | An element in the concept model. |
+| [model-relation](../../overarch/data-model/model-relation.md) | Schema | An element which is a relation in the Overarch data model and describes the relationship of two model nodes. |
 
 ## Inherited by
-[has](../../overarch/data-model/has.md), [rel](../../overarch/data-model/rel.md), [is-a](../../overarch/data-model/is-a.md)
+| Node | Type | Description |
+|---|---|---|
+| [has](../../overarch/data-model/has.md) | Schema | A composition or association relationship between the concepts. |
+| [is-a](../../overarch/data-model/is-a.md) | Schema | A specialization relationship between the concepts. |
+| [rel](../../overarch/data-model/rel.md) | Schema | A generic relation between the concepts. |
 
 
 ## Navigation

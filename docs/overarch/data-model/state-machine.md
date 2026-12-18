@@ -11,8 +11,20 @@ A state machine as root element of the state machine model.
 | ID   | :overarch.data-model/state-machine|
 | Tags      | state-machine-model |
 
-## Inherits From
-[state-machine-model-element](../../overarch/data-model/state-machine-model-element.md)
+## Inherits from
+| Node | Type | Description |
+|---|---|---|
+| [state-machine-model-element](../../overarch/data-model/state-machine-model-element.md) | Schema | An element in a state machine model. |
+
+## Incoming Aggregations
+| From | Name | To | Description |
+|---|---|---|---|
+| [state-machine-view](../../overarch/data-model/state-machine-view.md) |  | [state-machine](../../overarch/data-model/state-machine.md) |  |
+
+## Outgoing Compositions
+| From | Name | To | Description |
+|---|---|---|---|
+| [state-machine](../../overarch/data-model/state-machine.md) |  | [state-machine-model-node](../../overarch/data-model/state-machine-model-node.md) |  |
 
 
 ## Navigation

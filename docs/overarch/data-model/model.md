@@ -9,8 +9,10 @@ A representation of a domain that captures the essential aspects. Part of the so
 | ID   | :overarch.data-model/model|
 | Tags      | domain-model |
 
-## Inherits From
-[domain-model-node](../../overarch/data-model/domain-model-node.md)
+## Inherits from
+| Node | Type | Description |
+|---|---|---|
+| [domain-model-node](../../overarch/data-model/domain-model-node.md) | Schema | A node in the domain model. |
 
 
 ## Navigation

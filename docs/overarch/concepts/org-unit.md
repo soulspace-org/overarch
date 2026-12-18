@@ -7,21 +7,24 @@ An organizational unit (e.g. a department) in the organization model.
 | Property  | Value |
 |-----------|-------|
 | ID   | :overarch.concepts/org-unit|
+
 ## Features
-| Concept | Description |
-|---|---|
-| [Organizational Unit](../../overarch/concepts/org-unit.md) | An organizational unit (e.g. a department) in the organization model. |
+| Node | Type | Description |
+|---|---|---|
+| [Organizational Unit](../../overarch/concepts/org-unit.md) | Concept | An organizational unit (e.g. a department) in the organization model. |
+
 ## Feature of
-| Concept | Description |
-|---|---|
-| [Organization](../../overarch/concepts/organization.md) | An organization (e.g. a company) in the organization model. |
-| [Organizational Unit](../../overarch/concepts/org-unit.md) | An organizational unit (e.g. a department) in the organization model. |
+| Node | Type | Description |
+|---|---|---|
+| [Organization](../../overarch/concepts/organization.md) | Concept | An organization (e.g. a company) in the organization model. |
+| [Organizational Unit](../../overarch/concepts/org-unit.md) | Concept | An organizational unit (e.g. a department) in the organization model. |
+
 ## Other Relations
-| From | Name | To | Description |
-|---|---|---|---|
-| [Organizational Unit](../../overarch/concepts/org-unit.md) | responsible for | [Capability](../../overarch/concepts/capability.md) | organizational unit responsible for the capability |
-| [Organizational Unit](../../overarch/concepts/org-unit.md) | responsible for | [Technical Architecture Node](../../overarch/concepts/technical-architecture-node.md) | organizational unit responsible for the technical architecture node (system, container, component) |
-| [Person](../../overarch/concepts/person.md) | role in | [Organizational Unit](../../overarch/concepts/org-unit.md) | role in the organizational unit |
+| From | Type | Name | To | Description |
+|---|---|---|---|---|
+| [Organizational Unit](../../overarch/concepts/org-unit.md) | rel | responsible for | [Capability](../../overarch/concepts/capability.md) | organizational unit responsible for the capability |
+| [Organizational Unit](../../overarch/concepts/org-unit.md) | rel | responsible for | [Technical Architecture Node](../../overarch/concepts/technical-architecture-node.md) | organizational unit responsible for the technical architecture node (system, container, component) |
+| [Person](../../overarch/concepts/person.md) | rel | role in | [Organizational Unit](../../overarch/concepts/org-unit.md) | role in the organizational unit |
 
 ## Concept Map
 ![Concept Map of Overarch](../../overarch/concepts/concept-view.png)

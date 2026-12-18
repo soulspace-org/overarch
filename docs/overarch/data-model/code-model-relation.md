@@ -9,11 +9,18 @@ A relation in the code model.
 | ID   | :overarch.data-model/code-model-relation|
 | Tags      | code-model |
 
-## Inherits From
-[code-model-element](../../overarch/data-model/code-model-element.md), [model-relation](../../overarch/data-model/model-relation.md)
+## Inherits from
+| Node | Type | Description |
+|---|---|---|
+| [code-model-element](../../overarch/data-model/code-model-element.md) | Schema | An element in a code model. |
+| [model-relation](../../overarch/data-model/model-relation.md) | Schema | An element which is a relation in the Overarch data model and describes the relationship of two model nodes. |
 
 ## Inherited by
-[type-hierarchy-relation](../../overarch/data-model/type-hierarchy-relation.md), [associative-relation](../../overarch/data-model/associative-relation.md), [dependency](../../overarch/data-model/dependency.md)
+| Node | Type | Description |
+|---|---|---|
+| [associative-relation](../../overarch/data-model/associative-relation.md) | Schema | A relation that may provide associative access to the referred element. |
+| [dependency](../../overarch/data-model/dependency.md) | Schema | A dependency relationship between two elements in the code model. |
+| [type-hierarchy-relation](../../overarch/data-model/type-hierarchy-relation.md) | Schema | A relation that establishes a type hierarchy. |
 
 
 ## Navigation

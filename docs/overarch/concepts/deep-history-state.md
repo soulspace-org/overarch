@@ -7,10 +7,11 @@ Remembers the last active substate in a substate
 | Property  | Value |
 |-----------|-------|
 | ID   | :overarch.concepts/deep-history-state|
+
 ## Superordinates
-| Concept | Description |
-|---|---|
-| [State](../../overarch/concepts/state.md) | A state in a state machine |
+| Node | Type | Description |
+|---|---|---|
+| [State](../../overarch/concepts/state.md) | Concept | A state in a state machine |
 
 ## Concept Map
 ![Concept Map of Overarch](../../overarch/concepts/concept-view.png)

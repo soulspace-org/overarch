@@ -11,8 +11,10 @@ A fork of transitions in a state machine.
 | ID   | :overarch.data-model/fork|
 | Tags      | state-machine-model |
 
-## Inherits From
-[state-machine-model-node](../../overarch/data-model/state-machine-model-node.md)
+## Inherits from
+| Node | Type | Description |
+|---|---|---|
+| [state-machine-model-node](../../overarch/data-model/state-machine-model-node.md) | Schema | A node in the state machine model. |
 
 
 ## Navigation

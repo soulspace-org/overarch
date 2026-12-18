@@ -9,8 +9,10 @@ A non-goal in the process model, something that is not in scope.
 | ID   | :overarch.data-model/non-goal|
 | Tags      | process-model |
 
-## Inherits From
-[process-model-node](../../overarch/data-model/process-model-node.md)
+## Inherits from
+| Node | Type | Description |
+|---|---|---|
+| [process-model-node](../../overarch/data-model/process-model-node.md) | Schema | A node in the process model |
 
 
 ## Navigation

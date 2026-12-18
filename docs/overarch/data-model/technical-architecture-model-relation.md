@@ -9,11 +9,22 @@ A technical relation in the architecture model.
 | ID   | :overarch.data-model/technical-architecture-model-relation|
 | Tags      | architecture-model |
 
-## Inherits From
-[architecture-model-relation](../../overarch/data-model/architecture-model-relation.md), [technical-element](../../overarch/data-model/technical-element.md)
+## Inherits from
+| Node | Type | Description |
+|---|---|---|
+| [architecture-model-relation](../../overarch/data-model/architecture-model-relation.md) | Schema | A relation in the architecture model. |
+| [technical-element](../../overarch/data-model/technical-element.md) | Schema | An element which is implemented in the given technologies. |
 
 ## Inherited by
-[subscribe](../../overarch/data-model/subscribe.md), [publish](../../overarch/data-model/publish.md), [rel](../../overarch/data-model/rel.md), [dataflow](../../overarch/data-model/dataflow.md), [response](../../overarch/data-model/response.md), [send](../../overarch/data-model/send.md), [request](../../overarch/data-model/request.md)
+| Node | Type | Description |
+|---|---|---|
+| [dataflow](../../overarch/data-model/dataflow.md) | Schema | A flow of data between two elements of the architecture. |
+| [publish](../../overarch/data-model/publish.md) | Schema | Publishing of asynchronous events between two elements of the architecture (receiver should be a broker or topic). |
+| [rel](../../overarch/data-model/rel.md) | Schema | A generic relation between the concepts. |
+| [request](../../overarch/data-model/request.md) | Schema | A synchronous request between two elements of the architecture. |
+| [response](../../overarch/data-model/response.md) | Schema | A response to a synchronous request between two elements of the architecture. |
+| [send](../../overarch/data-model/send.md) | Schema | An asynchronous message or command between two elements of the architecture (point-to-point). |
+| [subscribe](../../overarch/data-model/subscribe.md) | Schema | Subscription of asynchronous events between two elements of the architecture (sender should be a broker or topic). |
 
 
 ## Navigation

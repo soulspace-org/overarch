@@ -7,10 +7,11 @@ A cluster of domain objects that can be treated as a single unit for consistency
 | Property  | Value |
 |-----------|-------|
 | ID   | :overarch.concepts/aggregate|
+
 ## Other Relations
-| From | Name | To | Description |
-|---|---|---|---|
-| [Bounded Context](../../overarch/concepts/bounded-context.md) | contains | [Aggregate](../../overarch/concepts/aggregate.md) | aggregates contained in the bounded context |
+| From | Type | Name | To | Description |
+|---|---|---|---|---|
+| [Bounded Context](../../overarch/concepts/bounded-context.md) | rel | contains | [Aggregate](../../overarch/concepts/aggregate.md) | aggregates contained in the bounded context |
 
 ## Concept Map
 ![Concept Map of Overarch](../../overarch/concepts/concept-view.png)

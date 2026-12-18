@@ -12,6 +12,11 @@ An Overarch model shall capture architectural knowledge on different levels (e.g
 The central goal for Overarch is to provide a facility to capturing
 architectural knowledge and make it accessible for different use cases.
 
+## Implemented by
+| Node | Type | Description |
+|---|---|---|
+| [Overarch](../../../overarch/architecture/overarch.md) | System | An Open Architecture Knowledge Platform |
+
 
 ## Navigation
 [List of views in namespace](./views-in-namespace.md)

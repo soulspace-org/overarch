@@ -7,15 +7,17 @@ A function in the code model.
 | Property  | Value |
 |-----------|-------|
 | ID   | :overarch.concepts/function|
+
 ## Features
-| Concept | Description |
-|---|---|
-| [Parameter](../../overarch/concepts/parameter.md) | A parameter of a method or function in the code model. |
+| Node | Type | Description |
+|---|---|---|
+| [Parameter](../../overarch/concepts/parameter.md) | Concept | A parameter of a method or function in the code model. |
+
 ## Feature of
-| Concept | Description |
-|---|---|
-| [Namespace](../../overarch/concepts/namespace.md) | A namespace in the code model. |
-| [Protocol](../../overarch/concepts/protocol.md) | A contract that defines a set of operations that a type must implement. |
+| Node | Type | Description |
+|---|---|---|
+| [Namespace](../../overarch/concepts/namespace.md) | Concept | A namespace in the code model. |
+| [Protocol](../../overarch/concepts/protocol.md) | Concept | A contract that defines a set of operations that a type must implement. |
 
 ## Concept Map
 ![Concept Map of Overarch](../../overarch/concepts/concept-view.png)

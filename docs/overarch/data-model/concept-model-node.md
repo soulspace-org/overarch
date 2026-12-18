@@ -9,11 +9,21 @@ A node in the concept model.
 | ID   | :overarch.data-model/concept-model-node|
 | Tags      | concept-model |
 
-## Inherits From
-[concept-model-element](../../overarch/data-model/concept-model-element.md), [model-node](../../overarch/data-model/model-node.md)
+## Inherits from
+| Node | Type | Description |
+|---|---|---|
+| [concept-model-element](../../overarch/data-model/concept-model-element.md) | Schema | An element in the concept model. |
+| [model-node](../../overarch/data-model/model-node.md) | Schema | An element which is a node in the Overarch data model. |
 
 ## Inherited by
-[enterprise-boundary](../../overarch/data-model/enterprise-boundary.md), [container](../../overarch/data-model/container.md), [context-boundary](../../overarch/data-model/context-boundary.md), [concept](../../overarch/data-model/concept.md), [person](../../overarch/data-model/person.md), [system](../../overarch/data-model/system.md)
+| Node | Type | Description |
+|---|---|---|
+| [concept](../../overarch/data-model/concept.md) | Schema | A concept in the (ubiquous) language of the system. |
+| [container](../../overarch/data-model/container.md) | Schema | A container is a part of a system and describes a deployed process in the architecture (e.g. a service or an application). A container is a compound element which contains the components of the implementation. A container can be used in the architecture model, the deployment model and the use case model. |
+| [context-boundary](../../overarch/data-model/context-boundary.md) | Schema | A boundary of a bounded context. |
+| [enterprise-boundary](../../overarch/data-model/enterprise-boundary.md) | Schema | A boundary of an enterprise or a company. |
+| [person](../../overarch/data-model/person.md) | Schema | A human actor or role working with the system under description. A person can be used in the architecture model and the use case model. |
+| [system](../../overarch/data-model/system.md) | Schema | A system relevant in the architecture. A system can be an external system, which is modelled as a black box or an internal system, a system under description, which is modelled as a compound element with all the containers of the system. A system can be used in the architecture model, the deployment model (external systems) and the use case model (external systems). |
 
 
 ## Navigation

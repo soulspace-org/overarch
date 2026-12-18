@@ -9,11 +9,16 @@ An element of the role model.
 | ID   | :overarch.data-model/role-model-element|
 | Tags      | role-model |
 
-## Inherits From
-[model-element](../../overarch/data-model/model-element.md)
+## Inherits from
+| Node | Type | Description |
+|---|---|---|
+| [model-element](../../overarch/data-model/model-element.md) | Schema | A model element in the Overarch data model. It serves as a base type for all model elements. |
 
 ## Inherited by
-[role-model-relation](../../overarch/data-model/role-model-relation.md), [role-model-node](../../overarch/data-model/role-model-node.md)
+| Node | Type | Description |
+|---|---|---|
+| [role-model-node](../../overarch/data-model/role-model-node.md) | Schema | A node in the role model. |
+| [role-model-relation](../../overarch/data-model/role-model-relation.md) | Schema | A relation in the role model. |
 
 ## Fields
 ### external

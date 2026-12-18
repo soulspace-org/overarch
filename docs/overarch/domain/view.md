@@ -8,15 +8,17 @@ Contains the view specification and functions.
 |-----------|-------|
 | ID   | :overarch.domain/view|
 | Parent    | [Overarch CLI](../../overarch/architecture/overarch-cli.md)|
-## Incoming Synchronous Requests 
+
+## Outgoing Synchronous Requests
+| From | Name | To | Technology | Description |
+|---|---|---|---|---|
+| [domain.view](../../overarch/domain/view.md) | queries | [domain.model](../../overarch/domain/model.md) |  | model |
+
+## Incoming Synchronous Requests
 | From | Name | To | Technology | Description |
 |---|---|---|---|---|
 | [application.template](../../overarch/application/template.md) | accesses | [domain.view](../../overarch/domain/view.md) |  | view |
 | [adapter.render.plantuml](../../overarch/adapter/render/plantuml.md) | queries | [domain.view](../../overarch/domain/view.md) |  | view |
-## Outgoing Synchronous Requests 
-| From | Name | To | Technology | Description |
-|---|---|---|---|---|
-| [domain.view](../../overarch/domain/view.md) | queries | [domain.model](../../overarch/domain/model.md) |  | model |
 
 
 ## Navigation

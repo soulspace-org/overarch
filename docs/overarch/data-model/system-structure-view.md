@@ -10,8 +10,15 @@ The system structure view is a graphical view.
 | ID   | :overarch.data-model/system-structure-view|
 | Tags      | view-model |
 
-## Inherits From
-[view](../../overarch/data-model/view.md)
+## Inherits from
+| Node | Type | Description |
+|---|---|---|
+| [view](../../overarch/data-model/view.md) | Schema | An element for describing a view. |
+
+## Outgoing Aggregations
+| From | Name | To | Description |
+|---|---|---|---|
+| [system-structure-view](../../overarch/data-model/system-structure-view.md) |  | [technical-architecture-model-node](../../overarch/data-model/technical-architecture-model-node.md) |  |
 
 
 ## Navigation

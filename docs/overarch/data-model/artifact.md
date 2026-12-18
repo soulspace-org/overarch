@@ -9,8 +9,11 @@ An artifact in the process model, representing a tangible or intangible output p
 | ID   | :overarch.data-model/artifact|
 | Tags      | process-model, deployment-model |
 
-## Inherits From
-[process-model-node](../../overarch/data-model/process-model-node.md), [technical-element](../../overarch/data-model/technical-element.md)
+## Inherits from
+| Node | Type | Description |
+|---|---|---|
+| [process-model-node](../../overarch/data-model/process-model-node.md) | Schema | A node in the process model |
+| [technical-element](../../overarch/data-model/technical-element.md) | Schema | An element which is implemented in the given technologies. |
 
 
 ## Navigation

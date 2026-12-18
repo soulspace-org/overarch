@@ -9,8 +9,17 @@ A class in the code model.
 | ID   | :overarch.data-model/class|
 | Tags      | code-model |
 
-## Inherits From
-[code-model-node](../../overarch/data-model/code-model-node.md)
+## Inherits from
+| Node | Type | Description |
+|---|---|---|
+| [code-model-node](../../overarch/data-model/code-model-node.md) | Schema | A node in the code model. |
+
+## Outgoing Compositions
+| From | Name | To | Description |
+|---|---|---|---|
+| [class](../../overarch/data-model/class.md) |  | [field](../../overarch/data-model/field.md) |  |
+| [class](../../overarch/data-model/class.md) |  | [function](../../overarch/data-model/function.md) |  |
+| [class](../../overarch/data-model/class.md) |  | [method](../../overarch/data-model/method.md) |  |
 
 
 ## Navigation

@@ -10,8 +10,15 @@ The state machine view is a behavioural design view.
 | ID   | :overarch.data-model/state-machine-view|
 | Tags      | view-model |
 
-## Inherits From
-[view](../../overarch/data-model/view.md)
+## Inherits from
+| Node | Type | Description |
+|---|---|---|
+| [view](../../overarch/data-model/view.md) | Schema | An element for describing a view. |
+
+## Outgoing Aggregations
+| From | Name | To | Description |
+|---|---|---|---|
+| [state-machine-view](../../overarch/data-model/state-machine-view.md) |  | [state-machine](../../overarch/data-model/state-machine.md) |  |
 
 
 ## Navigation

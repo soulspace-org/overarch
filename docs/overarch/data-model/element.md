@@ -10,7 +10,15 @@ An element of the Overarch data model.
 | Tags      | base-model |
 
 ## Inherited by
-[model-element](../../overarch/data-model/model-element.md), [view](../../overarch/data-model/view.md)
+| Node | Type | Description |
+|---|---|---|
+| [model-element](../../overarch/data-model/model-element.md) | Schema | A model element in the Overarch data model. It serves as a base type for all model elements. |
+| [view](../../overarch/data-model/view.md) | Schema | An element for describing a view. |
+
+## Incoming Associations
+| From | Name | To | Description |
+|---|---|---|---|
+| [ref](../../overarch/data-model/ref.md) |  | [element](../../overarch/data-model/element.md) | The identifier of the element in the Overarch data model that the reference is referring to. |
 
 ## Fields
 ### desc

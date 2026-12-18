@@ -9,11 +9,18 @@ A relation in the organization model
 | ID   | :overarch.data-model/organization-model-relation|
 | Tags      | organization-model |
 
-## Inherits From
-[organization-model-element](../../overarch/data-model/organization-model-element.md), [model-relation](../../overarch/data-model/model-relation.md)
+## Inherits from
+| Node | Type | Description |
+|---|---|---|
+| [model-relation](../../overarch/data-model/model-relation.md) | Schema | An element which is a relation in the Overarch data model and describes the relationship of two model nodes. |
+| [organization-model-element](../../overarch/data-model/organization-model-element.md) | Schema | An element in the organization model |
 
 ## Inherited by
-[role-in](../../overarch/data-model/role-in.md), [responsible-for](../../overarch/data-model/responsible-for.md), [collaborates-with](../../overarch/data-model/collaborates-with.md)
+| Node | Type | Description |
+|---|---|---|
+| [collaborates-with](../../overarch/data-model/collaborates-with.md) | Schema | A relation between two organisational model nodes. |
+| [responsible-for](../../overarch/data-model/responsible-for.md) | Schema | A relation between organisational model nodes and architecture or deployment model elements. |
+| [role-in](../../overarch/data-model/role-in.md) | Schema | A relation between persons and organization units or processes. |
 
 
 ## Navigation

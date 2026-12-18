@@ -9,8 +9,15 @@ A compontent is a part of a container and describes a (logical) building block o
 | ID   | :overarch.data-model/component|
 | Tags      | architecture-model |
 
-## Inherits From
-[technical-architecture-model-node](../../overarch/data-model/technical-architecture-model-node.md)
+## Inherits from
+| Node | Type | Description |
+|---|---|---|
+| [technical-architecture-model-node](../../overarch/data-model/technical-architecture-model-node.md) | Schema | A technical node in the architecture model. |
+
+## Incoming Compositions
+| From | Name | To | Description |
+|---|---|---|---|
+| [container](../../overarch/data-model/container.md) |  | [component](../../overarch/data-model/component.md) |  |
 
 
 ## Navigation

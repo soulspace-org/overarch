@@ -7,10 +7,16 @@ e.g. Linux, MacOS, Windows
 | Property  | Value |
 |-----------|-------|
 | ID   | :overarch.deployment/os|
+
 ## Nodes
 | Node | Description |
 |---|---|
 | [Java Virtual Machine](../../overarch/deployment/jvm.md) | Java Virtual Machine |
+
+## Other Children
+| Node | Type | Description |
+|---|---|---|
+| [GraphViz](../../overarch/deployment/graphviz.md) | Container Instance | generates diagrams for text based graph descriptions. |
 
 
 ## Navigation

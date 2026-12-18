@@ -9,8 +9,17 @@ A boundary of an enterprise or a company.
 | ID   | :overarch.data-model/enterprise-boundary|
 | Tags      | architecture-model, concept-model |
 
-## Inherits From
-[concept-model-node](../../overarch/data-model/concept-model-node.md), [architecture-model-node](../../overarch/data-model/architecture-model-node.md), [boundary-node](../../overarch/data-model/boundary-node.md)
+## Inherits from
+| Node | Type | Description |
+|---|---|---|
+| [architecture-model-node](../../overarch/data-model/architecture-model-node.md) | Schema | A node in the architecture model. |
+| [boundary-node](../../overarch/data-model/boundary-node.md) | Schema | A grouping of elements belonging together in a context. |
+| [concept-model-node](../../overarch/data-model/concept-model-node.md) | Schema | A node in the concept model. |
+
+## Outgoing Compositions
+| From | Name | To | Description |
+|---|---|---|---|
+| [enterprise-boundary](../../overarch/data-model/enterprise-boundary.md) |  | [architecture-model-node](../../overarch/data-model/architecture-model-node.md) |  |
 
 
 ## Navigation

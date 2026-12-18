@@ -9,8 +9,10 @@ A relationship between a permission and an architecture node, e.g. a system.
 | ID   | :overarch.data-model/permission-of|
 | Tags      | role-model |
 
-## Inherits From
-[role-model-relation](../../overarch/data-model/role-model-relation.md)
+## Inherits from
+| Node | Type | Description |
+|---|---|---|
+| [role-model-relation](../../overarch/data-model/role-model-relation.md) | Schema | A relation in the role model. |
 
 
 ## Navigation

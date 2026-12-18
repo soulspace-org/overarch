@@ -24,6 +24,8 @@ class "element" as overarch_dataModel_element <<schema>> {
   id : keyword
   name : string
 }
+class "protocol" as overarch_dataModel_protocol <<schema>> {
+}
 class "code-model-relation" as overarch_dataModel_codeModelRelation <<schema>> {
 }
 class "model-element" as overarch_dataModel_modelElement <<schema>> {
@@ -39,13 +41,7 @@ class "type-hierarchy-relation" as overarch_dataModel_typeHierarchyRelation <<sc
 }
 class "code-model-node" as overarch_dataModel_codeModelNode <<schema>> {
 }
-class "interface" as overarch_dataModel_interface <<schema>> {
-}
-class "package" as overarch_dataModel_package <<schema>> {
-}
 class "implementation" as overarch_dataModel_implementation <<schema>> {
-}
-class "protocol" as overarch_dataModel_protocol <<schema>> {
 }
 class "method" as overarch_dataModel_method <<schema>> {
 }
@@ -61,21 +57,25 @@ class "associative-relation" as overarch_dataModel_associativeRelation <<schema>
 class "technical-element" as overarch_dataModel_technicalElement <<schema>> {
   tech : string [0..1]
 }
-class "namespace" as overarch_dataModel_namespace <<schema>> {
+class "schema" as overarch_dataModel_schema <<schema>> {
 }
 class "aggregation" as overarch_dataModel_aggregation <<schema>> {
 }
 class "dependency" as overarch_dataModel_dependency <<schema>> {
+}
+class "package" as overarch_dataModel_package <<schema>> {
+}
+class "namespace" as overarch_dataModel_namespace <<schema>> {
 }
 class "abstract-node" as overarch_dataModel_abstractNode <<schema>> {
   abstract : boolean [0..1]
 }
 class "code-model-element" as overarch_dataModel_codeModelElement <<schema>> {
 }
+class "interface" as overarch_dataModel_interface <<schema>> {
+}
 class "visibility-node" as overarch_dataModel_visibilityNode <<schema>> {
   visibility : string [0..1]
-}
-class "schema" as overarch_dataModel_schema <<schema>> {
 }
 class "optional-node" as overarch_dataModel_optionalNode <<schema>> {
   optional : boolean [0..1]

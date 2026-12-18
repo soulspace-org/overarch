@@ -7,15 +7,17 @@ A method of a class or interface in the code model.
 | Property  | Value |
 |-----------|-------|
 | ID   | :overarch.concepts/method|
+
 ## Features
-| Concept | Description |
-|---|---|
-| [Parameter](../../overarch/concepts/parameter.md) | A parameter of a method or function in the code model. |
+| Node | Type | Description |
+|---|---|---|
+| [Parameter](../../overarch/concepts/parameter.md) | Concept | A parameter of a method or function in the code model. |
+
 ## Feature of
-| Concept | Description |
-|---|---|
-| [Class](../../overarch/concepts/class.md) | A class in the code model. |
-| [Interface](../../overarch/concepts/interface.md) | A contract that defines a set of operations that a class must implement. |
+| Node | Type | Description |
+|---|---|---|
+| [Class](../../overarch/concepts/class.md) | Concept | A class in the code model. |
+| [Interface](../../overarch/concepts/interface.md) | Concept | A contract that defines a set of operations that a class must implement. |
 
 ## Concept Map
 ![Concept Map of Overarch](../../overarch/concepts/concept-view.png)

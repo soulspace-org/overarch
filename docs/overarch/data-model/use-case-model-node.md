@@ -9,11 +9,20 @@ A node in the use case model of overarch.
 | ID   | :overarch.data-model/use-case-model-node|
 | Tags      | use-case-model |
 
-## Inherits From
-[model-node](../../overarch/data-model/model-node.md), [use-case-model-element](../../overarch/data-model/use-case-model-element.md)
+## Inherits from
+| Node | Type | Description |
+|---|---|---|
+| [model-node](../../overarch/data-model/model-node.md) | Schema | An element which is a node in the Overarch data model. |
+| [use-case-model-element](../../overarch/data-model/use-case-model-element.md) | Schema | An element in a use case model. |
 
 ## Inherited by
-[container](../../overarch/data-model/container.md), [actor](../../overarch/data-model/actor.md), [use-case](../../overarch/data-model/use-case.md), [person](../../overarch/data-model/person.md), [system](../../overarch/data-model/system.md)
+| Node | Type | Description |
+|---|---|---|
+| [actor](../../overarch/data-model/actor.md) | Schema | An actor (role) in a use case model. The actor can be human or technical, e.g. a system or time. If the architecture model contains persons or systems acting with the use cases, you can replace the actors with these elements. |
+| [container](../../overarch/data-model/container.md) | Schema | A container is a part of a system and describes a deployed process in the architecture (e.g. a service or an application). A container is a compound element which contains the components of the implementation. A container can be used in the architecture model, the deployment model and the use case model. |
+| [person](../../overarch/data-model/person.md) | Schema | A human actor or role working with the system under description. A person can be used in the architecture model and the use case model. |
+| [system](../../overarch/data-model/system.md) | Schema | A system relevant in the architecture. A system can be an external system, which is modelled as a black box or an internal system, a system under description, which is modelled as a compound element with all the containers of the system. A system can be used in the architecture model, the deployment model (external systems) and the use case model (external systems). |
+| [use-case](../../overarch/data-model/use-case.md) | Schema | A use case in the use case model. |
 
 
 ## Navigation

@@ -9,8 +9,10 @@ An asynchronous message or command between two elements of the architecture (poi
 | ID   | :overarch.data-model/send|
 | Tags      | architecture-model |
 
-## Inherits From
-[technical-architecture-model-relation](../../overarch/data-model/technical-architecture-model-relation.md)
+## Inherits from
+| Node | Type | Description |
+|---|---|---|
+| [technical-architecture-model-relation](../../overarch/data-model/technical-architecture-model-relation.md) | Schema | A technical relation in the architecture model. |
 
 
 ## Navigation

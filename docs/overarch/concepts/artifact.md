@@ -7,12 +7,13 @@ An artifact in the process model, e.g. a document or a docker container
 | Property  | Value |
 |-----------|-------|
 | ID   | :overarch.concepts/artifact|
+
 ## Other Relations
-| From | Name | To | Description |
-|---|---|---|---|
-| [Artifact](../../overarch/concepts/artifact.md) | input of | [Process](../../overarch/concepts/process.md) | artifact required by the process |
-| [Artifact](../../overarch/concepts/artifact.md) | output of | [Process](../../overarch/concepts/process.md) | artifact produced by the process |
-| [Version](../../overarch/concepts/version.md) | version of | [Artifact](../../overarch/concepts/artifact.md) | version of an artifact |
+| From | Type | Name | To | Description |
+|---|---|---|---|---|
+| [Artifact](../../overarch/concepts/artifact.md) | rel | input of | [Process](../../overarch/concepts/process.md) | artifact required by the process |
+| [Artifact](../../overarch/concepts/artifact.md) | rel | output of | [Process](../../overarch/concepts/process.md) | artifact produced by the process |
+| [Version](../../overarch/concepts/version.md) | rel | version of | [Artifact](../../overarch/concepts/artifact.md) | version of an artifact |
 
 ## Concept Map
 ![Concept Map of Overarch](../../overarch/concepts/concept-view.png)

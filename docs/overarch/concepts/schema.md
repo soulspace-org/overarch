@@ -7,10 +7,11 @@ Describes the structure of data, e.g. a database schema or a JSON schema.
 | Property  | Value |
 |-----------|-------|
 | ID   | :overarch.concepts/schema|
+
 ## Features
-| Concept | Description |
-|---|---|
-| [Field](../../overarch/concepts/field.md) | A field of a class, namespace or schema in the code model. |
+| Node | Type | Description |
+|---|---|---|
+| [Field](../../overarch/concepts/field.md) | Concept | A field of a class, namespace or schema in the code model. |
 
 ## Concept Map
 ![Concept Map of Overarch](../../overarch/concepts/concept-view.png)

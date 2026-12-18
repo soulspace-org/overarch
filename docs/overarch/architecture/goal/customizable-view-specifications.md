@@ -13,6 +13,11 @@ The view specifications define which selection of elements are part of
 a viewpoint. Users should be able to define new view specifications for their
 purpose without the need to update the overarch codebase.
 
+## Implemented by
+| Node | Type | Description |
+|---|---|---|
+| [Overarch](../../../overarch/architecture/overarch.md) | System | An Open Architecture Knowledge Platform |
+
 
 ## Navigation
 [List of views in namespace](./views-in-namespace.md)

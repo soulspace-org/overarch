@@ -9,8 +9,10 @@ A relation between artifacts, information or knowledge and processes.
 | ID   | :overarch.data-model/input-of|
 | Tags      | process-model |
 
-## Inherits From
-[process-model-relation](../../overarch/data-model/process-model-relation.md)
+## Inherits from
+| Node | Type | Description |
+|---|---|---|
+| [process-model-relation](../../overarch/data-model/process-model-relation.md) | Schema | A relation in the process model |
 
 
 ## Navigation

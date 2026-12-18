@@ -44,7 +44,7 @@ This knowledge model can be queried to answer architectural questions.
 
 
 ### Non Goals
-| Non-goal | Description |
+| Non-Goal | Description |
 |---|---|
 | [Domain Specific Language](../../overarch/architecture/goal/domain-specific-language.md) | Overarch shall not a implement a domain specific language for architecture modeling. |
 | [Fancy UI](../../overarch/architecture/goal/fancy-ui.md) | Overarch shall not provide a fancy UI. |

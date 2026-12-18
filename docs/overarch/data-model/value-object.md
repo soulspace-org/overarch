@@ -9,8 +9,10 @@ An object that is defined by its attributes rather than its identity. Part of th
 | ID   | :overarch.data-model/value-object|
 | Tags      | domain-model |
 
-## Inherits From
-[domain-model-node](../../overarch/data-model/domain-model-node.md)
+## Inherits from
+| Node | Type | Description |
+|---|---|---|
+| [domain-model-node](../../overarch/data-model/domain-model-node.md) | Schema | A node in the domain model. |
 
 
 ## Navigation

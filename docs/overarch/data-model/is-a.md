@@ -9,8 +9,10 @@ A specialization relationship between the concepts.
 | ID   | :overarch.data-model/is-a|
 | Tags      | concept-model |
 
-## Inherits From
-[concept-model-relation](../../overarch/data-model/concept-model-relation.md)
+## Inherits from
+| Node | Type | Description |
+|---|---|---|
+| [concept-model-relation](../../overarch/data-model/concept-model-relation.md) | Schema | A relation in the concept model. |
 
 
 ## Navigation

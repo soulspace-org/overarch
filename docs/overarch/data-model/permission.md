@@ -9,8 +9,10 @@ A permission, entitlement or access right for some action e.g. in a system.
 | ID   | :overarch.data-model/permission|
 | Tags      | role-model |
 
-## Inherits From
-[role-model-node](../../overarch/data-model/role-model-node.md)
+## Inherits from
+| Node | Type | Description |
+|---|---|---|
+| [role-model-node](../../overarch/data-model/role-model-node.md) | Schema | A node in the role model. |
 
 
 ## Navigation

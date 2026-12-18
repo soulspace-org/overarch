@@ -10,7 +10,10 @@ A grouping of elements belonging together in a context.
 | Tags      | architecture-model, concept-model |
 
 ## Inherited by
-[enterprise-boundary](../../overarch/data-model/enterprise-boundary.md), [context-boundary](../../overarch/data-model/context-boundary.md)
+| Node | Type | Description |
+|---|---|---|
+| [context-boundary](../../overarch/data-model/context-boundary.md) | Schema | A boundary of a bounded context. |
+| [enterprise-boundary](../../overarch/data-model/enterprise-boundary.md) | Schema | A boundary of an enterprise or a company. |
 
 
 ## Navigation

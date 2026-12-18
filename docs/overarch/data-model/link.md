@@ -9,8 +9,10 @@ A link between two nodes of the deployment model.
 | ID   | :overarch.data-model/link|
 | Tags      | deployment-model |
 
-## Inherits From
-[deployment-model-relation](../../overarch/data-model/deployment-model-relation.md)
+## Inherits from
+| Node | Type | Description |
+|---|---|---|
+| [deployment-model-relation](../../overarch/data-model/deployment-model-relation.md) | Schema | A relation in the deployment model. |
 
 
 ## Navigation

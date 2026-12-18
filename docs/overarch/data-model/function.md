@@ -9,8 +9,24 @@ A function in the code model.
 | ID   | :overarch.data-model/function|
 | Tags      | code-model |
 
-## Inherits From
-[typed-node](../../overarch/data-model/typed-node.md), [code-model-node](../../overarch/data-model/code-model-node.md), [visibility-node](../../overarch/data-model/visibility-node.md), [optional-node](../../overarch/data-model/optional-node.md)
+## Inherits from
+| Node | Type | Description |
+|---|---|---|
+| [code-model-node](../../overarch/data-model/code-model-node.md) | Schema | A node in the code model. |
+| [optional-node](../../overarch/data-model/optional-node.md) | Schema | A node which may have an optional field. |
+| [typed-node](../../overarch/data-model/typed-node.md) | Schema | A node which may have a type field. |
+| [visibility-node](../../overarch/data-model/visibility-node.md) | Schema | A node which may have a visibility field. |
+
+## Outgoing Compositions
+| From | Name | To | Description |
+|---|---|---|---|
+| [function](../../overarch/data-model/function.md) |  | [parameter](../../overarch/data-model/parameter.md) |  |
+
+## Incoming Compositions
+| From | Name | To | Description |
+|---|---|---|---|
+| [class](../../overarch/data-model/class.md) |  | [function](../../overarch/data-model/function.md) |  |
+| [protocol](../../overarch/data-model/protocol.md) |  | [function](../../overarch/data-model/function.md) |  |
 
 
 ## Navigation

@@ -9,11 +9,24 @@ An architectural view.
 | ID   | :overarch.data-model/architecture-view|
 | Tags      | view-model |
 
-## Inherits From
-[view](../../overarch/data-model/view.md)
+## Inherits from
+| Node | Type | Description |
+|---|---|---|
+| [view](../../overarch/data-model/view.md) | Schema | An element for describing a view. |
 
 ## Inherited by
-[system-landscape-view](../../overarch/data-model/system-landscape-view.md), [container-view](../../overarch/data-model/container-view.md), [context-view](../../overarch/data-model/context-view.md), [component-view](../../overarch/data-model/component-view.md), [dynamic-view](../../overarch/data-model/dynamic-view.md)
+| Node | Type | Description |
+|---|---|---|
+| [component-view](../../overarch/data-model/component-view.md) | Schema | The component view is a static architectural view. It shows the component structure of a container and the interactions between these components and with it's environment consisting of users and external systems. |
+| [container-view](../../overarch/data-model/container-view.md) | Schema | The container view is a static architectural view. It shows the process structure of the system under description and the interactions between these containers and with it's environment consisting of users and external systems. |
+| [context-view](../../overarch/data-model/context-view.md) | Schema | The (system) context view is a static architectural view. It shows the system under description and the interactions with it's environment consisting of users and external systems. |
+| [dynamic-view](../../overarch/data-model/dynamic-view.md) | Schema | The dynamic view is an architectural and behavioural view. It shows the order of some interactions between elements of the architecture. |
+| [system-landscape-view](../../overarch/data-model/system-landscape-view.md) | Schema | The system landscape view is a static architectural view. It shows the broader context of the system under description. It contains the system under descriptions, it's direct users and interacting external systems and maybe additional systems and users which play a role in the broader context of the system under description. |
+
+## Outgoing Aggregations
+| From | Name | To | Description |
+|---|---|---|---|
+| [architecture-view](../../overarch/data-model/architecture-view.md) |  | [architecture-model-element](../../overarch/data-model/architecture-model-element.md) |  |
 
 
 ## Navigation

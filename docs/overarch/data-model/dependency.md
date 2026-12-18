@@ -9,8 +9,10 @@ A dependency relationship between two elements in the code model.
 | ID   | :overarch.data-model/dependency|
 | Tags      | code-model |
 
-## Inherits From
-[code-model-relation](../../overarch/data-model/code-model-relation.md)
+## Inherits from
+| Node | Type | Description |
+|---|---|---|
+| [code-model-relation](../../overarch/data-model/code-model-relation.md) | Schema | A relation in the code model. |
 
 
 ## Navigation

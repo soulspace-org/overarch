@@ -10,7 +10,13 @@ An element which is implemented in the given technologies.
 | Tags      | architecture-model, deployment-model |
 
 ## Inherited by
-[technical-architecture-model-relation](../../overarch/data-model/technical-architecture-model-relation.md), [technical-architecture-model-node](../../overarch/data-model/technical-architecture-model-node.md), [artifact](../../overarch/data-model/artifact.md), [deployment-model-element](../../overarch/data-model/deployment-model-element.md), [code-model-element](../../overarch/data-model/code-model-element.md)
+| Node | Type | Description |
+|---|---|---|
+| [artifact](../../overarch/data-model/artifact.md) | Schema | An artifact in the process model, representing a tangible or intangible output produced during the execution of a process. |
+| [code-model-element](../../overarch/data-model/code-model-element.md) | Schema | An element in a code model. |
+| [deployment-model-element](../../overarch/data-model/deployment-model-element.md) | Schema | An element in the deployment model. |
+| [technical-architecture-model-node](../../overarch/data-model/technical-architecture-model-node.md) | Schema | A technical node in the architecture model. |
+| [technical-architecture-model-relation](../../overarch/data-model/technical-architecture-model-relation.md) | Schema | A technical relation in the architecture model. |
 
 ## Fields
 ### tech

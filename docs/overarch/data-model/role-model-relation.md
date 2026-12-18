@@ -9,11 +9,17 @@ A relation in the role model.
 | ID   | :overarch.data-model/role-model-relation|
 | Tags      | role-model |
 
-## Inherits From
-[role-model-element](../../overarch/data-model/role-model-element.md), [model-relation](../../overarch/data-model/model-relation.md)
+## Inherits from
+| Node | Type | Description |
+|---|---|---|
+| [model-relation](../../overarch/data-model/model-relation.md) | Schema | An element which is a relation in the Overarch data model and describes the relationship of two model nodes. |
+| [role-model-element](../../overarch/data-model/role-model-element.md) | Schema | An element of the role model. |
 
 ## Inherited by
-[granted-for](../../overarch/data-model/granted-for.md), [permission-of](../../overarch/data-model/permission-of.md)
+| Node | Type | Description |
+|---|---|---|
+| [granted-for](../../overarch/data-model/granted-for.md) | Schema | A relationship between a permission and a role. |
+| [permission-of](../../overarch/data-model/permission-of.md) | Schema | A relationship between a permission and an architecture node, e.g. a system. |
 
 
 ## Navigation

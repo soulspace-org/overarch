@@ -12,6 +12,11 @@ For models to be composeable, the IDs for elements of Overarch models must be na
 ## Documentation
 
 
+## Implemented by
+| Node | Type | Description |
+|---|---|---|
+| [Overarch](../../../overarch/architecture/overarch.md) | System | An Open Architecture Knowledge Platform |
+
 
 ## Navigation
 [List of views in namespace](./views-in-namespace.md)

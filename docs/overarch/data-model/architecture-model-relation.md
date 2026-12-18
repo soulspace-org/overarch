@@ -9,11 +9,16 @@ A relation in the architecture model.
 | ID   | :overarch.data-model/architecture-model-relation|
 | Tags      | architecture-model |
 
-## Inherits From
-[architecture-model-element](../../overarch/data-model/architecture-model-element.md), [model-relation](../../overarch/data-model/model-relation.md)
+## Inherits from
+| Node | Type | Description |
+|---|---|---|
+| [architecture-model-element](../../overarch/data-model/architecture-model-element.md) | Schema | An element of the architecture model. |
+| [model-relation](../../overarch/data-model/model-relation.md) | Schema | An element which is a relation in the Overarch data model and describes the relationship of two model nodes. |
 
 ## Inherited by
-[technical-architecture-model-relation](../../overarch/data-model/technical-architecture-model-relation.md)
+| Node | Type | Description |
+|---|---|---|
+| [technical-architecture-model-relation](../../overarch/data-model/technical-architecture-model-relation.md) | Schema | A technical relation in the architecture model. |
 
 
 ## Navigation

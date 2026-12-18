@@ -7,18 +7,21 @@ A contract that defines a set of operations that a class must implement.
 | Property  | Value |
 |-----------|-------|
 | ID   | :overarch.concepts/interface|
+
 ## Features
-| Concept | Description |
-|---|---|
-| [Method](../../overarch/concepts/method.md) | A method of a class or interface in the code model. |
+| Node | Type | Description |
+|---|---|---|
+| [Method](../../overarch/concepts/method.md) | Concept | A method of a class or interface in the code model. |
+
 ## Feature of
-| Concept | Description |
-|---|---|
-| [Package](../../overarch/concepts/package.md) | A collection of related classes or modules. |
+| Node | Type | Description |
+|---|---|---|
+| [Package](../../overarch/concepts/package.md) | Concept | A collection of related classes or modules. |
+
 ## Other Relations
-| From | Name | To | Description |
-|---|---|---|---|
-| [Class](../../overarch/concepts/class.md) | implementation | [Interface](../../overarch/concepts/interface.md) |  |
+| From | Type | Name | To | Description |
+|---|---|---|---|---|
+| [Class](../../overarch/concepts/class.md) | rel | implementation | [Interface](../../overarch/concepts/interface.md) |  |
 
 ## Concept Map
 ![Concept Map of Overarch](../../overarch/concepts/concept-view.png)

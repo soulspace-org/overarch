@@ -10,7 +10,11 @@ A node which may have a visibility field.
 | Tags      | code-model |
 
 ## Inherited by
-[function](../../overarch/data-model/function.md), [method](../../overarch/data-model/method.md), [field](../../overarch/data-model/field.md)
+| Node | Type | Description |
+|---|---|---|
+| [field](../../overarch/data-model/field.md) | Schema | A field in a code model element. |
+| [function](../../overarch/data-model/function.md) | Schema | A function in the code model. |
+| [method](../../overarch/data-model/method.md) | Schema | A method in a code model element. |
 
 ## Fields
 ### visibility

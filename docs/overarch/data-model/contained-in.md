@@ -9,8 +9,10 @@ A composition relation from child to parent.
 | ID   | :overarch.data-model/contained-in|
 | Tags      | containment-model |
 
-## Inherits From
-[model-relation](../../overarch/data-model/model-relation.md)
+## Inherits from
+| Node | Type | Description |
+|---|---|---|
+| [model-relation](../../overarch/data-model/model-relation.md) | Schema | An element which is a relation in the Overarch data model and describes the relationship of two model nodes. |
 
 
 ## Navigation

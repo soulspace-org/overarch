@@ -7,10 +7,11 @@ An organization (e.g. a company) in the organization model.
 | Property  | Value |
 |-----------|-------|
 | ID   | :overarch.concepts/organization|
+
 ## Features
-| Concept | Description |
-|---|---|
-| [Organizational Unit](../../overarch/concepts/org-unit.md) | An organizational unit (e.g. a department) in the organization model. |
+| Node | Type | Description |
+|---|---|---|
+| [Organizational Unit](../../overarch/concepts/org-unit.md) | Concept | An organizational unit (e.g. a department) in the organization model. |
 
 ## Concept Map
 ![Concept Map of Overarch](../../overarch/concepts/concept-view.png)

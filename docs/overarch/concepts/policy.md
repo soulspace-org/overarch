@@ -7,11 +7,12 @@ A rule or guideline that governs the behavior or actions within the domain. Part
 | Property  | Value |
 |-----------|-------|
 | ID   | :overarch.concepts/policy|
+
 ## Other Relations
-| From | Name | To | Description |
-|---|---|---|---|
-| [Domain Event](../../overarch/concepts/domain-event.md) | triggers | [Policy](../../overarch/concepts/policy.md) | policy triggered by the domain event |
-| [Policy](../../overarch/concepts/policy.md) | triggers | [Command](../../overarch/concepts/command.md) | command triggered by the policy |
+| From | Type | Name | To | Description |
+|---|---|---|---|---|
+| [Domain Event](../../overarch/concepts/domain-event.md) | rel | triggers | [Policy](../../overarch/concepts/policy.md) | policy triggered by the domain event |
+| [Policy](../../overarch/concepts/policy.md) | rel | triggers | [Command](../../overarch/concepts/command.md) | command triggered by the policy |
 
 ## Concept Map
 ![Concept Map of Overarch](../../overarch/concepts/concept-view.png)

@@ -10,8 +10,15 @@ The deployment structure view is a graphical view.
 | ID   | :overarch.data-model/deployment-structure-view|
 | Tags      | view-model |
 
-## Inherits From
-[view](../../overarch/data-model/view.md)
+## Inherits from
+| Node | Type | Description |
+|---|---|---|
+| [view](../../overarch/data-model/view.md) | Schema | An element for describing a view. |
+
+## Outgoing Aggregations
+| From | Name | To | Description |
+|---|---|---|---|
+| [deployment-structure-view](../../overarch/data-model/deployment-structure-view.md) |  | [deployment-model-node](../../overarch/data-model/deployment-model-node.md) |  |
 
 
 ## Navigation

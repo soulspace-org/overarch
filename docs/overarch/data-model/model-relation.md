@@ -9,11 +9,27 @@ An element which is a relation in the Overarch data model and describes the rela
 | ID   | :overarch.data-model/model-relation|
 | Tags      | model-model |
 
-## Inherits From
-[model-element](../../overarch/data-model/model-element.md)
+## Inherits from
+| Node | Type | Description |
+|---|---|---|
+| [model-element](../../overarch/data-model/model-element.md) | Schema | A model element in the Overarch data model. It serves as a base type for all model elements. |
 
 ## Inherited by
-[instance-of](../../overarch/data-model/instance-of.md), [implements](../../overarch/data-model/implements.md), [architecture-model-relation](../../overarch/data-model/architecture-model-relation.md), [organization-model-relation](../../overarch/data-model/organization-model-relation.md), [domain-model-relation](../../overarch/data-model/domain-model-relation.md), [deployment-model-relation](../../overarch/data-model/deployment-model-relation.md), [process-model-relation](../../overarch/data-model/process-model-relation.md), [code-model-relation](../../overarch/data-model/code-model-relation.md), [contained-in](../../overarch/data-model/contained-in.md), [use-case-model-relation](../../overarch/data-model/use-case-model-relation.md), [role-model-relation](../../overarch/data-model/role-model-relation.md), [state-machine-model-relation](../../overarch/data-model/state-machine-model-relation.md), [concept-model-relation](../../overarch/data-model/concept-model-relation.md)
+| Node | Type | Description |
+|---|---|---|
+| [architecture-model-relation](../../overarch/data-model/architecture-model-relation.md) | Schema | A relation in the architecture model. |
+| [code-model-relation](../../overarch/data-model/code-model-relation.md) | Schema | A relation in the code model. |
+| [concept-model-relation](../../overarch/data-model/concept-model-relation.md) | Schema | A relation in the concept model. |
+| [contained-in](../../overarch/data-model/contained-in.md) | Schema | A composition relation from child to parent. |
+| [deployment-model-relation](../../overarch/data-model/deployment-model-relation.md) | Schema | A relation in the deployment model. |
+| [domain-model-relation](../../overarch/data-model/domain-model-relation.md) | Schema | A relation in the domain model. |
+| [implements](../../overarch/data-model/implements.md) | Schema | A trace relation from an implementation to its definition. |
+| [instance-of](../../overarch/data-model/instance-of.md) | Schema | An element is an instance of another element. |
+| [organization-model-relation](../../overarch/data-model/organization-model-relation.md) | Schema | A relation in the organization model |
+| [process-model-relation](../../overarch/data-model/process-model-relation.md) | Schema | A relation in the process model |
+| [role-model-relation](../../overarch/data-model/role-model-relation.md) | Schema | A relation in the role model. |
+| [state-machine-model-relation](../../overarch/data-model/state-machine-model-relation.md) | Schema | A relation in the state machine model. |
+| [use-case-model-relation](../../overarch/data-model/use-case-model-relation.md) | Schema | A relation in the use case model of overarch. |
 
 ## Fields
 ### from

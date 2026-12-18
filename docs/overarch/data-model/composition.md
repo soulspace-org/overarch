@@ -9,8 +9,10 @@ A composition relationship between two classes in the code model.
 | ID   | :overarch.data-model/composition|
 | Tags      | code-model |
 
-## Inherits From
-[associative-relation](../../overarch/data-model/associative-relation.md)
+## Inherits from
+| Node | Type | Description |
+|---|---|---|
+| [associative-relation](../../overarch/data-model/associative-relation.md) | Schema | A relation that may provide associative access to the referred element. |
 
 
 ## Navigation

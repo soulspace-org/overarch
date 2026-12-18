@@ -12,8 +12,17 @@ A system relevant in the architecture.
 | ID   | :overarch.data-model/system|
 | Tags      | architecture-model, use-case-model |
 
-## Inherits From
-[concept-model-node](../../overarch/data-model/concept-model-node.md), [technical-architecture-model-node](../../overarch/data-model/technical-architecture-model-node.md), [use-case-model-node](../../overarch/data-model/use-case-model-node.md)
+## Inherits from
+| Node | Type | Description |
+|---|---|---|
+| [concept-model-node](../../overarch/data-model/concept-model-node.md) | Schema | A node in the concept model. |
+| [technical-architecture-model-node](../../overarch/data-model/technical-architecture-model-node.md) | Schema | A technical node in the architecture model. |
+| [use-case-model-node](../../overarch/data-model/use-case-model-node.md) | Schema | A node in the use case model of overarch. |
+
+## Outgoing Compositions
+| From | Name | To | Description |
+|---|---|---|---|
+| [system](../../overarch/data-model/system.md) |  | [container](../../overarch/data-model/container.md) |  |
 
 
 ## Navigation

@@ -12,8 +12,10 @@ An element of the deployment model of the system under description.
 | ID   | :overarch.data-model/container-instance|
 | Tags      | deployment-model |
 
-## Inherits From
-[deployment-model-node](../../overarch/data-model/deployment-model-node.md)
+## Inherits from
+| Node | Type | Description |
+|---|---|---|
+| [deployment-model-node](../../overarch/data-model/deployment-model-node.md) | Schema | A node in the deployment model. |
 
 
 ## Navigation

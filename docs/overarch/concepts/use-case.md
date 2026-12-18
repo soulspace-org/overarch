@@ -7,15 +7,14 @@ A use case in the use case model.
 | Property  | Value |
 |-----------|-------|
 | ID   | :overarch.concepts/use-case|
+
 ## Other Relations
-| From | Name | To | Description |
-|---|---|---|---|
-| [Use Case](../../overarch/concepts/use-case.md) | extends | [Use Case](../../overarch/concepts/use-case.md) | describes the extension of the functionality of the referred use case |
-| [Use Case](../../overarch/concepts/use-case.md) | extends | [Use Case](../../overarch/concepts/use-case.md) | describes the extension of the functionality of the referred use case |
-| [Technical Architecture Node](../../overarch/concepts/technical-architecture-node.md) | implements | [Use Case](../../overarch/concepts/use-case.md) |  |
-| [Use Case](../../overarch/concepts/use-case.md) | includes | [Use Case](../../overarch/concepts/use-case.md) | describes the inclusion of the functionality of the referred use case |
-| [Use Case](../../overarch/concepts/use-case.md) | includes | [Use Case](../../overarch/concepts/use-case.md) | describes the inclusion of the functionality of the referred use case |
-| [Actor](../../overarch/concepts/actor.md) | uses | [Use Case](../../overarch/concepts/use-case.md) | describes the goal or usage of the use case by an actor |
+| From | Type | Name | To | Description |
+|---|---|---|---|---|
+| [Use Case](../../overarch/concepts/use-case.md) | rel | extends | [Use Case](../../overarch/concepts/use-case.md) | describes the extension of the functionality of the referred use case |
+| [Technical Architecture Node](../../overarch/concepts/technical-architecture-node.md) | rel | implements | [Use Case](../../overarch/concepts/use-case.md) |  |
+| [Use Case](../../overarch/concepts/use-case.md) | rel | includes | [Use Case](../../overarch/concepts/use-case.md) | describes the inclusion of the functionality of the referred use case |
+| [Actor](../../overarch/concepts/actor.md) | rel | uses | [Use Case](../../overarch/concepts/use-case.md) | describes the goal or usage of the use case by an actor |
 
 ## Concept Map
 ![Concept Map of Overarch](../../overarch/concepts/concept-view.png)

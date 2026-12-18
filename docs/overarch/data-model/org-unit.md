@@ -9,8 +9,10 @@ An organizational unit (e.g. a department) in the organization model.
 | ID   | :overarch.data-model/org-unit|
 | Tags      | organization-model |
 
-## Inherits From
-[organization-model-node](../../overarch/data-model/organization-model-node.md)
+## Inherits from
+| Node | Type | Description |
+|---|---|---|
+| [organization-model-node](../../overarch/data-model/organization-model-node.md) | Schema | A node in the organization model |
 
 
 ## Navigation

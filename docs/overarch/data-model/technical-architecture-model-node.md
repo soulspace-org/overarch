@@ -9,11 +9,23 @@ A technical node in the architecture model.
 | ID   | :overarch.data-model/technical-architecture-model-node|
 | Tags      | architecture-model |
 
-## Inherits From
-[architecture-model-node](../../overarch/data-model/architecture-model-node.md), [technical-element](../../overarch/data-model/technical-element.md)
+## Inherits from
+| Node | Type | Description |
+|---|---|---|
+| [architecture-model-node](../../overarch/data-model/architecture-model-node.md) | Schema | A node in the architecture model. |
+| [technical-element](../../overarch/data-model/technical-element.md) | Schema | An element which is implemented in the given technologies. |
 
 ## Inherited by
-[container](../../overarch/data-model/container.md), [component](../../overarch/data-model/component.md), [system](../../overarch/data-model/system.md)
+| Node | Type | Description |
+|---|---|---|
+| [component](../../overarch/data-model/component.md) | Schema | A compontent is a part of a container and describes a (logical) building block of a container (e.g. a module or a layer). |
+| [container](../../overarch/data-model/container.md) | Schema | A container is a part of a system and describes a deployed process in the architecture (e.g. a service or an application). A container is a compound element which contains the components of the implementation. A container can be used in the architecture model, the deployment model and the use case model. |
+| [system](../../overarch/data-model/system.md) | Schema | A system relevant in the architecture. A system can be an external system, which is modelled as a black box or an internal system, a system under description, which is modelled as a compound element with all the containers of the system. A system can be used in the architecture model, the deployment model (external systems) and the use case model (external systems). |
+
+## Incoming Aggregations
+| From | Name | To | Description |
+|---|---|---|---|
+| [system-structure-view](../../overarch/data-model/system-structure-view.md) |  | [technical-architecture-model-node](../../overarch/data-model/technical-architecture-model-node.md) |  |
 
 ## Fields
 ### subtype

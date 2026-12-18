@@ -9,11 +9,17 @@ A relation in the deployment model.
 | ID   | :overarch.data-model/deployment-model-relation|
 | Tags      | deployment-model |
 
-## Inherits From
-[deployment-model-element](../../overarch/data-model/deployment-model-element.md), [model-relation](../../overarch/data-model/model-relation.md)
+## Inherits from
+| Node | Type | Description |
+|---|---|---|
+| [deployment-model-element](../../overarch/data-model/deployment-model-element.md) | Schema | An element in the deployment model. |
+| [model-relation](../../overarch/data-model/model-relation.md) | Schema | An element which is a relation in the Overarch data model and describes the relationship of two model nodes. |
 
 ## Inherited by
-[deployed-to](../../overarch/data-model/deployed-to.md), [link](../../overarch/data-model/link.md)
+| Node | Type | Description |
+|---|---|---|
+| [deployed-to](../../overarch/data-model/deployed-to.md) | Schema | A deployment relation between a container or an artifact and a node in the deployment model. The container or artifact is deployed to the node. |
+| [link](../../overarch/data-model/link.md) | Schema | A link between two nodes of the deployment model. |
 
 
 ## Navigation

@@ -9,8 +9,10 @@ A relation between artifacts and other process or deployment model nodes.
 | ID   | :overarch.data-model/artifact-of|
 | Tags      | process-model, deployment-model |
 
-## Inherits From
-[process-model-relation](../../overarch/data-model/process-model-relation.md)
+## Inherits from
+| Node | Type | Description |
+|---|---|---|
+| [process-model-relation](../../overarch/data-model/process-model-relation.md) | Schema | A relation in the process model |
 
 
 ## Navigation

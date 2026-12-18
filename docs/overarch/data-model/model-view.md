@@ -10,8 +10,15 @@ The model view is a graphical view.
 | ID   | :overarch.data-model/model-view|
 | Tags      | view-model |
 
-## Inherits From
-[view](../../overarch/data-model/view.md)
+## Inherits from
+| Node | Type | Description |
+|---|---|---|
+| [view](../../overarch/data-model/view.md) | Schema | An element for describing a view. |
+
+## Outgoing Aggregations
+| From | Name | To | Description |
+|---|---|---|---|
+| [model-view](../../overarch/data-model/model-view.md) |  | [model-element](../../overarch/data-model/model-element.md) |  |
 
 
 ## Navigation

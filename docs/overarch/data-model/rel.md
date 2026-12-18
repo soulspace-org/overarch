@@ -9,8 +9,11 @@ A generic relation between the concepts.
 | ID   | :overarch.data-model/rel|
 | Tags      | architecture-model, concept-model |
 
-## Inherits From
-[technical-architecture-model-relation](../../overarch/data-model/technical-architecture-model-relation.md), [concept-model-relation](../../overarch/data-model/concept-model-relation.md)
+## Inherits from
+| Node | Type | Description |
+|---|---|---|
+| [concept-model-relation](../../overarch/data-model/concept-model-relation.md) | Schema | A relation in the concept model. |
+| [technical-architecture-model-relation](../../overarch/data-model/technical-architecture-model-relation.md) | Schema | A technical relation in the architecture model. |
 
 
 ## Navigation

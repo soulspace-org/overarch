@@ -8,17 +8,20 @@ Tool for describing the architecture model and the views.
 |-----------|-------|
 | ID   | :overarch.architecture/editor|
 | External  | true |
-## Actors
-| Actor | Description |
-|---|---|
-| [create templates](../../overarch/use-case/create-templates.md) | Create templates to generate artifacts from model selections. |
-| [define views](../../overarch/use-case/define-views.md) | Textually define views of the system in the Overarch view model. |
-| [model system](../../overarch/use-case/model-system.md) | Textually model the system in the Overarch data model. |
-## Incoming Synchronous Requests 
+
+## Used by
+| Node | Type | Description |
+|---|---|---|
+| [create templates](../../overarch/use-case/create-templates.md) | Use Case | Create templates to generate artifacts from model selections. |
+| [define views](../../overarch/use-case/define-views.md) | Use Case | Textually define views of the system in the Overarch view model. |
+| [model system](../../overarch/use-case/model-system.md) | Use Case | Textually model the system in the Overarch data model. |
+
+## Incoming Synchronous Requests
 | From | Name | To | Technology | Description |
 |---|---|---|---|---|
 | [Modeller](../../overarch/roles/modeller.md) | models in | [Editor/IDE](../../overarch/architecture/editor.md) |  | creates models and views |
 | [Template Programmer](../../overarch/roles/template-programmer.md) | programs in | [Editor/IDE](../../overarch/architecture/editor.md) |  | creates templates |
+
 ## Outgoing Dataflows
 | From | Name | To | Technology | Description |
 |---|---|---|---|---|

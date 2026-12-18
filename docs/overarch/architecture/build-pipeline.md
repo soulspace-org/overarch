@@ -8,12 +8,13 @@ Generates and publishes artifacts (e.g. build script/pipeline)
 |-----------|-------|
 | ID   | :overarch.architecture/build-pipeline|
 | External  | true |
-## Outgoing Synchronous Requests 
+
+## Outgoing Synchronous Requests
 | From | Name | To | Technology | Description |
 |---|---|---|---|---|
-| [Build Pipeline](../../overarch/architecture/build-pipeline.md) | calls | [Overarch CLI](../../overarch/architecture/overarch-cli.md) |  | generate artifacts |
-| [Build Pipeline](../../overarch/architecture/build-pipeline.md) | calls | [Overarch](../../overarch/architecture/overarch.md) |  | generate artifacts |
 | [Build Pipeline](../../overarch/architecture/build-pipeline.md) | calls | [Diagram Generators](../../overarch/architecture/diagram-generator.md) |  | generate diagrams |
+| [Build Pipeline](../../overarch/architecture/build-pipeline.md) | calls | [Overarch](../../overarch/architecture/overarch.md) |  | generate artifacts |
+| [Build Pipeline](../../overarch/architecture/build-pipeline.md) | calls | [Overarch CLI](../../overarch/architecture/overarch-cli.md) |  | generate artifacts |
 
 ## System Context View
 ![Context View of Overarch](../../overarch/architecture/context-view.png)

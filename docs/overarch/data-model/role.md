@@ -9,8 +9,10 @@ A human actor or role working with the system under description. A person can be
 | ID   | :overarch.data-model/role|
 | Tags      | role-model architecture-model, use-case-model |
 
-## Inherits From
-[role-model-node](../../overarch/data-model/role-model-node.md)
+## Inherits from
+| Node | Type | Description |
+|---|---|---|
+| [role-model-node](../../overarch/data-model/role-model-node.md) | Schema | A node in the role model. |
 
 
 ## Navigation

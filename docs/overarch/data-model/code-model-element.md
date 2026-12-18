@@ -9,11 +9,22 @@ An element in a code model.
 | ID   | :overarch.data-model/code-model-element|
 | Tags      | code-model |
 
-## Inherits From
-[model-element](../../overarch/data-model/model-element.md), [technical-element](../../overarch/data-model/technical-element.md)
+## Inherits from
+| Node | Type | Description |
+|---|---|---|
+| [model-element](../../overarch/data-model/model-element.md) | Schema | A model element in the Overarch data model. It serves as a base type for all model elements. |
+| [technical-element](../../overarch/data-model/technical-element.md) | Schema | An element which is implemented in the given technologies. |
 
 ## Inherited by
-[code-model-relation](../../overarch/data-model/code-model-relation.md), [code-model-node](../../overarch/data-model/code-model-node.md)
+| Node | Type | Description |
+|---|---|---|
+| [code-model-node](../../overarch/data-model/code-model-node.md) | Schema | A node in the code model. |
+| [code-model-relation](../../overarch/data-model/code-model-relation.md) | Schema | A relation in the code model. |
+
+## Incoming Aggregations
+| From | Name | To | Description |
+|---|---|---|---|
+| [code-view](../../overarch/data-model/code-view.md) |  | [code-model-element](../../overarch/data-model/code-model-element.md) |  |
 
 
 ## Navigation

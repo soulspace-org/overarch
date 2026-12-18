@@ -10,7 +10,12 @@ A node which may have an optional field.
 | Tags      | code-model |
 
 ## Inherited by
-[function](../../overarch/data-model/function.md), [parameter](../../overarch/data-model/parameter.md), [method](../../overarch/data-model/method.md), [field](../../overarch/data-model/field.md)
+| Node | Type | Description |
+|---|---|---|
+| [field](../../overarch/data-model/field.md) | Schema | A field in a code model element. |
+| [function](../../overarch/data-model/function.md) | Schema | A function in the code model. |
+| [method](../../overarch/data-model/method.md) | Schema | A method in a code model element. |
+| [parameter](../../overarch/data-model/parameter.md) | Schema | A parameter in a code model method or function. |
 
 ## Fields
 ### optional

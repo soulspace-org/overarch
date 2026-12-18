@@ -9,6 +9,11 @@ Contains the implementation of a template engine for Comb templates.
 | ID   | :overarch.adapter.template/comb|
 | Parent    | [Overarch CLI](../../../overarch/architecture/overarch-cli.md)|
 
+## Implements
+| Node | Type | Description |
+|---|---|---|
+| [application.template](../../../overarch/application/template.md) | Component | Contains the functions for template based artifact generation and multimethods to be implemented by the concrete template engine adapter implementations. |
+
 
 ## Navigation
 [List of views in namespace](./views-in-namespace.md)

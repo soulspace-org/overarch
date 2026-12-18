@@ -9,6 +9,14 @@ Version controlled repository (e.g. git)
 | Subtype   | database|
 | ID   | :overarch.architecture/vc-repository|
 | External  | true |
+
+## Outgoing Dataflows
+| From | Name | To | Technology | Description |
+|---|---|---|---|---|
+| [Repository](../../overarch/architecture/vc-repository.md) | generated diagram files | [Diagram Generators](../../overarch/architecture/diagram-generator.md) |  |  |
+| [Repository](../../overarch/architecture/vc-repository.md) | models, templates | [Overarch](../../overarch/architecture/overarch.md) |  |  |
+| [Repository](../../overarch/architecture/vc-repository.md) | models, templates | [Overarch CLI](../../overarch/architecture/overarch-cli.md) |  |  |
+
 ## Incoming Dataflows
 | From | Name | To | Technology | Description |
 |---|---|---|---|---|
@@ -16,12 +24,6 @@ Version controlled repository (e.g. git)
 | [Overarch](../../overarch/architecture/overarch.md) | generated artifacts | [Repository](../../overarch/architecture/vc-repository.md) |  | e.g. markdown, dot/puml files |
 | [Diagram Generators](../../overarch/architecture/diagram-generator.md) | generated images | [Repository](../../overarch/architecture/vc-repository.md) |  |  |
 | [Editor/IDE](../../overarch/architecture/editor.md) | models, templates | [Repository](../../overarch/architecture/vc-repository.md) |  |  |
-## Outgoing Dataflows
-| From | Name | To | Technology | Description |
-|---|---|---|---|---|
-| [Repository](../../overarch/architecture/vc-repository.md) | generated diagram files | [Diagram Generators](../../overarch/architecture/diagram-generator.md) |  |  |
-| [Repository](../../overarch/architecture/vc-repository.md) | models, templates | [Overarch CLI](../../overarch/architecture/overarch-cli.md) |  |  |
-| [Repository](../../overarch/architecture/vc-repository.md) | models, templates | [Overarch](../../overarch/architecture/overarch.md) |  |  |
 
 ## System Context View
 ![Context View of Overarch](../../overarch/architecture/context-view.png)
