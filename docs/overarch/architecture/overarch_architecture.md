@@ -46,8 +46,12 @@ This knowledge model can be queried to answer architectural questions.
 ### Non Goals
 | Non-Goal | Description |
 |---|---|
+| [Diagram Rendering](../../overarch/architecture/goal/diagram-rendering.md) | Overarch shall not render diagrams itself. |
 | [Domain Specific Language](../../overarch/architecture/goal/domain-specific-language.md) | Overarch shall not a implement a domain specific language for architecture modeling. |
 | [Fancy UI](../../overarch/architecture/goal/fancy-ui.md) | Overarch shall not provide a fancy UI. |
+| [Model Database](../../overarch/architecture/goal/model-database.md) | Overarch shall not rely on a database to store the model. |
+| [Multiuser Conflict Resolution](../../overarch/architecture/goal/conflict-resolution.md) | Overarch shall not handle multiuser conflicts itself. |
+| [Versioning](../../overarch/architecture/goal/versioning.md) | Overarch shall not handle versioning itself. |
 
 
 
