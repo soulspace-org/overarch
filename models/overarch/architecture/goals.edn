@@ -90,7 +90,7 @@ purpose without the need to update the overarch codebase."}
          is a standard format for clojure data structures and can be read by
          other tools as well. No special parser is needed to read the model and
          no special editor is needed to edit the model."}
-  
+
   {:el :non-goal
    :id :overarch.architecture.goal/fancy-ui
    :name "Fancy UI"
@@ -100,5 +100,29 @@ purpose without the need to update the overarch codebase."}
          editing the model or generating artifacts. The focus is on the model
          and the generation of artifacts, not on the UI."}
 
+  {:el :non-goal
+   :id :overarch.architecture.goal/model-database
+   :name "Model Database"
+   :desc "Overarch shall not rely on a database to store the model."
+   :doc "The model is kept in plain files, not in a database."}
+
+  {:el :non-goal
+   :id :overarch.architecture.goal/versioning
+   :name "Versioning"
+   :desc "Overarch shall not handle versioning itself."
+   :doc "Versioning of the model is handled by version control, e.g. git."}
+  
+  {:el :non-goal
+   :id :overarch.architecture.goal/conflict-resolution
+   :name "Multiuser Conflict Resolution"
+   :desc "Overarch shall not handle multiuser conflicts itself."
+   :doc "Overarch relies on version control, e.g. git, for conflict resolution."}
+
+  {:el :non-goal
+   :id :overarch.architecture.goal/diagram-rendering
+   :name "Diagram Rendering"
+   :desc "Overarch shall not render diagrams itself."
+   :doc "Overarch generates input for diagrams but does not render diagrams itself.
+         Diagrams are rendered outside of Overarch by tools like Graphviz and PlantUML."}
   ;
   }
